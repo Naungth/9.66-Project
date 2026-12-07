@@ -14,10 +14,13 @@ from scipy.stats import pearsonr, wasserstein_distance
 from sklearn.metrics import roc_auc_score, roc_curve
 
 sys.path.insert(0, str(Path(__file__).parent))
+import runconfig
 import stimuli
 
 ROOT = Path(__file__).resolve().parents[1]
-RES = ROOT / "results"
+REF = ROOT / "results" / "reference.json"     # model-independent
+RES = runconfig.results_dir()                   # results/ for the Opus run, results/<model>/ otherwise
+PROGS = runconfig.programs_dir()
 FIG = RES / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
 CONDS = ["explicit", "implicit", "novel"]
@@ -31,10 +34,10 @@ QKEYS = [f"query{i}" for i in range(1, 9)]
 # ============================================================================ loading
 def load():
     scs = stimuli.by_id()
-    ref = json.load(open(RES / "reference.json"))
+    ref = json.load(open(REF))
     progs = {}
     for sid in scs:
-        d = ROOT / "data" / "programs" / sid
+        d = PROGS / sid
         recs = []
         for f in sorted(d.glob("attempt*.json")):
             r = json.loads(f.read_text())
@@ -323,7 +326,7 @@ def main():
         for sid in scs:
             if scs[sid].condition != cond:
                 continue
-            fs = sorted((ROOT / "data/programs" / sid).glob("attempt*.json"))
+            fs = sorted((PROGS / sid).glob("attempt*.json"))
             recs = [json.loads(f.read_text()) for f in fs]
             # attempts needed to reach the 10th valid program
             nv = 0

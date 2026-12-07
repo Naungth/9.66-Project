@@ -10,13 +10,17 @@ import json
 import os
 import subprocess
 import time
+import urllib.error
+import urllib.request
 from pathlib import Path
+
+import runconfig
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "data" / "llm_cache"
 CACHE.mkdir(parents=True, exist_ok=True)
-DEFAULT_MODEL = os.environ.get("MSA_LLM", "opus")
-API_MODEL = {"opus": "claude-opus-5-5", "sonnet": "claude-sonnet-5-5", "haiku": "claude-haiku-5-5"}
+DEFAULT_MODEL = runconfig.MODEL
+BACKEND = runconfig.BACKEND
 
 
 def _api_key():
@@ -30,13 +34,13 @@ def _api_key():
 
 _KEY = _api_key()
 _client = None
-if _KEY and os.environ.get("MSA_BACKEND", "api") == "api":
+if _KEY and BACKEND == "api":
     import anthropic
     _client = anthropic.Anthropic(api_key=_KEY, max_retries=4, timeout=900)
 
 
 def _call_api(prompt, system, model):
-    kw = dict(model=API_MODEL.get(model, model), max_tokens=12000,
+    kw = dict(model=runconfig.model_id(model), max_tokens=12000,
               messages=[{"role": "user", "content": prompt}])
     if system:
         kw["system"] = system
@@ -47,6 +51,41 @@ def _call_api(prompt, system, model):
     if not text:
         raise RuntimeError(f"empty response (stop_reason={r.stop_reason})")
     return text, dict(input_tokens=r.usage.input_tokens, output_tokens=r.usage.output_tokens), "api"
+
+
+VLLM_URL = os.environ.get("MSA_VLLM_URL", "http://localhost:8000/v1").rstrip("/")
+VLLM_TEMPERATURE = float(os.environ.get("MSA_TEMPERATURE", "1.0"))
+VLLM_MAX_TOKENS = int(os.environ.get("MSA_MAX_TOKENS", "8192"))
+
+
+class ConfigError(RuntimeError):
+    """The server rejected the request itself (e.g. prompt longer than --max-model-len).
+    Not retried: fix the server settings, then rerun (everything resumes from cache)."""
+
+
+def _call_vllm(prompt, system, model):
+    """Chat completion against an OpenAI-compatible server (vLLM: `vllm serve <model>`)."""
+    messages = ([{"role": "system", "content": system}] if system else []) + \
+               [{"role": "user", "content": prompt}]
+    body = json.dumps(dict(model=runconfig.model_id(model), messages=messages,
+                           temperature=VLLM_TEMPERATURE, max_tokens=VLLM_MAX_TOKENS)).encode()
+    req = urllib.request.Request(f"{VLLM_URL}/chat/completions", data=body,
+                                 headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=1800) as r:
+            out = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode(errors="replace")[:800]
+        if 400 <= e.code < 500:
+            raise ConfigError(f"vLLM server rejected the request ({e.code}): {detail}") from e
+        raise RuntimeError(f"vLLM server error ({e.code}): {detail}") from e
+    choice = out["choices"][0]
+    text = choice["message"].get("content") or ""
+    if not text:
+        raise RuntimeError(f"empty response (finish_reason={choice.get('finish_reason')})")
+    usage = out.get("usage") or {}
+    return text, dict(input_tokens=usage.get("prompt_tokens"), output_tokens=usage.get("completion_tokens"),
+                      finish_reason=choice.get("finish_reason")), "vllm"
 
 
 class Refusal(RuntimeError):
@@ -63,16 +102,17 @@ def complete(prompt: str, system: str = "", model: str = DEFAULT_MODEL, tag: str
     path = _key(model, system, prompt, tag)
     if path.exists():
         return json.loads(path.read_text())["text"]
-    if _client is not None:
+    if _client is not None or BACKEND == "vllm":
+        call = _call_vllm if BACKEND == "vllm" else _call_api
         last = None
         for attempt in range(retries):
             try:
                 t0 = time.time()
-                text, usage, backend = _call_api(prompt, system, model)
+                text, usage, backend = call(prompt, system, model)
                 path.write_text(json.dumps(dict(model=model, tag=tag, text=text, usage=usage,
                                                 backend=backend, ms=int(1000 * (time.time() - t0)))))
                 return text
-            except Refusal:
+            except (Refusal, ConfigError):
                 raise
             except Exception as e:  # noqa: BLE001
                 last = e

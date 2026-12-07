@@ -14,10 +14,11 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
 import llm
+import runconfig
 import stimuli
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results" / "llm_baseline.json"
+OUT = runconfig.results_dir() / "llm_baseline.json"
 TEMPLATE = (ROOT / "external/msa-data/lm-only-baseline-prompts/lm-only-baseline-prompt").read_text()
 WALK = (ROOT / "external/msa-data/model-olympics-human-experiment/e1/initial-sport-walkthrough-backgrounds.txt").read_text()
 WALK_TAG = {"tug-of-war": "TUG-OF-WAR", "canoe": "CANOE-RACING", "biathlon": "BIATHALON"}

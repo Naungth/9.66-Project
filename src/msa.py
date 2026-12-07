@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import llm
+import runconfig
 import stimuli
 import wppl
 
@@ -30,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MSA = ROOT / "external" / "msa-data"
 PROMPTS = MSA / "msa-frame-prompts"
 EX = MSA / "example-scenarios"
-GEN = ROOT / "data" / "programs"
+GEN = runconfig.programs_dir()   # data/programs for the original Opus run, data/programs-<model> otherwise
 SYSTEM = (PROMPTS / "generate-system-prompt.txt").read_text()
 
 EXAMPLE_FILE = {"tug-of-war": "tug-of-war", "canoe": "canoe-racing", "biathlon": "biathlon"}
