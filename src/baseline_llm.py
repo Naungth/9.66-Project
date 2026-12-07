@@ -17,7 +17,7 @@ import llm
 import stimuli
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results" / "llm_baseline.json"
+OUT = ROOT / "results" / ("llm_baseline.json" if llm.DEFAULT_MODEL == "opus" else f"llm_baseline_{llm.DEFAULT_MODEL}.json")
 TEMPLATE = (ROOT / "external/msa-data/lm-only-baseline-prompts/lm-only-baseline-prompt").read_text()
 WALK = (ROOT / "external/msa-data/model-olympics-human-experiment/e1/initial-sport-walkthrough-backgrounds.txt").read_text()
 WALK_TAG = {"tug-of-war": "TUG-OF-WAR", "canoe": "CANOE-RACING", "biathlon": "BIATHALON"}

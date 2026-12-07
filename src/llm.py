@@ -61,7 +61,7 @@ def _call_api(prompt, system, model):
 def _call_together(prompt, system, model):
     import urllib.request
     msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
-    body = json.dumps(dict(model=TOGETHER_MODEL[model], messages=msgs, max_tokens=8000,
+    body = json.dumps(dict(model=TOGETHER_MODEL[model], messages=msgs, max_tokens=12000,
                            temperature=1.0)).encode()
     req = urllib.request.Request(TOGETHER_URL, data=body, headers={
         "Authorization": f"Bearer {_TOGETHER_KEY}", "Content-Type": "application/json",

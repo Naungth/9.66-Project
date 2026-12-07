@@ -41,7 +41,11 @@ def load():
             if r.get("valid"):
                 recs.append(r)
         progs[sid] = recs
-    base = json.load(open(RES / "llm_baseline.json")) if (RES / "llm_baseline.json").exists() else {}
+    # same-LM baseline (Muse Glimmer) is primary; the earlier Claude Opus baseline is kept as an extra
+    base = {}
+    for fname, suffix in [("llm_baseline_glimmer.json", ""), ("llm_baseline.json", " (Opus)")]:
+        if (RES / fname).exists():
+            base[suffix] = json.load(open(RES / fname))
     return scs, ref, progs, base
 
 
@@ -96,8 +100,9 @@ def method_predictions(scs, ref, progs, base):
                     w = weights(kind, lz[sub], lzc[sub])
                     preds[f"{name} K={K}"][sid].append(
                         dict(mean=w @ m[sub], samples=mixture_samples(s[sub], w), w=w))
-    for sid, d in base.items():
-        for mode, label in [("direct", "LLM direct"), ("cot", "LLM CoT")]:
+    for suffix, bres in base.items():
+      for sid, d in bres.items():
+        for mode, label in [("direct", "LLM direct" + suffix), ("cot", "LLM CoT" + suffix)]:
             runs = [v for k, v in d.items() if k.startswith(mode) and v]
             if not runs:
                 continue
