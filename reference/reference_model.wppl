@@ -1,0 +1,90 @@
+// Reference ("gold") models for the Model Olympics sports, in the spirit of
+// Gerstenberg & Goodman (2012). One program covers the three sports; the scenario
+// (sport, observed outcomes, new considerations, queries) is injected as SPEC.
+// New considerations are treated as known facts with fixed causal effects:
+//   injury  : the athlete performs at INJURY_FACTOR of normal from that match on.
+//   fatigue : tug/canoe -> effort drawn from a fatigued effort prior in that match;
+//             biathlon  -> shooting accuracy drops by COLD_PENALTY points that round.
+// Query scales match the human experiment: rank 0-100, effort/accuracy 0-100%,
+// win = 100 * P(team 2 wins), so 0 = team 1 surely wins, 100 = team 2 surely wins.
+
+var STRENGTH_MU = 50, STRENGTH_SD = 10;
+var INJURY_FACTOR = 0.6;
+var COLD_PENALTY = 30;
+var N_FUTURE = 20;
+
+var Phi = function(z) {  // standard normal CDF (Abramowitz-Stegun 7.1.26)
+  var t = 1 / (1 + 0.3275911 * Math.abs(z) / Math.SQRT2);
+  var y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-z * z / 2);
+  return z >= 0 ? 0.5 * (1 + y) : 0.5 * (1 - y);
+};
+
+var injuredAt = function(athlete, match) {
+  return any(function(c) { return c.type === 'injury' && c.athlete === athlete && match >= c.match; },
+             SPEC.considerations);
+};
+var fatiguedAt = function(athlete, match) {
+  return any(function(c) { return c.type === 'fatigue' && c.athlete === athlete && match === c.match; },
+             SPEC.considerations);
+};
+
+var model = function() {
+  var strength = mem(function(a) { return gaussian(STRENGTH_MU, STRENGTH_SD); });
+
+  // Effort in percent. Most of the time moderately high; sometimes low; sometimes extra.
+  var effort = mem(function(a, m) {
+    var probs = fatiguedAt(a, m) ? [0.7, 0.25, 0.05] : [0.15, 0.7, 0.15];
+    var cat = categorical({ps: probs, vs: ['low', 'moderate', 'high']});
+    return cat === 'low' ? uniform(10, 50) : cat === 'moderate' ? uniform(55, 85) : uniform(85, 100);
+  });
+
+  // Biathlon: stable shooting skill + round-to-round chance, unrelated to strength.
+  var shootingSkill = mem(function(a) { return uniform(20, 95); });
+  var accuracy = mem(function(a, m) {
+    var mu = shootingSkill(a) - (fatiguedAt(a, m) ? COLD_PENALTY : 0);
+    return Math.min(100, Math.max(0, gaussian(mu, 15)));
+  });
+
+  var injury = function(a, m) { return injuredAt(a, m) ? INJURY_FACTOR : 1; };
+
+  // Per-athlete contribution in a given match/race/round.
+  var contribution = function(a, m) {
+    if (SPEC.sport === 'biathlon') {
+      // Ski points on a 0-100 scale from strength (percentile), shooting 0-100, equal weights.
+      var ski = 100 * Phi((strength(a) * injury(a, m) - STRENGTH_MU) / STRENGTH_SD);
+      return ski + accuracy(a, m);
+    }
+    return strength(a) * injury(a, m) * effort(a, m) / 70;
+  };
+
+  var teamScore = function(team, m) {
+    var tot = sum(map(function(a) { return contribution(a, m); }, team));
+    return SPEC.sport === 'canoe' ? tot / team.length : tot;   // canoe: average speed
+  };
+  var beat = function(t1, t2, m) { return teamScore(t1, m) > teamScore(t2, m); };
+
+  map(function(o) {
+    condition(beat(o.team1, o.team2, o.match) === o.team1_won);
+  }, SPEC.outcomes);
+
+  var answer = function(q) {
+    if (q.kind === 'rank') return 100 * Phi((strength(q.athlete) - STRENGTH_MU) / STRENGTH_SD);
+    if (q.kind === 'effort') return effort(q.athlete, q.match);
+    if (q.kind === 'accuracy') return accuracy(q.athlete, q.match);
+    // win: fresh effort/accuracy draws in hypothetical future matches (injuries persist)
+    var wins2 = map(function(i) {
+      var m = 100 + 10 * q.idx + i;
+      return beat(q.team1, q.team2, m) ? 0 : 1;
+    }, _.range(N_FUTURE));
+    return 100 * sum(wins2) / N_FUTURE;
+  };
+  return _.fromPairs(map(function(q) { return ['query' + q.idx, answer(q)]; }, SPEC.queries));
+};
+
+var dist = Infer({method: 'rejection', samples: NSAMPLES}, model);
+var support = dist.support();
+var probs = map(function(s) { return Math.exp(dist.score(s)); }, support);
+var keys = map(function(q) { return 'query' + q.idx; }, SPEC.queries);
+console.log('__RESULT__' + JSON.stringify({probs: probs, values: _.fromPairs(map(function(k) {
+  return [k, map(function(s) { return s[k]; }, support)];
+}, keys))}));

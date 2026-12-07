@@ -1,0 +1,27 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\n// In the first race, Fey and Ollie lost to Lane and Jamie.\n  condition(lost({team1: ['fey', 'ollie'], team2: ['lane', 'jamie'], race: 1}))\n// In the second race, Fey and Harper lost to Lane and Emery.\n  condition(lost({team1: ['fey', 'harper'], team2: ['lane', 'emery'], race: 2}))\n// In the third race, Fey and Blake lost to Lane and Gale.\n  condition(lost({team1: ['fey', 'blake'], team2: ['lane', 'gale'], race: 3}))\n// Fey injured a wrist right before the second race.\n  condition(injured_wrist_before_race({athlete: 'fey', race: 2}))\n// Lane was feeling very fatigued during the second race.\n  condition(feeling_very_fatigued_during_race({athlete: 'lane', race: 2}))\n\n// QUERIES\n// Query 1: Out of 100 random athletes, where do you think Fey ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'fey', out_of_n_athletes: 100})\n// Query 2: Out of 100 random athletes, where do you think Ollie ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'ollie', out_of_n_athletes: 100})\n// Query 3: Out of 100 random athletes, where do you think Lane ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'lane', out_of_n_athletes: 100})\n// Query 4: On a percentage scale from 0 to 100%, how much effort do you think Fey put into the second race?\n  effort_level_in_race({athlete: 'fey', race: 2})\n// Query 5: On a percentage scale from 0 to 100%, how much effort do you think Ollie put into the first race?\n  effort_level_in_race({athlete: 'ollie', race: 1})\n// Query 6: On a percentage scale from 0 to 100%, how much effort do you think Lane put into the second race?\n  effort_level_in_race({athlete: 'lane', race: 2})\n// Query 7: In a new race later this same day between Fey and Ollie (Team 1) and Harper and Gale (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1: ['fey', 'ollie'], team2: ['harper', 'gale'], race: 4})\n// Query 8: In a new race later this same day between Fey and Lane (Team 1) and Ollie and Jamie (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1: ['fey', 'lane'], team2: ['ollie', 'jamie'], race: 5})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(lost({team1: ['fey', 'ollie'], team2: ['lane', 'jamie'], race: 1}))",
+  "condition(lost({team1: ['fey', 'harper'], team2: ['lane', 'emery'], race: 2}))",
+  "condition(lost({team1: ['fey', 'blake'], team2: ['lane', 'gale'], race: 3}))",
+  "condition(injured_wrist_before_race({athlete: 'fey', race: 2}))",
+  "condition(feeling_very_fatigued_during_race({athlete: 'lane', race: 2}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete: 'fey', out_of_n_athletes: 100})",
+  "intrinsic_strength_rank({athlete: 'ollie', out_of_n_athletes: 100})",
+  "intrinsic_strength_rank({athlete: 'lane', out_of_n_athletes: 100})",
+  "effort_level_in_race({athlete: 'fey', race: 2})",
+  "effort_level_in_race({athlete: 'ollie', race: 1})",
+  "effort_level_in_race({athlete: 'lane', race: 2})",
+  "who_would_win_by_how_much({team1: ['fey', 'ollie'], team2: ['harper', 'gale'], race: 4})",
+  "who_would_win_by_how_much({team1: ['fey', 'lane'], team2: ['ollie', 'jamie'], race: 5})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome",
+  "consideration",
+  "consideration"
+ ]
+}

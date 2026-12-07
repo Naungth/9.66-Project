@@ -1,0 +1,3 @@
+[submodule "external/msa-data"]
+	path = external/msa-data
+	url = https://github.com/lio-wong/msa-cogsci-2025-data

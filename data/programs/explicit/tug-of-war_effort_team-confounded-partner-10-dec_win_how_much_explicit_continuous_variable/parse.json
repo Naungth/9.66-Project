@@ -1,0 +1,23 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\nIn the first match, Blake and Peyton lost to Ness and Taylor.\n  condition(lost({team1: ['blake', 'peyton'], team2: ['ness', 'taylor'], match: 1}))\nIn the second match, Blake and Peyton lost to Quinn and Harper.\n  condition(lost({team1: ['blake', 'peyton'], team2: ['quinn', 'harper'], match: 2}))\nIn the third match, Blake and Peyton lost to Robin and Max.\n  condition(lost({team1: ['blake', 'peyton'], team2: ['robin', 'max'], match: 3}))\n\n// QUERIES\nQuery 1: Out of 100 random athletes, where do you think Blake ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'blake', out_of_n_athletes: 100})\nQuery 2: Out of 100 random athletes, where do you think Peyton ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'peyton', out_of_n_athletes: 100})\nQuery 3: Out of 100 random athletes, where do you think Robin ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'robin', out_of_n_athletes: 100})\nQuery 4: On a percentage scale from 0 to 100%, how much effort do you think Blake put into the third match?\n  effort_level_in_match({athlete: 'blake', match: 3})\nQuery 5: On a percentage scale from 0 to 100%, how much effort do you think Peyton put into the third match?\n  effort_level_in_match({athlete: 'peyton', match: 3})\nQuery 6: On a percentage scale from 0 to 100%, how much effort do you think Robin put into the third match?\n  effort_level_in_match({athlete: 'robin', match: 3})\nQuery 7: In a new match later this same day between Blake and Peyton (Team 1) and Ness and Max (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1: ['blake', 'peyton'], team2: ['ness', 'max'], match: 4})\nQuery 8: In a new match later this same day between Blake and Ness (Team 1) and Peyton and Taylor (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1: ['blake', 'ness'], team2: ['peyton', 'taylor'], match: 5})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(lost({team1: ['blake', 'peyton'], team2: ['ness', 'taylor'], match: 1}))",
+  "condition(lost({team1: ['blake', 'peyton'], team2: ['quinn', 'harper'], match: 2}))",
+  "condition(lost({team1: ['blake', 'peyton'], team2: ['robin', 'max'], match: 3}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete: 'blake', out_of_n_athletes: 100})",
+  "intrinsic_strength_rank({athlete: 'peyton', out_of_n_athletes: 100})",
+  "intrinsic_strength_rank({athlete: 'robin', out_of_n_athletes: 100})",
+  "effort_level_in_match({athlete: 'blake', match: 3})",
+  "effort_level_in_match({athlete: 'peyton', match: 3})",
+  "effort_level_in_match({athlete: 'robin', match: 3})",
+  "who_would_win_by_how_much({team1: ['blake', 'peyton'], team2: ['ness', 'max'], match: 4})",
+  "who_would_win_by_how_much({team1: ['blake', 'ness'], team2: ['peyton', 'taylor'], match: 5})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome"
+ ]
+}

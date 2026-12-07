@@ -1,0 +1,15 @@
+# secrets
+.env
+.env.*
+
+# dependencies / environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# scratch and caches
+tmp/
+data/llm_cache/
+logs/
+.DS_Store

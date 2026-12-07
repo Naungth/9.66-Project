@@ -1,0 +1,23 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\nIn the first round, Kay and Avery lost to Lane and Quinn.\n  condition(lost({team1: ['kay', 'avery'], team2: ['lane', 'quinn'], round: 1}))\nIn the second round, Kay and Avery lost to Blake and Peyton.\n  condition(lost({team1: ['kay', 'avery'], team2: ['blake', 'peyton'], round: 2}))\nIn the third round, Kay and Avery lost to Jamie and Gale.\n  condition(lost({team1: ['kay', 'avery'], team2: ['jamie', 'gale'], round: 3}))\n\n// QUERIES\nQuery 1: Out of 100 random athletes, where do you think Kay ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'kay', out_of_n_athletes: 100})\nQuery 2: Out of 100 random athletes, where do you think Avery ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'avery', out_of_n_athletes: 100})\nQuery 3: Out of 100 random athletes, where do you think Jamie ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'jamie', out_of_n_athletes: 100})\nQuery 4: On a percentage scale from 0 to 100%, how accurate do you think Kay was at shooting in the third round?\n  shooting_accuracy_in_round({athlete: 'kay', round: 3})\nQuery 5: On a percentage scale from 0 to 100%, how accurate do you think Avery was at shooting in the third round?\n  shooting_accuracy_in_round({athlete: 'avery', round: 3})\nQuery 6: On a percentage scale from 0 to 100%, how accurate do you think Jamie was at shooting in the third round?\n  shooting_accuracy_in_round({athlete: 'jamie', round: 3})\nQuery 7: In a new round later this same day between Kay and Avery (Team 1) and Lane and Gale (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1: ['kay', 'avery'], team2: ['lane', 'gale'], round: 4})\nQuery 8: In a new round later this same day between Kay and Lane (Team 1) and Avery and Quinn (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1: ['kay', 'lane'], team2: ['avery', 'quinn'], round: 5})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(lost({team1: ['kay', 'avery'], team2: ['lane', 'quinn'], round: 1}))",
+  "condition(lost({team1: ['kay', 'avery'], team2: ['blake', 'peyton'], round: 2}))",
+  "condition(lost({team1: ['kay', 'avery'], team2: ['jamie', 'gale'], round: 3}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete: 'kay', out_of_n_athletes: 100})",
+  "intrinsic_strength_rank({athlete: 'avery', out_of_n_athletes: 100})",
+  "intrinsic_strength_rank({athlete: 'jamie', out_of_n_athletes: 100})",
+  "shooting_accuracy_in_round({athlete: 'kay', round: 3})",
+  "shooting_accuracy_in_round({athlete: 'avery', round: 3})",
+  "shooting_accuracy_in_round({athlete: 'jamie', round: 3})",
+  "who_would_win_by_how_much({team1: ['kay', 'avery'], team2: ['lane', 'gale'], round: 4})",
+  "who_would_win_by_how_much({team1: ['kay', 'lane'], team2: ['avery', 'quinn'], round: 5})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome"
+ ]
+}
