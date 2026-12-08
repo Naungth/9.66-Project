@@ -1,4 +1,7 @@
-"""Run K-program MSA synthesis + SMC inference over all vignettes (resumable)."""
+"""Run K-program MSA synthesis + SMC inference over all vignettes (resumable).
+
+Usage: python src/run_msa.py K WORKERS [MAX_ATTEMPTS=20]. Re-running with a larger
+MAX_ATTEMPTS tops up vignettes that hit the cap with fewer than K valid programs."""
 import sys
 import threading
 import traceback
@@ -11,6 +14,7 @@ import stimuli
 
 K = int(sys.argv[1]) if len(sys.argv) > 1 else 10
 WORKERS = int(sys.argv[2]) if len(sys.argv) > 2 else 12
+MAX_ATTEMPTS = int(sys.argv[3]) if len(sys.argv) > 3 else 20
 lock = threading.Lock()
 
 
@@ -22,7 +26,7 @@ def log(msg):
 def job(sc):
     for _ in range(3):
         try:
-            v = msa.synthesize(sc, K=K, max_attempts=20, log=log)
+            v = msa.synthesize(sc, K=K, max_attempts=MAX_ATTEMPTS, log=log)
             log(f"DONE {sc.id} valid={len(v)}")
             return
         except Exception:  # transport failure: retry the scenario (resumes from cache)

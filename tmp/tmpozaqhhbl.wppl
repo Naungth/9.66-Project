@@ -1,0 +1,126 @@
+var __FLAGS = {o: true, c: true};
+
+var argMax = function(f, ar){ return maxWith(f, ar)[0] };
+var argMin = function(f, ar){ return minWith(f, ar)[0] };
+var mean = function(ar){ return sum(ar) / ar.length };
+var geometric = function(p) { return flip(p) ? 1 + geometric(p) : 1 };
+var any_previous_time_inclusive = function(e , current_t) { return any(function(x) {return x}, mapN(e, current_t)) };
+var any_previous_time_exclusive = function(e , current_t) { return any(function(x) {return x}, mapN(e, current_t - 1)) };
+var model = function() {
+    // BACKGROUND KNOWLEDGE
+    // Intrinsic strength is a constant underlying attribute of each athlete that varies widely between athletes.
+    var intrinsic_strength = mem(function({athlete}) {
+      var parameter_weak_prior = 0.33;
+      var parameter_average_prior = 0.33;
+      var parameter_strong_prior = 0.34;
+
+      // Arbitrary strength units centered around 100.
+      var weak_mean = 80;
+      var average_mean = 100;
+      var strong_mean = 130;
+      var parameter_intrinsic_strength_sd = 10;
+
+      var category_mean = categorical({ps: [parameter_weak_prior, parameter_average_prior, parameter_strong_prior],
+                                       vs: [weak_mean, average_mean, strong_mean]});
+      return Math.max(gaussian(category_mean, parameter_intrinsic_strength_sd), 0);
+    })
+
+    // An athlete's intrinsic strength rank out of n athletes is the number of other random athletes they are stronger than.
+    var intrinsic_strength_rank = function({athlete, out_of_n_athletes}) {
+      var random_athlete_ids = mapN(function(x) { return uniform(0, 1000) }, out_of_n_athletes - 1);
+      return sum(map(function(random_athlete_id) {
+        return intrinsic_strength({athlete: athlete}) > intrinsic_strength({athlete: random_athlete_id})
+      }, random_athlete_ids));
+    }
+
+    // Effort (0-100%) varies race to race: usually moderately high, sometimes low (slacking), sometimes very high (extra hard).
+    var effort_level_in_race = mem(function({athlete, race}) {
+      var parameter_low_effort_prior = 0.15;
+      var parameter_moderate_effort_prior = 0.7;
+      var parameter_high_effort_prior = 0.15;
+
+      var low_effort_mean = 30;       // percent
+      var moderate_effort_mean = 70;  // percent
+      var high_effort_mean = 95;      // percent
+
+      var effort_category = categorical({ps: [parameter_low_effort_prior, parameter_moderate_effort_prior, parameter_high_effort_prior],
+                                         vs: ['low', 'moderate', 'high']});
+      var effort_mean = effort_category == 'low' ? low_effort_mean :
+                        effort_category == 'moderate' ? moderate_effort_mean : high_effort_mean;
+      var effort_sd = effort_category == 'high' ? 5 : 10;
+
+      return Math.min(Math.max(gaussian(effort_mean, effort_sd), 0), 100);
+    })
+
+    // An athlete's rowing speed in a race is their intrinsic strength scaled by their effort.
+    // Normal (70%) effort means rowing at their strength; less effort -> fraction of strength; more effort -> beyond strength.
+    var athlete_speed_in_race = mem(function({athlete, race}) {
+      var normal_effort = 70; // percent
+      var effort_multiplier = effort_level_in_race({athlete: athlete, race: race}) / normal_effort;
+      return intrinsic_strength({athlete: athlete}) * effort_multiplier;
+    })
+
+    // A team's speed in a race is the average rowing speed of its members.
+    var team_speed_in_race = function({team, race}) {
+      return mean(map(function(athlete) {
+        return athlete_speed_in_race({athlete: athlete, race: race})
+      }, team));
+    }
+
+    // The team that rows the fastest in a given race wins.
+    var beat = function({team1, team2, race}) {
+      return team_speed_in_race({team: team1, race: race}) > team_speed_in_race({team: team2, race: race});
+    }
+
+    // A team loses if it did not beat the other team.
+    var lost = function({team1, team2, race}) {
+      return !beat({team1: team1, team2: team2, race: race});
+    }
+
+    // 0 = Team 1 definitely wins, 50 = even, 100 = Team 2 definitely wins: 100 * P(Team 2 wins).
+    var who_would_win_by_how_much = function({team1, team2, race}) {
+      var num_future_races_to_simulate = 100;
+      var random_future_race_ids = mapN(function(x) { return uniform(race + 1, 1000) }, num_future_races_to_simulate);
+      var races_won_by_team_2 = sum(map(function(random_future_race_id) {
+        return lost({team1: team1, team2: team2, race: random_future_race_id})
+      }, random_future_race_ids));
+      return 100 * races_won_by_team_2 / num_future_races_to_simulate;
+    }
+
+    // CONDITIONS
+    // In the first race, Peyton and Kay beat Fey and Lane.
+    
+    // In the second race, Peyton and Indiana beat Fey and Blake.
+    
+    // In the third race, Peyton and Taylor beat Fey and Harper.
+    
+
+    // QUERIES
+    // Query 1: Out of 100 random athletes, where do you think Peyton ranks in terms of intrinsic strength?
+    // Query 2: Out of 100 random athletes, where do you think Kay ranks in terms of intrinsic strength?
+    // Query 3: Out of 100 random athletes, where do you think Fey ranks in terms of intrinsic strength?
+    // Query 4: On a percentage scale from 0 to 100%, how much effort do you think Peyton put into the third race?
+    // Query 5: On a percentage scale from 0 to 100%, how much effort do you think Kay put into the third race?
+    // Query 6: On a percentage scale from 0 to 100%, how much effort do you think Fey put into the third race?
+    // Query 7: In a new race later this same day between Peyton and Kay (Team 1) and Indiana and Harper (Team 2), who would win and by how much?
+    // Query 8: In a new race later this same day between Peyton and Fey (Team 1) and Kay and Lane (Team 2), who would win and by how much?
+        condition(__FLAGS.o ? (beat({team1: ['peyton', 'kay'], team2: ['fey', 'lane'], race: 1})) : true);
+    condition(__FLAGS.o ? (beat({team1: ['peyton', 'indiana'], team2: ['fey', 'blake'], race: 2})) : true);
+    condition(__FLAGS.o ? (beat({team1: ['peyton', 'taylor'], team2: ['fey', 'harper'], race: 3})) : true);
+    return {query1: intrinsic_strength_rank({athlete: 'peyton', out_of_n_athletes: 100}), query2: intrinsic_strength_rank({athlete: 'kay', out_of_n_athletes: 100}), query3: intrinsic_strength_rank({athlete: 'fey', out_of_n_athletes: 100}), query4: effort_level_in_race({athlete: 'peyton', race: 3}), query5: effort_level_in_race({athlete: 'kay', race: 3}), query6: effort_level_in_race({athlete: 'fey', race: 3}), query7: who_would_win_by_how_much({team1: ['peyton', 'kay'], team2: ['indiana', 'harper'], race: 4}), query8: who_would_win_by_how_much({team1: ['peyton', 'fey'], team2: ['kay', 'lane'], race: 5})};
+}
+// Now we run the model and collect an estimate.
+
+var __run = function(useOutcomes, useConsiderations, particles) {
+  _.assign(__FLAGS, {o: useOutcomes, c: useConsiderations});
+  return Infer({method: 'SMC', particles: particles, rejuvSteps: 0}, model);
+};
+var __d = __run(true, true, 1000);
+var __support = __d.support();
+var __probs = map(function(s) { return Math.exp(__d.score(s)); }, __support);
+var __keys = _.keys(__support[0]);
+var __dc = false ? __run(false, true, 1000) : {normalizationConstant: 0};
+console.log('__RESULT__' + JSON.stringify({
+  logZ: __d.normalizationConstant, logZcons: __dc.normalizationConstant,
+  n_unique: __support.length, probs: __probs,
+  values: _.fromPairs(map(function(k) { return [k, map(function(s) { return s[k]; }, __support)]; }, __keys))}));

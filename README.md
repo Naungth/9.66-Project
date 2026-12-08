@@ -43,8 +43,48 @@ uv venv .venv && uv pip install --python .venv/bin/python numpy scipy pandas mat
 ```
 `tmp/test_analysis.py` checks the analysis code end to end on **simulated** programs (reference + noise). It is a code test only, not a result.
 
-## Status (2026-12-07)
-* Done: stimuli (135 vignettes), reference posteriors (135), LLM baseline (540/540, Claude Opus), MSA pipeline, SMC evidence, analysis code (tested).
-* Program synthesis now uses **Muse Glimmer 30B** via Together AI. Pilot (4 vignettes, 40 attempts): 78% of programs valid, about $0.015 per call; full run about $28.
-* The earlier Claude programs (synthesis there was mostly blocked by `reasoning_extraction` refusals) are set aside in `data/programs_opus/` and are not used.
-* Deviations from the paper: Muse Glimmer 30B instead of Llama-3.1-70B. Together reportedly retired Llama 70B from serverless on 2026-10-22 and names Muse Glimmer 30B as its replacement; it also fits the budget. The background/dependency-graph and model stages are merged into one call (the same prompt text, concatenated). A scale note is added so all programs answer on the human 0-100 scales. SMC is used instead of rejection sampling, because BMA needs marginal likelihoods. The plain-LLM baseline was run with Claude Opus, a different LM from MSA's.
+## Status (2026-12-07): complete
+All 135 vignettes have 10 valid Muse Glimmer 30B programs. Together AI spend for synthesis plus the Glimmer baseline was about $31.
+Commands: `run_msa.py 10 8`, then top-ups `run_msa.py 10 8 30` and `run_msa.py 10 8 50` for 4 new-consideration vignettes that needed more attempts.
+Program validity: stated 450/491 (92%), implicit 450/477 (94%), new considerations 450/647 (70%; most failures are "all particles have zero weight").
+Earlier Claude programs (mostly blocked by refusals) are set aside in `data/programs_opus/` and not used.
+
+## Results (`results/summary.json`, `results/figures/`, `logs/analysis.log`)
+MAE against the reference model (0-100 scale; 95% vignette-bootstrap CI), n = 45 vignettes per condition:
+
+| Method | Stated | Implicit | New considerations |
+|---|---|---|---|
+| MSA single (first valid) | 3.12 | 5.49 | 17.64 |
+| MSA single (any draw) | 3.11 | 5.61 | 16.96 [16.3, 17.7] |
+| Equal-weight K=3 / 5 / 10 | 2.56 / 2.47 / **2.37** | 5.18 / 5.07 / **5.01** | 12.29 / 11.09 / **10.17** [9.4, 11.0] |
+| BMA K=10 | 2.38 | 5.03 | 10.46 |
+| BMA (outcome evidence) K=10 | 2.38 | 5.03 | 10.44 |
+| LLM direct (Glimmer) | 5.89 | 7.48 | 14.91 |
+| LLM CoT (Glimmer) | 6.50 | 8.65 | 15.36 |
+| LLM direct (Opus) | 6.28 | 6.58 | 11.08 |
+
+1. **Averaging programs helps, and helps most when the background is new.** Going from a single program to K = 10 cuts MAE by 24% (stated), 11% (implicit) and 40% (new considerations). With new considerations, a single program is worse than the plain LLM, and the K = 10 average is better than it.
+2. **Evidence weighting adds nothing over equal weights.**
+   * Stated and implicit: the effective sample size is about 9.9 of 10, so the weights are nearly uniform. Every program conditions on the same canonical observations and gives them similar likelihoods.
+   * New considerations: the weights are more uneven (ESS about 7, maximum weight about 0.25), but BMA is slightly worse than equal weights (10.46 vs 10.17, CIs overlap). Weighting by outcome-conditional evidence does not change this.
+3. **Programs ignore the new considerations.**
+   * Only 23 of 450 valid new-consideration programs (5%) feed injury or fatigue into strength, effort or accuracy. The rest define it as an independent random event.
+   * Signature agreement on the new considerations is therefore about 0.5 for every MSA variant, against 0.79 for the Glimmer LLM and 0.94 for the Opus LLM.
+   * Mean effects: fatigue 0.4 points vs 25.4 for the reference; injury 0.8 vs 5.2.
+   * Averaging reduces variance but cannot add a causal link that no program has. Its gain on new considerations comes from averaging out each program's arbitrary priors.
+4. **Stated and implicit signatures are mostly preserved:** 0.95 / 1.00 for MSA K = 10. The LLM baselines score 1.0 there, but they have higher MAE and Wasserstein distance.
+5. **Disagreement as a warning signal is mixed.**
+   * Pooled over conditions, the leave-one-out SD across programs predicts single-program errors well: AUC 0.82 / 0.88 / 0.88 at τ = 10 / 15 / 20.
+   * Most of that comes from separating conditions, since new-consideration vignettes have both high disagreement and high error.
+   * Within a condition, item-level disagreement is informative for implicit background (AUC 0.70 / 0.76 / 0.88). It is weak for stated background, where errors are rare (base rate ≤ 4%). It is near chance for new considerations (about 0.54), because the programs agree on the same omission.
+
+Caveats:
+* "Human signatures" are the published Gerstenberg & Goodman effects, scored only where the reference model shows them, because no human responses are released.
+* The ground truth for new considerations is our reference model's own semantics for injury and fatigue.
+
+## Deviations from the paper
+* Muse Glimmer 30B instead of Llama-3.1-70B. Together reportedly retired Llama 70B from serverless on 2026-10-22 and names Muse Glimmer 30B as its replacement; it also fit the budget.
+* The background/dependency-graph and model stages are merged into one call (the same prompt text, concatenated).
+* A scale note is added so all programs answer on the human 0-100 scales.
+* SMC is used instead of rejection sampling, because BMA needs marginal likelihoods.
+* The Glimmer plain-LLM baseline is the same-LM comparison; the earlier Claude Opus baseline is reported as an extra.

@@ -1,0 +1,27 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\n// In the first match, Drew and Lane beat Casey and Robin.\ncondition(beat({team1:['drew','lane'], team2:['casey','robin'], match:1}))\n// In the second match, Lane and Indiana beat Casey and Robin.\ncondition(beat({team1:['lane','indiana'], team2:['casey','robin'], match:2}))\n// In the third match, Lane and Avery beat Casey and Robin.\ncondition(beat({team1:['lane','avery'], team2:['casey','robin'], match:3}))\n// Drew injured a shoulder right before the first match.\ncondition(injured_shoulder_before_match({athlete:'drew', match:1}))\n// Casey was feeling very fatigued during the first match.\ncondition(feeling_very_fatigued_during_match({athlete:'casey', match:1}))\n\n// QUERIES\n// Query 1: Out of 100 random athletes, where do you think Drew ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'drew', out_of_n_athletes:100})\n// Query 2: Out of 100 random athletes, where do you think Lane ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'lane', out_of_n_athletes:100})\n// Query 3: Out of 100 random athletes, where do you think Casey ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'casey', out_of_n_athletes:100})\n// Query 4: On a percentage scale from 0 to 100%, how much effort do you think Drew put into the first match?\neffort_level_in_match({athlete:'drew', match:1})\n// Query 5: On a percentage scale from 0 to 100%, how much effort do you think Lane put into the first match?\neffort_level_in_match({athlete:'lane', match:1})\n// Query 6: On a percentage scale from 0 to 100%, how much effort do you think Casey put into the first match?\neffort_level_in_match({athlete:'casey', match:1})\n// Query 7: In a new match later this same day between Drew and Lane (Team 1) and Indiana and Casey (Team 2), who would win and by how much?\nwho_would_win_by_how_much({team1:['drew','lane'], team2:['indiana','casey'], match:4})\n// Query 8: In a new match later this same day between Drew and Casey (Team 1) and Lane and Robin (Team 2), who would win and by how much?\nwho_would_win_by_how_much({team1:['drew','casey'], team2:['lane','robin'], match:5})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(beat({team1:['drew','lane'], team2:['casey','robin'], match:1}))",
+  "condition(beat({team1:['lane','indiana'], team2:['casey','robin'], match:2}))",
+  "condition(beat({team1:['lane','avery'], team2:['casey','robin'], match:3}))",
+  "condition(injured_shoulder_before_match({athlete:'drew', match:1}))",
+  "condition(feeling_very_fatigued_during_match({athlete:'casey', match:1}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete:'drew', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'lane', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'casey', out_of_n_athletes:100})",
+  "effort_level_in_match({athlete:'drew', match:1})",
+  "effort_level_in_match({athlete:'lane', match:1})",
+  "effort_level_in_match({athlete:'casey', match:1})",
+  "who_would_win_by_how_much({team1:['drew','lane'], team2:['indiana','casey'], match:4})",
+  "who_would_win_by_how_much({team1:['drew','casey'], team2:['lane','robin'], match:5})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome",
+  "consideration",
+  "consideration"
+ ]
+}

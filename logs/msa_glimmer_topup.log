@@ -1,0 +1,189 @@
+DONE implicit/canoe-race_effort_team-confounded-opponent-11-dec_win_how_much_implicit_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-confounded-opponent-11-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-confounded-opponent-11-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-confounded-opponent-11-dec_win_how_much_explicit_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-confounded-opponent-11-dec_win_how_much_explicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-confounded-opponent-11-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-confounded-opponent-11-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-confounded-opponent-11-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-confounded-opponent-12-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-confounded-opponent-12-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-confounded-opponent-11-dec_win_how_much_novel_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-confounded-opponent-12-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-confounded-opponent-12-dec_win_how_much_explicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-confounded-opponent-12-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-confounded-opponent-12-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-confounded-opponent-12-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-confounded-opponent-12-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-confounded-opponent-12-dec_win_how_much_novel_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-confounded-partner-10-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-confounded-partner-10-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-confounded-partner-10-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-confounded-partner-10-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-confounded-partner-10-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-confounded-partner-10-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-confounded-partner-10-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-confounded-partner-10-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-confounded-partner-9-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-confounded-partner-9-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-confounded-partner-9-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-confounded-partner-10-dec_win_how_much_novel_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-confounded-partner-9-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-confounded-partner-9-dec_win_how_much_implicit_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-confounded-partner-9-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-confounded-partner-9-dec_win_how_much_explicit_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-diverse-17-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-diverse-17-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-diverse-17-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-confounded-partner-9-dec_win_how_much_novel_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-confounded-partner-9-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-diverse-17-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-diverse-17-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-diverse-17-dec_win_how_much_implicit_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-explain-away-11-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-diverse-17-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-explain-away-11-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-diverse-17-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-diverse-17-dec_win_how_much_explicit_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-explain-away-11-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-explain-away-11-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-explain-away-11-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-explain-away-11-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-explain-away-11-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-explain-away-11-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-explain-away-11-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-explain-away-11b-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-explain-away-11b-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-explain-away-11b-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-explain-away-11b-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-explain-away-11b-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-explain-away-11b-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-explain-away-11b-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-explain-away-11b-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-explain-away-confounded-opponent-partner-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-explain-away-11b-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-explain-away-confounded-opponent-partner-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-explain-away-diverse-confounded-partner-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-explain-away-diverse-confounded-partner-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_implicit_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-round-robin-19-dec_win_how_much_explicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-round-robin-19-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-round-robin-19-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-round-robin-19-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-round-robin-19-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-round-robin-19-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-round-robin-19-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-round-robin-19-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-round-robin-19-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-round-robin-20-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-round-robin-20-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-round-robin-20-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-round-robin-20-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-round-robin-20-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-round-robin-20-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-round-robin-20-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-round-robin-20-dec_win_how_much_explicit_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-strong-indirect-13-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-round-robin-20-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-strong-indirect-13-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-strong-indirect-13-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-strong-indirect-13-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-strong-indirect-13-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-strong-indirect-13-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-strong-indirect-13-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-strong-indirect-13-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-strong-indirect-14-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-strong-indirect-13-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-strong-indirect-14-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-strong-indirect-14-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-strong-indirect-14-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-strong-indirect-14-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-strong-indirect-14-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-strong-indirect-14-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-strong-indirect-14-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-strong-indirect-14-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-weak-indirect-15-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-weak-indirect-15-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-weak-indirect-15-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-weak-indirect-15-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-weak-indirect-15-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-weak-indirect-15-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-weak-indirect-15-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-weak-indirect-15-dec_win_how_much_implicit_continuous_variable valid=10
+DONE explicit/biathalon_shooting-accuracy_team-weak-indirect-16-dec_win_how_much_explicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-weak-indirect-15-dec_win_how_much_novel_continuous_variable valid=10
+DONE implicit/biathalon_shooting-accuracy_team-weak-indirect-16-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/biathalon_shooting-accuracy_team-weak-indirect-16-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/canoe-race_effort_team-weak-indirect-16-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/canoe-race_effort_team-weak-indirect-16-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/canoe-race_effort_team-weak-indirect-16-dec_win_how_much_novel_continuous_variable valid=10
+DONE explicit/tug-of-war_effort_team-weak-indirect-16-dec_win_how_much_explicit_continuous_variable valid=10
+DONE implicit/tug-of-war_effort_team-weak-indirect-16-dec_win_how_much_implicit_continuous_variable valid=10
+DONE novel/tug-of-war_effort_team-weak-indirect-16-dec_win_how_much_novel_continuous_variable valid=10
+novel/biathlon/explain-away-diverse-confounded-partner attempt 20: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 20: ok logZ=-9.88
+DONE novel/tug-of-war_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_novel_continuous_variable valid=10
+novel/biathlon/explain-away-confounded-opponent-partner attempt 20: ok logZ=-12.16
+novel/canoe/explain-away-confounded-opponent-partner attempt 20: ok logZ=-10.85
+novel/biathlon/explain-away-diverse-confounded-partner attempt 21: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/biathlon/explain-away-confounded-opponent-partner attempt 21: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/explain-away-confounded-opponent-partner attempt 21: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/explain-away-diverse-confounded-partner attempt 22: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/explain-away-confounded-opponent-partner attempt 22: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/explain-away-confounded-opponent-partner attempt 22: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/biathlon/explain-away-diverse-confounded-partner attempt 23: ok logZ=-10.26
+novel/canoe/explain-away-confounded-opponent-partner attempt 23: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/explain-away-diverse-confounded-partner attempt 24: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/explain-away-confounded-opponent-partner attempt 23: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/explain-away-confounded-opponent-partner attempt 24: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/biathlon/explain-away-diverse-confounded-partner attempt 25: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/explain-away-confounded-opponent-partner attempt 24: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/explain-away-confounded-opponent-partner attempt 25: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/explain-away-confounded-opponent-partner attempt 25: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/explain-away-diverse-confounded-partner attempt 26: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/explain-away-confounded-opponent-partner attempt 26: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/biathlon/explain-away-diverse-confounded-partner attempt 27: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/explain-away-confounded-opponent-partner attempt 26: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/explain-away-confounded-opponent-partner attempt 27: ok logZ=-8.82
+novel/biathlon/explain-away-confounded-opponent-partner attempt 27: ok logZ=-9.71
+novel/canoe/explain-away-confounded-opponent-partner attempt 28: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/explain-away-diverse-confounded-partner attempt 28: ok logZ=-12.14
+novel/biathlon/explain-away-confounded-opponent-partner attempt 28: ok logZ=-9.94
+novel/canoe/explain-away-confounded-opponent-partner attempt 29: ok logZ=-9.42
+DONE novel/canoe-race_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_novel_continuous_variable valid=10
+novel/biathlon/explain-away-diverse-confounded-partner attempt 29: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+DONE novel/biathalon_shooting-accuracy_team-explain-away-diverse-confounded-partner-dec_win_how_much_novel_continuous_variable valid=8
+novel/biathlon/explain-away-confounded-opponent-partner attempt 29: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+DONE novel/biathalon_shooting-accuracy_team-explain-away-confounded-opponent-partner-dec_win_how_much_novel_continuous_variable valid=9
+ALL DONE

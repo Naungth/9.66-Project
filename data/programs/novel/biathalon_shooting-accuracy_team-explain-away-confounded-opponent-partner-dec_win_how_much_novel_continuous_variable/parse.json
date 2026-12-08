@@ -1,0 +1,31 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\n// In the first round, Quinn and Lane beat Ness and Drew.\ncondition(beat({team1:['quinn','lane'], team2:['ness','drew'], round:1}))\n// In the second round, Quinn and Lane lost to Ness and Drew.\ncondition(lost({team1:['quinn','lane'], team2:['ness','drew'], round:2}))\n// In the third round, Quinn and Lane beat Ness and Indiana.\ncondition(beat({team1:['quinn','lane'], team2:['ness','indiana'], round:3}))\n// In the fourth round, Quinn and Lane beat Ness and Ollie.\ncondition(beat({team1:['quinn','lane'], team2:['ness','ollie'], round:4}))\n// In the fifth round, Quinn and Lane beat Ness and Sam.\ncondition(beat({team1:['quinn','lane'], team2:['ness','sam'], round:5}))\n// Quinn injured a knee right before the second round.\ncondition(injured_knee_before_round({athlete:'quinn', round:2}))\n// Ness's hands were numb from the cold during the second round.\ncondition(hands_numb_from_cold_during_round({athlete:'ness', round:2}))\n\n// QUERIES\n// Query 1: Out of 100 random athletes, where do you think Quinn ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'quinn', out_of_n_athletes:100})\n// Query 2: Out of 100 random athletes, where do you think Lane ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'lane', out_of_n_athletes:100})\n// Query 3: Out of 100 random athletes, where do you think Ness ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'ness', out_of_n_athletes:100})\n// Query 4: On a percentage scale from 0 to 100%, how accurate do you think Quinn was at shooting in the second round?\nshooting_accuracy_in_round({athlete:'quinn', round:2})\n// Query 5: On a percentage scale from 0 to 100%, how accurate do you think Lane was at shooting in the second round?\nshooting_accuracy_in_round({athlete:'lane', round:2})\n// Query 6: On a percentage scale from 0 to 100%, how accurate do you think Ness was at shooting in the second round?\nshooting_accuracy_in_round({athlete:'ness', round:2})\n// Query 7: In a new round later this same day between Quinn and Lane (Team 1) and Ness and Drew (Team 2), who would win and by how much?\nwho_would_win_by_how_much({team1:['quinn','lane'], team2:['ness','drew'], round:6})\n// Query 8: In a new round later this same day between Quinn and Lane (Team 1) and Drew and Indiana (Team 2), who would win and by how much?\nwho_would_win_by_how_much({team1:['quinn','lane'], team2:['drew','indiana'], round:7})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(beat({team1:['quinn','lane'], team2:['ness','drew'], round:1}))",
+  "condition(lost({team1:['quinn','lane'], team2:['ness','drew'], round:2}))",
+  "condition(beat({team1:['quinn','lane'], team2:['ness','indiana'], round:3}))",
+  "condition(beat({team1:['quinn','lane'], team2:['ness','ollie'], round:4}))",
+  "condition(beat({team1:['quinn','lane'], team2:['ness','sam'], round:5}))",
+  "condition(injured_knee_before_round({athlete:'quinn', round:2}))",
+  "condition(hands_numb_from_cold_during_round({athlete:'ness', round:2}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete:'quinn', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'lane', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'ness', out_of_n_athletes:100})",
+  "shooting_accuracy_in_round({athlete:'quinn', round:2})",
+  "shooting_accuracy_in_round({athlete:'lane', round:2})",
+  "shooting_accuracy_in_round({athlete:'ness', round:2})",
+  "who_would_win_by_how_much({team1:['quinn','lane'], team2:['ness','drew'], round:6})",
+  "who_would_win_by_how_much({team1:['quinn','lane'], team2:['drew','indiana'], round:7})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome",
+  "outcome",
+  "outcome",
+  "consideration",
+  "consideration"
+ ]
+}

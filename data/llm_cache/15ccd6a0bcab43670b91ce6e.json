@@ -1,0 +1,1 @@
+{"model": "opus", "tag": "apitest", "text": "OK", "usage": {"input_tokens": 18, "output_tokens": 4}, "backend": "api", "ms": 596}

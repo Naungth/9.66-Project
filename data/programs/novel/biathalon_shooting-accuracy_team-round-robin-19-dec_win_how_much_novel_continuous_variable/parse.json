@@ -1,0 +1,27 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\n// In the first round, Jamie and Willow beat Blake and Emery.\ncondition(beat({team1:['jamie','willow'], team2:['blake','emery'], round:1}))\n// In the second round, Jamie and Blake beat Willow and Emery.\ncondition(beat({team1:['jamie','blake'], team2:['willow','emery'], round:2}))\n// In the third round, Jamie and Emery beat Willow and Blake.\ncondition(beat({team1:['jamie','emery'], team2:['willow','blake'], round:3}))\n// Jamie injured a knee right before the second round.\ncondition(injured_knee_before_round({athlete:'jamie', round:2}))\n// Emery's hands were numb from the cold during the second round.\ncondition(hands_numb_from_cold_during_round({athlete:'emery', round:2}))\n\n// QUERIES\n// Query 1: Out of 100 random athletes, where do you think Jamie ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'jamie', out_of_n_athletes:100})\n// Query 2: Out of 100 random athletes, where do you think Willow ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'willow', out_of_n_athletes:100})\n// Query 3: Out of 100 random athletes, where do you think Emery ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'emery', out_of_n_athletes:100})\n// Query 4: On a percentage scale from 0 to 100%, how accurate do you think Jamie was at shooting in the second round?\nshooting_accuracy_in_round({athlete:'jamie', round:2})\n// Query 5: On a percentage scale from 0 to 100%, how accurate do you think Willow was at shooting in the second round?\nshooting_accuracy_in_round({athlete:'willow', round:2})\n// Query 6: On a percentage scale from 0 to 100%, how accurate do you think Emery was at shooting in the second round?\nshooting_accuracy_in_round({athlete:'emery', round:2})\n// Query 7: In a new round later this same day between Jamie and Willow (Team 1) and Blake and Taylor (Team 2), who would win and by how much?\nwho_would_win_by_how_much({team1:['jamie','willow'], team2:['blake','taylor'], round:4})\n// Query 8: In a new round later this same day between Jamie and Blake (Team 1) and Willow and Taylor (Team 2), who would win and by how much?\nwho_would_win_by_how_much({team1:['jamie','blake'], team2:['willow','taylor'], round:5})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(beat({team1:['jamie','willow'], team2:['blake','emery'], round:1}))",
+  "condition(beat({team1:['jamie','blake'], team2:['willow','emery'], round:2}))",
+  "condition(beat({team1:['jamie','emery'], team2:['willow','blake'], round:3}))",
+  "condition(injured_knee_before_round({athlete:'jamie', round:2}))",
+  "condition(hands_numb_from_cold_during_round({athlete:'emery', round:2}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete:'jamie', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'willow', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'emery', out_of_n_athletes:100})",
+  "shooting_accuracy_in_round({athlete:'jamie', round:2})",
+  "shooting_accuracy_in_round({athlete:'willow', round:2})",
+  "shooting_accuracy_in_round({athlete:'emery', round:2})",
+  "who_would_win_by_how_much({team1:['jamie','willow'], team2:['blake','taylor'], round:4})",
+  "who_would_win_by_how_much({team1:['jamie','blake'], team2:['willow','taylor'], round:5})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome",
+  "consideration",
+  "consideration"
+ ]
+}

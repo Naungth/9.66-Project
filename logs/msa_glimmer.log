@@ -1,0 +1,1935 @@
+implicit/tug-of-war/confounded-opponent-11 attempt 0: ok logZ=-1.61
+implicit/biathlon/confounded-opponent-11 attempt 0: ok logZ=-1.58
+novel/canoe/confounded-opponent-11 attempt 0: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/confounded-opponent-11 attempt 0: ok logZ=-1.75
+implicit/canoe/confounded-opponent-11 attempt 0: ok logZ=-1.50
+novel/biathlon/confounded-opponent-11 attempt 0: ok logZ=-7.45
+explicit/tug-of-war/confounded-opponent-11 attempt 0: ok logZ=-1.74
+explicit/biathlon/confounded-opponent-11 attempt 0: ok logZ=-1.44
+explicit/canoe/confounded-opponent-11 attempt 1: ok logZ=-1.70
+implicit/biathlon/confounded-opponent-11 attempt 1: ok logZ=-1.65
+novel/canoe/confounded-opponent-11 attempt 1: ok logZ=-6.59
+implicit/canoe/confounded-opponent-11 attempt 1: ok logZ=-1.63
+implicit/tug-of-war/confounded-opponent-11 attempt 1: ok logZ=-1.61
+explicit/tug-of-war/confounded-opponent-11 attempt 1: ok logZ=-1.75
+explicit/biathlon/confounded-opponent-11 attempt 1: ok logZ=-1.44
+explicit/canoe/confounded-opponent-11 attempt 2: ok logZ=-1.71
+implicit/biathlon/confounded-opponent-11 attempt 2: ok logZ=-1.58
+novel/biathlon/confounded-opponent-11 attempt 1: ok logZ=-10.05
+novel/canoe/confounded-opponent-11 attempt 2: ok logZ=-8.06
+implicit/canoe/confounded-opponent-11 attempt 2: ok logZ=-1.61
+explicit/tug-of-war/confounded-opponent-11 attempt 2: ok logZ=-1.73
+implicit/tug-of-war/confounded-opponent-11 attempt 2: ok logZ=-1.61
+explicit/canoe/confounded-opponent-11 attempt 3: ok logZ=-1.75
+implicit/biathlon/confounded-opponent-11 attempt 3: ok logZ=-1.62
+novel/biathlon/confounded-opponent-11 attempt 2: ok logZ=-7.82
+explicit/biathlon/confounded-opponent-11 attempt 2: ok logZ=-1.37
+implicit/canoe/confounded-opponent-11 attempt 3: ok logZ=-1.61
+explicit/tug-of-war/confounded-opponent-11 attempt 3: ok logZ=-1.93
+explicit/canoe/confounded-opponent-11 attempt 4: ok logZ=-1.90
+implicit/biathlon/confounded-opponent-11 attempt 4: ok logZ=-1.63
+novel/canoe/confounded-opponent-11 attempt 3: ok logZ=-8.59
+implicit/tug-of-war/confounded-opponent-11 attempt 3: ok logZ=-1.56
+novel/biathlon/confounded-opponent-11 attempt 3: ok logZ=-8.60
+explicit/biathlon/confounded-opponent-11 attempt 3: ok logZ=-1.37
+novel/canoe/confounded-opponent-11 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/biathlon/confounded-opponent-11 attempt 5: ok logZ=-1.67
+explicit/tug-of-war/confounded-opponent-11 attempt 4: ok logZ=-1.72
+implicit/canoe/confounded-opponent-11 attempt 4: ok logZ=-1.61
+explicit/canoe/confounded-opponent-11 attempt 5: ok logZ=-1.69
+implicit/tug-of-war/confounded-opponent-11 attempt 4: ok logZ=-1.55
+explicit/biathlon/confounded-opponent-11 attempt 4: ok logZ=-1.37
+novel/biathlon/confounded-opponent-11 attempt 4: ok logZ=-8.67
+implicit/tug-of-war/confounded-opponent-11 attempt 5: ok logZ=-1.61
+implicit/canoe/confounded-opponent-11 attempt 5: ok logZ=-1.61
+explicit/canoe/confounded-opponent-11 attempt 6: ok logZ=-1.80
+explicit/tug-of-war/confounded-opponent-11 attempt 5: ok logZ=-1.75
+implicit/biathlon/confounded-opponent-11 attempt 6: ok logZ=-1.77
+explicit/biathlon/confounded-opponent-11 attempt 5: ok logZ=-1.37
+novel/canoe/confounded-opponent-11 attempt 5: ok logZ=-8.44
+novel/biathlon/confounded-opponent-11 attempt 5: ok logZ=-7.36
+explicit/canoe/confounded-opponent-11 attempt 7: ok logZ=-1.71
+implicit/tug-of-war/confounded-opponent-11 attempt 6: ok logZ=-1.55
+implicit/biathlon/confounded-opponent-11 attempt 7: ok logZ=-1.62
+implicit/canoe/confounded-opponent-11 attempt 6: ok logZ=-1.68
+explicit/tug-of-war/confounded-opponent-11 attempt 6: ok logZ=-1.78
+novel/canoe/confounded-opponent-11 attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/canoe/confounded-opponent-11 attempt 8: ok logZ=-1.75
+explicit/biathlon/confounded-opponent-11 attempt 6: ok logZ=-1.37
+implicit/biathlon/confounded-opponent-11 attempt 8: ok logZ=-1.62
+implicit/tug-of-war/confounded-opponent-11 attempt 7: ok logZ=-1.61
+implicit/canoe/confounded-opponent-11 attempt 7: ok logZ=-1.61
+novel/biathlon/confounded-opponent-11 attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/tug-of-war/confounded-opponent-11 attempt 7: ok logZ=-1.81
+novel/canoe/confounded-opponent-11 attempt 7: ok logZ=-6.21
+explicit/canoe/confounded-opponent-11 attempt 9: ok logZ=-1.69
+DONE explicit/canoe-race_effort_team-confounded-opponent-11-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/tug-of-war/confounded-opponent-11 attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/biathlon/confounded-opponent-11 attempt 9: ok logZ=-1.63
+DONE implicit/biathalon_shooting-accuracy_team-confounded-opponent-11-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/canoe/confounded-opponent-11 attempt 8: ok logZ=-1.61
+explicit/biathlon/confounded-opponent-11 attempt 7: ok logZ=-1.37
+novel/biathlon/confounded-opponent-11 attempt 7: ok logZ=-9.45
+novel/canoe/confounded-opponent-11 attempt 8: ok logZ=-8.63
+explicit/tug-of-war/confounded-opponent-11 attempt 8: ok logZ=-1.80
+implicit/tug-of-war/confounded-opponent-11 attempt 9: ok logZ=-1.61
+novel/tug-of-war/confounded-opponent-11 attempt 0: ok logZ=-7.74
+explicit/biathlon/confounded-opponent-11 attempt 8: ok logZ=-1.37
+explicit/biathlon/confounded-opponent-12 attempt 0: ok logZ=-1.57
+novel/biathlon/confounded-opponent-11 attempt 8: ok logZ=-8.60
+explicit/tug-of-war/confounded-opponent-11 attempt 9: ok logZ=-1.71
+DONE explicit/tug-of-war_effort_team-confounded-opponent-11-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/canoe/confounded-opponent-11 attempt 9: ok logZ=-1.55
+DONE implicit/canoe-race_effort_team-confounded-opponent-11-dec_win_how_much_implicit_continuous_variable valid=10
+novel/canoe/confounded-opponent-11 attempt 9: ok logZ=-8.18
+implicit/tug-of-war/confounded-opponent-11 attempt 10: ok logZ=-1.50
+DONE implicit/tug-of-war_effort_team-confounded-opponent-11-dec_win_how_much_implicit_continuous_variable valid=10
+novel/tug-of-war/confounded-opponent-11 attempt 1: ok logZ=-8.03
+explicit/biathlon/confounded-opponent-11 attempt 9: ok logZ=-1.37
+DONE explicit/biathalon_shooting-accuracy_team-confounded-opponent-11-dec_win_how_much_explicit_continuous_variable valid=10
+novel/biathlon/confounded-opponent-11 attempt 9: ok logZ=-7.59
+explicit/biathlon/confounded-opponent-12 attempt 1: ok logZ=-1.57
+novel/canoe/confounded-opponent-11 attempt 10: ok logZ=-6.45
+implicit/biathlon/confounded-opponent-12 attempt 0: ok logZ=-1.59
+explicit/canoe/confounded-opponent-12 attempt 0: ok logZ=-1.69
+novel/tug-of-war/confounded-opponent-11 attempt 2: ok logZ=-7.71
+novel/biathlon/confounded-opponent-12 attempt 0: ok logZ=-8.19
+explicit/biathlon/confounded-opponent-12 attempt 2: ok logZ=-1.54
+novel/biathlon/confounded-opponent-11 attempt 10: ok logZ=-8.22
+DONE novel/biathalon_shooting-accuracy_team-confounded-opponent-11-dec_win_how_much_novel_continuous_variable valid=10
+novel/canoe/confounded-opponent-11 attempt 11: ok logZ=-7.56
+implicit/canoe/confounded-opponent-12 attempt 0: ok logZ=-1.68
+explicit/canoe/confounded-opponent-12 attempt 1: ok logZ=-1.74
+implicit/biathlon/confounded-opponent-12 attempt 1: ok logZ=-1.78
+novel/tug-of-war/confounded-opponent-11 attempt 3: ok logZ=-8.64
+novel/biathlon/confounded-opponent-12 attempt 1: ok logZ=-8.50
+explicit/biathlon/confounded-opponent-12 attempt 3: ok logZ=-1.54
+novel/canoe/confounded-opponent-11 attempt 12: ok logZ=-7.76
+DONE novel/canoe-race_effort_team-confounded-opponent-11-dec_win_how_much_novel_continuous_variable valid=10
+explicit/canoe/confounded-opponent-12 attempt 2: ok logZ=-1.87
+implicit/biathlon/confounded-opponent-12 attempt 2: ok logZ=-1.85
+implicit/canoe/confounded-opponent-12 attempt 1: ok logZ=-1.68
+novel/canoe/confounded-opponent-12 attempt 0: ok logZ=-7.61
+explicit/biathlon/confounded-opponent-12 attempt 4: ok logZ=-1.54
+novel/biathlon/confounded-opponent-12 attempt 2: ok logZ=-7.85
+implicit/biathlon/confounded-opponent-12 attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/tug-of-war/confounded-opponent-11 attempt 4: ok logZ=-7.63
+novel/canoe/confounded-opponent-12 attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/confounded-opponent-12 attempt 3: ok logZ=-1.90
+explicit/tug-of-war/confounded-opponent-12 attempt 0: ok logZ=-1.87
+implicit/canoe/confounded-opponent-12 attempt 2: ok logZ=-1.68
+novel/biathlon/confounded-opponent-12 attempt 3: ok logZ=-8.50
+implicit/biathlon/confounded-opponent-12 attempt 4: ok logZ=-1.57
+novel/tug-of-war/confounded-opponent-11 attempt 5: ok logZ=-7.11
+explicit/canoe/confounded-opponent-12 attempt 4: ok logZ=-1.69
+explicit/biathlon/confounded-opponent-12 attempt 5: ok logZ=-1.59
+novel/canoe/confounded-opponent-12 attempt 2: ok logZ=-6.89
+explicit/tug-of-war/confounded-opponent-12 attempt 1: ok logZ=-1.67
+implicit/canoe/confounded-opponent-12 attempt 3: ok logZ=-1.68
+novel/tug-of-war/confounded-opponent-11 attempt 6: ok logZ=-8.57
+implicit/biathlon/confounded-opponent-12 attempt 5: ok logZ=-1.59
+explicit/canoe/confounded-opponent-12 attempt 5: ok logZ=-1.67
+explicit/biathlon/confounded-opponent-12 attempt 6: ok logZ=-1.54
+novel/biathlon/confounded-opponent-12 attempt 4: ok logZ=-9.41
+novel/canoe/confounded-opponent-12 attempt 3: ok logZ=-7.56
+explicit/tug-of-war/confounded-opponent-12 attempt 2: ok logZ=-1.80
+implicit/canoe/confounded-opponent-12 attempt 4: ok logZ=-1.68
+implicit/biathlon/confounded-opponent-12 attempt 6: ok logZ=-1.57
+novel/tug-of-war/confounded-opponent-11 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/confounded-opponent-12 attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/canoe/confounded-opponent-12 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/confounded-opponent-12 attempt 3: ok logZ=-1.80
+novel/biathlon/confounded-opponent-12 attempt 5: ok logZ=-9.42
+explicit/biathlon/confounded-opponent-12 attempt 7: ok logZ=-1.54
+novel/tug-of-war/confounded-opponent-11 attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/canoe/confounded-opponent-12 attempt 5: ok logZ=-1.49
+explicit/canoe/confounded-opponent-12 attempt 7: ok logZ=-1.69
+implicit/biathlon/confounded-opponent-12 attempt 7: ok logZ=-1.56
+explicit/tug-of-war/confounded-opponent-12 attempt 4: ok logZ=-1.69
+novel/canoe/confounded-opponent-12 attempt 5: ok logZ=-7.86
+explicit/biathlon/confounded-opponent-12 attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/canoe/confounded-opponent-12 attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/tug-of-war/confounded-opponent-11 attempt 9: ok logZ=-8.54
+novel/biathlon/confounded-opponent-12 attempt 6: ok logZ=-7.12
+implicit/canoe/confounded-opponent-12 attempt 6: ok logZ=-1.74
+implicit/biathlon/confounded-opponent-12 attempt 8: ok logZ=-1.75
+explicit/tug-of-war/confounded-opponent-12 attempt 5: INVALID query4 out of range [16.15, 122.19]
+novel/canoe/confounded-opponent-12 attempt 6: ok logZ=-7.12
+explicit/canoe/confounded-opponent-12 attempt 9: ok logZ=-1.69
+explicit/biathlon/confounded-opponent-12 attempt 9: ok logZ=-1.54
+implicit/canoe/confounded-opponent-12 attempt 7: ok logZ=-1.68
+novel/tug-of-war/confounded-opponent-11 attempt 10: ok logZ=-7.08
+novel/biathlon/confounded-opponent-12 attempt 7: ok logZ=-8.32
+explicit/canoe/confounded-opponent-12 attempt 10: ok logZ=-1.80
+explicit/tug-of-war/confounded-opponent-12 attempt 6: ok logZ=-1.69
+implicit/biathlon/confounded-opponent-12 attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/canoe/confounded-opponent-12 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/biathlon/confounded-opponent-12 attempt 10: ok logZ=-1.57
+DONE explicit/biathalon_shooting-accuracy_team-confounded-opponent-12-dec_win_how_much_explicit_continuous_variable valid=10
+novel/tug-of-war/confounded-opponent-11 attempt 11: ok logZ=-8.15
+DONE novel/tug-of-war_effort_team-confounded-opponent-11-dec_win_how_much_novel_continuous_variable valid=10
+implicit/canoe/confounded-opponent-12 attempt 8: ok logZ=-1.68
+explicit/canoe/confounded-opponent-12 attempt 11: ok logZ=-1.80
+DONE explicit/canoe-race_effort_team-confounded-opponent-12-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/tug-of-war/confounded-opponent-12 attempt 7: ok logZ=-1.79
+novel/canoe/confounded-opponent-12 attempt 8: ok logZ=-9.39
+implicit/biathlon/confounded-opponent-12 attempt 10: ok logZ=-1.59
+novel/biathlon/confounded-opponent-12 attempt 8: ok logZ=-10.13
+implicit/canoe/confounded-opponent-12 attempt 9: ok logZ=-1.68
+DONE implicit/canoe-race_effort_team-confounded-opponent-12-dec_win_how_much_implicit_continuous_variable valid=10
+novel/tug-of-war/confounded-opponent-12 attempt 0: ok logZ=-7.91
+explicit/tug-of-war/confounded-opponent-12 attempt 8: ok logZ=-1.68
+explicit/biathlon/confounded-partner-10 attempt 0: ok logZ=-1.58
+implicit/tug-of-war/confounded-opponent-12 attempt 0: ok logZ=-1.49
+novel/canoe/confounded-opponent-12 attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/biathlon/confounded-opponent-12 attempt 11: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/tug-of-war/confounded-opponent-12 attempt 1: ok logZ=-7.77
+implicit/biathlon/confounded-partner-10 attempt 0: ok logZ=-1.70
+novel/biathlon/confounded-opponent-12 attempt 9: ok logZ=-8.53
+DONE novel/biathalon_shooting-accuracy_team-confounded-opponent-12-dec_win_how_much_novel_continuous_variable valid=10
+novel/canoe/confounded-opponent-12 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/biathlon/confounded-opponent-12 attempt 12: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/confounded-partner-10 attempt 1: ok logZ=-1.48
+implicit/tug-of-war/confounded-opponent-12 attempt 1: ok logZ=-1.68
+explicit/tug-of-war/confounded-opponent-12 attempt 9: ok logZ=-1.70
+novel/tug-of-war/confounded-opponent-12 attempt 2: ok logZ=-7.13
+implicit/biathlon/confounded-partner-10 attempt 1: ok logZ=-1.70
+implicit/biathlon/confounded-opponent-12 attempt 13: ok logZ=-1.57
+DONE implicit/biathalon_shooting-accuracy_team-confounded-opponent-12-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/biathlon/confounded-partner-10 attempt 2: ok logZ=-1.58
+implicit/tug-of-war/confounded-opponent-12 attempt 2: ok logZ=-1.68
+novel/canoe/confounded-opponent-12 attempt 11: ok logZ=-9.60
+explicit/tug-of-war/confounded-opponent-12 attempt 10: ok logZ=-1.65
+DONE explicit/tug-of-war_effort_team-confounded-opponent-12-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/biathlon/confounded-partner-10 attempt 2: ok logZ=-1.49
+novel/biathlon/confounded-partner-10 attempt 0: ok logZ=-8.55
+novel/tug-of-war/confounded-opponent-12 attempt 3: ok logZ=-8.57
+explicit/biathlon/confounded-partner-10 attempt 3: ok logZ=-1.61
+explicit/canoe/confounded-partner-10 attempt 0: ok logZ=-1.79
+novel/canoe/confounded-opponent-12 attempt 12: ok logZ=-7.85
+implicit/tug-of-war/confounded-opponent-12 attempt 3: ok logZ=-1.68
+implicit/biathlon/confounded-partner-10 attempt 3: ok logZ=-1.70
+implicit/canoe/confounded-partner-10 attempt 0: ok logZ=-1.69
+novel/tug-of-war/confounded-opponent-12 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/confounded-partner-10 attempt 1: ok logZ=-1.82
+novel/biathlon/confounded-partner-10 attempt 1: ok logZ=-8.37
+explicit/biathlon/confounded-partner-10 attempt 4: ok logZ=-1.58
+novel/canoe/confounded-opponent-12 attempt 13: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/confounded-opponent-12 attempt 4: ok logZ=-1.68
+implicit/canoe/confounded-partner-10 attempt 1: ok logZ=-1.73
+implicit/biathlon/confounded-partner-10 attempt 4: ok logZ=-1.75
+novel/tug-of-war/confounded-opponent-12 attempt 5: ok logZ=-6.82
+explicit/canoe/confounded-partner-10 attempt 2: ok logZ=-1.77
+explicit/biathlon/confounded-partner-10 attempt 5: ok logZ=-1.46
+implicit/canoe/confounded-partner-10 attempt 2: ok logZ=-1.69
+implicit/tug-of-war/confounded-opponent-12 attempt 5: ok logZ=-1.68
+novel/biathlon/confounded-partner-10 attempt 2: ok logZ=-10.02
+novel/canoe/confounded-opponent-12 attempt 14: ok logZ=-8.49
+novel/tug-of-war/confounded-opponent-12 attempt 6: ok logZ=-6.99
+implicit/biathlon/confounded-partner-10 attempt 5: ok logZ=-1.61
+explicit/canoe/confounded-partner-10 attempt 3: ok logZ=-1.82
+implicit/tug-of-war/confounded-opponent-12 attempt 6: ok logZ=-1.62
+explicit/biathlon/confounded-partner-10 attempt 6: ok logZ=-1.58
+implicit/canoe/confounded-partner-10 attempt 3: ok logZ=-1.69
+novel/tug-of-war/confounded-opponent-12 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/confounded-partner-10 attempt 4: ok logZ=-1.62
+novel/biathlon/confounded-partner-10 attempt 3: ok logZ=-8.52
+novel/canoe/confounded-opponent-12 attempt 15: ok logZ=-7.77
+DONE novel/canoe-race_effort_team-confounded-opponent-12-dec_win_how_much_novel_continuous_variable valid=10
+implicit/biathlon/confounded-partner-10 attempt 6: ok logZ=-1.70
+explicit/biathlon/confounded-partner-10 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/confounded-opponent-12 attempt 7: ok logZ=-1.49
+explicit/canoe/confounded-partner-10 attempt 5: ok logZ=-1.84
+implicit/canoe/confounded-partner-10 attempt 4: ok logZ=-1.69
+novel/tug-of-war/confounded-opponent-12 attempt 8: ok logZ=-8.51
+implicit/biathlon/confounded-partner-10 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/biathlon/confounded-partner-10 attempt 4: ok logZ=-7.86
+implicit/tug-of-war/confounded-opponent-12 attempt 8: ok logZ=-1.68
+explicit/biathlon/confounded-partner-10 attempt 8: ok logZ=-1.58
+novel/canoe/confounded-partner-10 attempt 0: ok logZ=-7.59
+implicit/canoe/confounded-partner-10 attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/tug-of-war/confounded-opponent-12 attempt 9: ok logZ=-8.66
+implicit/biathlon/confounded-partner-10 attempt 8: ok logZ=-1.61
+explicit/canoe/confounded-partner-10 attempt 6: ok logZ=-1.87
+novel/biathlon/confounded-partner-10 attempt 5: ok logZ=-7.32
+implicit/tug-of-war/confounded-opponent-12 attempt 9: ok logZ=-1.68
+DONE implicit/tug-of-war_effort_team-confounded-opponent-12-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/biathlon/confounded-partner-10 attempt 9: ok logZ=-1.58
+novel/canoe/confounded-partner-10 attempt 1: ok logZ=-8.56
+implicit/canoe/confounded-partner-10 attempt 6: ok logZ=-1.69
+novel/tug-of-war/confounded-opponent-12 attempt 10: ok logZ=-8.71
+explicit/canoe/confounded-partner-10 attempt 7: ok logZ=-1.79
+implicit/biathlon/confounded-partner-10 attempt 9: ok logZ=-1.60
+explicit/tug-of-war/confounded-partner-10 attempt 0: ok logZ=-1.73
+explicit/biathlon/confounded-partner-10 attempt 10: ok logZ=-1.60
+DONE explicit/biathalon_shooting-accuracy_team-confounded-partner-10-dec_win_how_much_explicit_continuous_variable valid=10
+novel/biathlon/confounded-partner-10 attempt 6: ok logZ=-8.92
+novel/tug-of-war/confounded-opponent-12 attempt 11: ok logZ=-7.77
+DONE novel/tug-of-war_effort_team-confounded-opponent-12-dec_win_how_much_novel_continuous_variable valid=10
+implicit/canoe/confounded-partner-10 attempt 7: ok logZ=-1.64
+novel/canoe/confounded-partner-10 attempt 2: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/confounded-partner-10 attempt 8: ok logZ=-1.82
+implicit/biathlon/confounded-partner-10 attempt 10: ok logZ=-1.70
+DONE implicit/biathalon_shooting-accuracy_team-confounded-partner-10-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/tug-of-war/confounded-partner-10 attempt 1: ok logZ=-1.79
+implicit/canoe/confounded-partner-10 attempt 8: ok logZ=-1.69
+novel/biathlon/confounded-partner-10 attempt 7: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/confounded-partner-10 attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/confounded-partner-10 attempt 0: ok logZ=-1.69
+explicit/canoe/confounded-partner-10 attempt 9: ok logZ=-1.86
+DONE explicit/canoe-race_effort_team-confounded-partner-10-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/tug-of-war/confounded-partner-10 attempt 2: ok logZ=-1.84
+novel/tug-of-war/confounded-partner-10 attempt 0: ok logZ=-7.33
+explicit/biathlon/confounded-partner-9 attempt 0: ok logZ=-1.43
+implicit/canoe/confounded-partner-10 attempt 9: ok logZ=-1.69
+novel/canoe/confounded-partner-10 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/confounded-partner-10 attempt 1: ok logZ=-1.69
+novel/biathlon/confounded-partner-10 attempt 8: ok logZ=-7.85
+implicit/biathlon/confounded-partner-9 attempt 0: ok logZ=-1.59
+explicit/tug-of-war/confounded-partner-10 attempt 3: ok logZ=-1.77
+novel/tug-of-war/confounded-partner-10 attempt 1: ok logZ=-8.56
+explicit/biathlon/confounded-partner-9 attempt 1: ok logZ=-1.43
+implicit/tug-of-war/confounded-partner-10 attempt 2: ok logZ=-1.64
+implicit/canoe/confounded-partner-10 attempt 10: ok logZ=-1.69
+DONE implicit/canoe-race_effort_team-confounded-partner-10-dec_win_how_much_implicit_continuous_variable valid=10
+novel/biathlon/confounded-partner-10 attempt 9: ok logZ=-6.57
+implicit/biathlon/confounded-partner-9 attempt 1: ok logZ=-1.59
+explicit/tug-of-war/confounded-partner-10 attempt 4: ok logZ=-1.81
+novel/canoe/confounded-partner-10 attempt 5: ok logZ=-7.57
+implicit/tug-of-war/confounded-partner-10 attempt 3: ok logZ=-1.74
+novel/biathlon/confounded-partner-10 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/biathlon/confounded-partner-9 attempt 2: ok logZ=-1.39
+novel/tug-of-war/confounded-partner-10 attempt 2: ok logZ=-7.77
+novel/biathlon/confounded-partner-9 attempt 10: ok logZ=-8.18
+implicit/biathlon/confounded-partner-9 attempt 2: ok logZ=-1.59
+explicit/tug-of-war/confounded-partner-10 attempt 5: ok logZ=-1.91
+novel/canoe/confounded-partner-10 attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/biathlon/confounded-partner-10 attempt 11: ok logZ=-7.44
+DONE novel/biathalon_shooting-accuracy_team-confounded-partner-10-dec_win_how_much_novel_continuous_variable valid=10
+novel/tug-of-war/confounded-partner-10 attempt 3: ok logZ=-8.59
+explicit/biathlon/confounded-partner-9 attempt 3: ok logZ=-1.43
+implicit/tug-of-war/confounded-partner-10 attempt 4: ok logZ=-1.43
+implicit/biathlon/confounded-partner-9 attempt 3: ok logZ=-1.59
+novel/biathlon/confounded-partner-9 attempt 11: ok logZ=-8.44
+DONE novel/biathalon_shooting-accuracy_team-confounded-partner-9-dec_win_how_much_novel_continuous_variable valid=10
+explicit/tug-of-war/confounded-partner-10 attempt 6: ok logZ=-1.82
+novel/canoe/confounded-partner-10 attempt 7: ok logZ=-8.74
+explicit/canoe/confounded-partner-9 attempt 0: ok logZ=-1.76
+implicit/canoe/confounded-partner-9 attempt 10: ok logZ=-1.57
+novel/tug-of-war/confounded-partner-10 attempt 4: ok logZ=-7.42
+implicit/tug-of-war/confounded-partner-10 attempt 5: ok logZ=-1.69
+implicit/biathlon/confounded-partner-9 attempt 4: ok logZ=-1.63
+explicit/biathlon/confounded-partner-9 attempt 4: ok logZ=-1.43
+explicit/tug-of-war/confounded-partner-10 attempt 7: ok logZ=-1.67
+novel/canoe/confounded-partner-10 attempt 8: ok logZ=-8.73
+explicit/canoe/confounded-partner-9 attempt 1: ok logZ=-1.77
+implicit/biathlon/confounded-partner-9 attempt 5: ok logZ=-1.54
+implicit/canoe/confounded-partner-9 attempt 11: ok logZ=-1.57
+DONE implicit/canoe-race_effort_team-confounded-partner-9-dec_win_how_much_implicit_continuous_variable valid=10
+novel/tug-of-war/confounded-partner-10 attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/confounded-partner-10 attempt 6: ok logZ=-1.69
+explicit/biathlon/confounded-partner-9 attempt 5: ok logZ=-1.43
+explicit/tug-of-war/confounded-partner-10 attempt 8: ok logZ=-1.93
+explicit/canoe/confounded-partner-9 attempt 2: ok logZ=-1.71
+novel/canoe/confounded-partner-10 attempt 9: ok logZ=-8.42
+implicit/biathlon/confounded-partner-9 attempt 6: ok logZ=-1.63
+novel/canoe/confounded-partner-9 attempt 0: ok logZ=-7.34
+novel/tug-of-war/confounded-partner-10 attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/confounded-partner-10 attempt 7: ok logZ=-1.69
+explicit/tug-of-war/confounded-partner-10 attempt 9: ok logZ=-1.82
+DONE explicit/tug-of-war_effort_team-confounded-partner-10-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/biathlon/confounded-partner-9 attempt 6: ok logZ=-1.43
+explicit/canoe/confounded-partner-9 attempt 3: ok logZ=-1.77
+novel/canoe/confounded-partner-10 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/biathlon/confounded-partner-9 attempt 7: ok logZ=-1.78
+implicit/tug-of-war/confounded-partner-10 attempt 8: ok logZ=-1.43
+novel/canoe/confounded-partner-9 attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/confounded-partner-9 attempt 10: ok logZ=-1.71
+DONE explicit/tug-of-war_effort_team-confounded-partner-9-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/biathlon/confounded-partner-9 attempt 7: ok logZ=-1.43
+novel/canoe/confounded-partner-10 attempt 11: ok logZ=-8.61
+explicit/canoe/confounded-partner-9 attempt 4: ok logZ=-1.78
+novel/tug-of-war/confounded-partner-10 attempt 7: ok logZ=-7.85
+implicit/tug-of-war/confounded-partner-10 attempt 9: ok logZ=-1.47
+DONE implicit/tug-of-war_effort_team-confounded-partner-10-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/biathlon/confounded-partner-9 attempt 8: ok logZ=-1.49
+novel/canoe/confounded-partner-9 attempt 2: ok logZ=-6.40
+explicit/canoe/confounded-partner-9 attempt 5: ok logZ=-1.77
+novel/canoe/confounded-partner-10 attempt 12: ok logZ=-7.78
+implicit/tug-of-war/confounded-partner-9 attempt 0: ok logZ=-1.60
+explicit/biathlon/confounded-partner-9 attempt 8: ok logZ=-1.43
+novel/tug-of-war/confounded-partner-10 attempt 8: ok logZ=-8.45
+implicit/biathlon/confounded-partner-9 attempt 9: ok logZ=-1.63
+DONE implicit/biathalon_shooting-accuracy_team-confounded-partner-9-dec_win_how_much_implicit_continuous_variable valid=10
+novel/tug-of-war/confounded-partner-9 attempt 10: ok logZ=-7.08
+explicit/canoe/confounded-partner-9 attempt 6: ok logZ=-1.77
+implicit/tug-of-war/confounded-partner-9 attempt 1: ok logZ=-1.57
+novel/canoe/confounded-partner-10 attempt 13: ok logZ=-8.42
+novel/tug-of-war/confounded-partner-10 attempt 9: ok logZ=-8.50
+explicit/biathlon/confounded-partner-9 attempt 9: ok logZ=-1.46
+DONE explicit/biathalon_shooting-accuracy_team-confounded-partner-9-dec_win_how_much_explicit_continuous_variable valid=10
+novel/canoe/confounded-partner-9 attempt 3: ok logZ=-7.86
+explicit/biathlon/diverse-17 attempt 0: ok logZ=-1.62
+implicit/tug-of-war/confounded-partner-9 attempt 2: ok logZ=-1.57
+explicit/canoe/confounded-partner-9 attempt 7: ok logZ=-1.74
+novel/tug-of-war/confounded-partner-9 attempt 11: ok logZ=-8.03
+novel/tug-of-war/confounded-partner-10 attempt 10: ok logZ=-8.40
+novel/canoe/confounded-partner-9 attempt 4: ok logZ=-8.66
+implicit/biathlon/diverse-17 attempt 0: ok logZ=-1.78
+novel/canoe/confounded-partner-10 attempt 14: ok logZ=-7.30
+DONE novel/canoe-race_effort_team-confounded-partner-10-dec_win_how_much_novel_continuous_variable valid=10
+explicit/canoe/confounded-partner-9 attempt 8: ok logZ=-1.74
+novel/tug-of-war/confounded-partner-9 attempt 12: ok logZ=-7.39
+implicit/tug-of-war/confounded-partner-9 attempt 3: ok logZ=-1.57
+novel/tug-of-war/confounded-partner-10 attempt 11: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/biathlon/diverse-17 attempt 1: ok logZ=-1.62
+novel/canoe/confounded-partner-9 attempt 5: ok logZ=-7.69
+implicit/biathlon/diverse-17 attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/canoe/confounded-partner-9 attempt 9: ok logZ=-1.71
+DONE explicit/canoe-race_effort_team-confounded-partner-9-dec_win_how_much_explicit_continuous_variable valid=10
+novel/biathlon/diverse-17 attempt 0: ok logZ=-8.72
+implicit/tug-of-war/confounded-partner-9 attempt 4: ok logZ=-1.57
+novel/tug-of-war/confounded-partner-9 attempt 13: ok logZ=-7.66
+DONE novel/tug-of-war_effort_team-confounded-partner-9-dec_win_how_much_novel_continuous_variable valid=10
+novel/tug-of-war/confounded-partner-10 attempt 12: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/biathlon/diverse-17 attempt 2: ok logZ=-1.64
+implicit/biathlon/diverse-17 attempt 2: ok logZ=-1.75
+novel/canoe/confounded-partner-9 attempt 6: ok logZ=-8.94
+novel/biathlon/diverse-17 attempt 1: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/canoe/diverse-17 attempt 0: ok logZ=-1.89
+explicit/biathlon/diverse-17 attempt 3: ok logZ=-1.62
+implicit/tug-of-war/confounded-partner-9 attempt 5: ok logZ=-1.53
+novel/tug-of-war/confounded-partner-10 attempt 13: ok logZ=-7.69
+DONE novel/tug-of-war_effort_team-confounded-partner-10-dec_win_how_much_novel_continuous_variable valid=10
+implicit/biathlon/diverse-17 attempt 3: ok logZ=-1.78
+novel/canoe/confounded-partner-9 attempt 7: ok logZ=-7.58
+implicit/canoe/diverse-17 attempt 0: ok logZ=-1.80
+novel/biathlon/diverse-17 attempt 2: ok logZ=-7.77
+explicit/canoe/diverse-17 attempt 1: ok logZ=-1.80
+implicit/tug-of-war/confounded-partner-9 attempt 6: ok logZ=-1.57
+explicit/biathlon/diverse-17 attempt 4: ok logZ=-1.59
+novel/canoe/confounded-partner-9 attempt 8: ok logZ=-7.09
+implicit/canoe/diverse-17 attempt 1: ok logZ=-1.80
+implicit/biathlon/diverse-17 attempt 4: INVALID extract: no model block
+explicit/canoe/diverse-17 attempt 2: ok logZ=-1.89
+novel/canoe/diverse-17 attempt 0: ok logZ=-7.89
+implicit/tug-of-war/confounded-partner-9 attempt 7: ok logZ=-1.57
+explicit/biathlon/diverse-17 attempt 5: ok logZ=-1.62
+novel/biathlon/diverse-17 attempt 3: ok logZ=-7.87
+implicit/canoe/diverse-17 attempt 2: ok logZ=-1.80
+explicit/canoe/diverse-17 attempt 3: ok logZ=-1.93
+novel/canoe/diverse-17 attempt 1: ok logZ=-8.13
+implicit/biathlon/diverse-17 attempt 5: ok logZ=-1.78
+novel/canoe/confounded-partner-9 attempt 9: ok logZ=-6.64
+explicit/biathlon/diverse-17 attempt 6: ok logZ=-1.62
+explicit/canoe/diverse-17 attempt 4: ok logZ=-1.93
+explicit/canoe/diverse-17 attempt 5: ok logZ=-1.89
+explicit/canoe/diverse-17 attempt 6: ok logZ=-1.95
+explicit/canoe/diverse-17 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/canoe/diverse-17 attempt 8: ok logZ=-1.91
+explicit/canoe/diverse-17 attempt 9: ok logZ=-1.89
+explicit/canoe/diverse-17 attempt 10: ok logZ=-1.90
+DONE explicit/canoe-race_effort_team-diverse-17-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/tug-of-war/diverse-17 attempt 0: ok logZ=-1.95
+explicit/tug-of-war/diverse-17 attempt 1: ok logZ=-1.78
+explicit/tug-of-war/diverse-17 attempt 2: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/tug-of-war/diverse-17 attempt 3: ok logZ=-1.90
+explicit/tug-of-war/diverse-17 attempt 4: ok logZ=-2.00
+explicit/tug-of-war/diverse-17 attempt 5: ok logZ=-1.92
+implicit/tug-of-war/confounded-partner-9 attempt 8: ok logZ=-1.57
+explicit/tug-of-war/diverse-17 attempt 6: ok logZ=-1.91
+novel/canoe/diverse-17 attempt 2: ok logZ=-7.44
+novel/canoe/confounded-partner-9 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/canoe/diverse-17 attempt 3: ok logZ=-1.80
+implicit/biathlon/diverse-17 attempt 6: ok logZ=-1.81
+novel/biathlon/diverse-17 attempt 4: ok logZ=-7.86
+implicit/tug-of-war/confounded-partner-9 attempt 9: ok logZ=-1.57
+DONE implicit/tug-of-war_effort_team-confounded-partner-9-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/biathlon/diverse-17 attempt 7: INVALID [1mReferenceError: range is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmpga742ky4.wppl:89
+
+[2m88| 
+explicit/tug-of-war/diverse-17 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/canoe/confounded-partner-9 attempt 11: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/diverse-17 attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/biathlon/diverse-17 attempt 7: ok logZ=-1.68
+novel/biathlon/diverse-17 attempt 5: ok logZ=-7.92
+implicit/canoe/diverse-17 attempt 4: ok logZ=-1.80
+implicit/tug-of-war/diverse-17 attempt 0: ok logZ=-1.80
+explicit/tug-of-war/diverse-17 attempt 8: ok logZ=-1.90
+novel/canoe/confounded-partner-9 attempt 12: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/biathlon/diverse-17 attempt 8: ok logZ=-1.62
+novel/canoe/diverse-17 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/biathlon/diverse-17 attempt 8: ok logZ=-1.77
+explicit/tug-of-war/diverse-17 attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/canoe/diverse-17 attempt 5: ok logZ=-1.80
+novel/canoe/confounded-partner-9 attempt 13: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/diverse-17 attempt 1: ok logZ=-1.80
+novel/biathlon/diverse-17 attempt 6: ok logZ=-9.59
+implicit/biathlon/diverse-17 attempt 9: ok logZ=-1.77
+explicit/biathlon/diverse-17 attempt 9: ok logZ=-1.91
+novel/canoe/diverse-17 attempt 5: ok logZ=-7.18
+implicit/canoe/diverse-17 attempt 6: ok logZ=-1.80
+implicit/tug-of-war/diverse-17 attempt 2: ok logZ=-1.79
+explicit/tug-of-war/diverse-17 attempt 10: ok logZ=-1.93
+novel/canoe/confounded-partner-9 attempt 14: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/biathlon/diverse-17 attempt 10: ok logZ=-1.62
+DONE explicit/biathalon_shooting-accuracy_team-diverse-17-dec_win_how_much_explicit_continuous_variable valid=10
+novel/canoe/diverse-17 attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/biathlon/diverse-17 attempt 7: ok logZ=-8.54
+implicit/biathlon/diverse-17 attempt 10: ok logZ=-1.78
+explicit/tug-of-war/diverse-17 attempt 11: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/diverse-17 attempt 3: ok logZ=-1.80
+implicit/canoe/diverse-17 attempt 7: ok logZ=-1.80
+novel/canoe/confounded-partner-9 attempt 15: ok logZ=-7.30
+DONE novel/canoe-race_effort_team-confounded-partner-9-dec_win_how_much_novel_continuous_variable valid=10
+implicit/biathlon/diverse-17 attempt 11: ok logZ=-1.90
+DONE implicit/biathalon_shooting-accuracy_team-diverse-17-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/tug-of-war/diverse-17 attempt 4: ok logZ=-1.80
+explicit/tug-of-war/diverse-17 attempt 12: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/tug-of-war/diverse-17 attempt 0: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/diverse-17 attempt 7: ok logZ=-7.73
+novel/biathlon/diverse-17 attempt 8: ok logZ=-8.66
+implicit/canoe/diverse-17 attempt 8: ok logZ=-1.80
+implicit/canoe/diverse-17 attempt 9: ok logZ=-1.80
+DONE implicit/canoe-race_effort_team-diverse-17-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/tug-of-war/diverse-17 attempt 5: ok logZ=-1.82
+explicit/tug-of-war/diverse-17 attempt 13: ok logZ=-1.88
+explicit/biathlon/explain-away-11 attempt 0: ok logZ=-3.45
+novel/canoe/diverse-17 attempt 8: ok logZ=-8.03
+implicit/biathlon/explain-away-11 attempt 0: ok logZ=-3.17
+novel/tug-of-war/diverse-17 attempt 1: ok logZ=-8.09
+novel/biathlon/diverse-17 attempt 9: ok logZ=-10.33
+explicit/tug-of-war/diverse-17 attempt 14: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/explain-away-11 attempt 1: ok logZ=-3.65
+implicit/tug-of-war/diverse-17 attempt 6: ok logZ=-1.80
+novel/biathlon/explain-away-11 attempt 0: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/diverse-17 attempt 9: ok logZ=-6.76
+implicit/biathlon/explain-away-11 attempt 1: ok logZ=-3.17
+novel/tug-of-war/diverse-17 attempt 2: ok logZ=-9.33
+novel/biathlon/diverse-17 attempt 10: ok logZ=-8.15
+DONE novel/biathalon_shooting-accuracy_team-diverse-17-dec_win_how_much_novel_continuous_variable valid=10
+explicit/biathlon/explain-away-11 attempt 2: ok logZ=-3.65
+explicit/tug-of-war/diverse-17 attempt 15: ok logZ=-1.95
+DONE explicit/tug-of-war_effort_team-diverse-17-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/tug-of-war/diverse-17 attempt 7: ok logZ=-1.77
+implicit/biathlon/explain-away-11 attempt 2: ok logZ=-3.17
+novel/canoe/diverse-17 attempt 10: ok logZ=-7.25
+novel/biathlon/explain-away-11 attempt 1: ok logZ=-9.01
+novel/tug-of-war/diverse-17 attempt 3: ok logZ=-8.79
+implicit/tug-of-war/diverse-17 attempt 8: ok logZ=-1.80
+implicit/biathlon/explain-away-11 attempt 3: ok logZ=-3.38
+explicit/biathlon/explain-away-11 attempt 3: ok logZ=-3.63
+explicit/canoe/explain-away-11 attempt 0: ok logZ=-2.88
+novel/canoe/diverse-17 attempt 11: ok logZ=-7.64
+implicit/canoe/explain-away-11 attempt 0: ok logZ=-3.09
+novel/biathlon/explain-away-11 attempt 2: ok logZ=-9.80
+implicit/biathlon/explain-away-11 attempt 4: ok logZ=-3.14
+implicit/tug-of-war/diverse-17 attempt 9: ok logZ=-1.80
+DONE implicit/tug-of-war_effort_team-diverse-17-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/biathlon/explain-away-11 attempt 4: ok logZ=-3.65
+explicit/canoe/explain-away-11 attempt 1: ok logZ=-3.37
+novel/tug-of-war/diverse-17 attempt 4: ok logZ=-8.21
+novel/canoe/diverse-17 attempt 12: ok logZ=-6.87
+DONE novel/canoe-race_effort_team-diverse-17-dec_win_how_much_novel_continuous_variable valid=10
+implicit/canoe/explain-away-11 attempt 1: ok logZ=-3.37
+novel/biathlon/explain-away-11 attempt 3: ok logZ=-11.03
+implicit/biathlon/explain-away-11 attempt 5: ok logZ=-3.17
+explicit/canoe/explain-away-11 attempt 2: ok logZ=-2.88
+explicit/biathlon/explain-away-11 attempt 5: ok logZ=-3.65
+novel/tug-of-war/diverse-17 attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/explain-away-11 attempt 0: ok logZ=-10.31
+implicit/canoe/explain-away-11 attempt 2: ok logZ=-3.09
+implicit/biathlon/explain-away-11 attempt 6: ok logZ=-3.14
+explicit/canoe/explain-away-11 attempt 3: ok logZ=-2.88
+explicit/biathlon/explain-away-11 attempt 6: ok logZ=-3.65
+explicit/tug-of-war/explain-away-11 attempt 0: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/biathlon/explain-away-11 attempt 4: ok logZ=-11.03
+novel/tug-of-war/diverse-17 attempt 6: INVALID [1mReferenceError: range is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmpeg95qt31.wppl:103
+
+[2m102|
+novel/canoe/explain-away-11 attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/canoe/explain-away-11 attempt 3: ok logZ=-3.09
+implicit/biathlon/explain-away-11 attempt 7: ok logZ=-3.20
+explicit/canoe/explain-away-11 attempt 4: ok logZ=-2.88
+novel/canoe/explain-away-11 attempt 2: ok logZ=-8.88
+explicit/biathlon/explain-away-11 attempt 7: ok logZ=-3.65
+implicit/canoe/explain-away-11 attempt 4: ok logZ=-3.09
+explicit/tug-of-war/explain-away-11 attempt 1: ok logZ=-2.90
+novel/tug-of-war/diverse-17 attempt 7: ok logZ=-8.64
+novel/biathlon/explain-away-11 attempt 5: ok logZ=-10.17
+implicit/biathlon/explain-away-11 attempt 8: ok logZ=-3.14
+explicit/canoe/explain-away-11 attempt 5: ok logZ=-2.83
+explicit/biathlon/explain-away-11 attempt 8: ok logZ=-3.38
+novel/tug-of-war/diverse-17 attempt 8: INVALID [1mReferenceError: range is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmpihnx2b1e.wppl:109
+
+[2m108|
+implicit/canoe/explain-away-11 attempt 5: ok logZ=-3.09
+novel/biathlon/explain-away-11 attempt 6: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/tug-of-war/explain-away-11 attempt 2: ok logZ=-3.03
+novel/canoe/explain-away-11 attempt 3: ok logZ=-10.45
+implicit/biathlon/explain-away-11 attempt 9: ok logZ=-3.20
+DONE implicit/biathalon_shooting-accuracy_team-explain-away-11-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/canoe/explain-away-11 attempt 6: ok logZ=-3.07
+explicit/tug-of-war/explain-away-11 attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/explain-away-11 attempt 9: ok logZ=-3.65
+DONE explicit/biathalon_shooting-accuracy_team-explain-away-11-dec_win_how_much_explicit_continuous_variable valid=10
+novel/biathlon/explain-away-11 attempt 7: ok logZ=-10.18
+implicit/canoe/explain-away-11 attempt 6: ok logZ=-3.09
+novel/canoe/explain-away-11 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/tug-of-war/diverse-17 attempt 9: ok logZ=-8.28
+explicit/canoe/explain-away-11 attempt 7: ok logZ=-2.90
+explicit/tug-of-war/explain-away-11 attempt 4: ok logZ=-3.09
+implicit/canoe/explain-away-11 attempt 7: ok logZ=-3.09
+novel/canoe/explain-away-11 attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/biathlon/explain-away-11 attempt 8: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/tug-of-war/explain-away-11 attempt 0: ok logZ=-9.99
+implicit/tug-of-war/explain-away-11 attempt 0: ok logZ=-3.09
+explicit/canoe/explain-away-11 attempt 8: ok logZ=-2.93
+novel/tug-of-war/diverse-17 attempt 10: ok logZ=-8.34
+explicit/tug-of-war/explain-away-11 attempt 5: ok logZ=-2.89
+implicit/canoe/explain-away-11 attempt 8: ok logZ=-3.37
+implicit/tug-of-war/explain-away-11 attempt 1: ok logZ=-3.09
+explicit/canoe/explain-away-11 attempt 9: ok logZ=-2.90
+DONE explicit/canoe-race_effort_team-explain-away-11-dec_win_how_much_explicit_continuous_variable valid=10
+novel/canoe/explain-away-11 attempt 6: ok logZ=-10.06
+novel/tug-of-war/explain-away-11 attempt 1: ok logZ=-9.35
+novel/tug-of-war/diverse-17 attempt 11: ok logZ=-8.88
+novel/biathlon/explain-away-11 attempt 9: ok logZ=-11.75
+explicit/tug-of-war/explain-away-11 attempt 6: ok logZ=-2.90
+implicit/canoe/explain-away-11 attempt 9: ok logZ=-3.37
+DONE implicit/canoe-race_effort_team-explain-away-11-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/tug-of-war/explain-away-11 attempt 2: ok logZ=-3.09
+novel/tug-of-war/explain-away-11 attempt 2: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/canoe/explain-away-11 attempt 7: ok logZ=-9.46
+explicit/biathlon/explain-away-11b attempt 0: ok logZ=-3.52
+novel/tug-of-war/diverse-17 attempt 12: ok logZ=-7.23
+novel/biathlon/explain-away-11 attempt 10: ok logZ=-10.31
+explicit/tug-of-war/explain-away-11 attempt 7: ok logZ=-3.04
+implicit/tug-of-war/explain-away-11 attempt 3: ok logZ=-2.96
+implicit/biathlon/explain-away-11b attempt 0: ok logZ=-3.17
+novel/tug-of-war/explain-away-11 attempt 3: ok logZ=-8.82
+implicit/tug-of-war/explain-away-11 attempt 4: ok logZ=-3.09
+novel/canoe/explain-away-11 attempt 8: ok logZ=-10.24
+novel/tug-of-war/diverse-17 attempt 13: ok logZ=-8.63
+DONE novel/tug-of-war_effort_team-diverse-17-dec_win_how_much_novel_continuous_variable valid=10
+explicit/biathlon/explain-away-11b attempt 1: ok logZ=-3.52
+explicit/tug-of-war/explain-away-11 attempt 8: ok logZ=-2.99
+implicit/biathlon/explain-away-11b attempt 1: ok logZ=-3.26
+novel/biathlon/explain-away-11 attempt 11: ok logZ=-10.66
+novel/tug-of-war/explain-away-11 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/explain-away-11 attempt 5: ok logZ=-3.09
+implicit/biathlon/explain-away-11b attempt 2: ok logZ=-3.17
+explicit/tug-of-war/explain-away-11 attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/explain-away-11b attempt 2: ok logZ=-3.52
+novel/canoe/explain-away-11 attempt 9: ok logZ=-10.79
+novel/biathlon/explain-away-11b attempt 0: ok logZ=-10.04
+novel/biathlon/explain-away-11 attempt 12: ok logZ=-11.75
+DONE novel/biathalon_shooting-accuracy_team-explain-away-11-dec_win_how_much_novel_continuous_variable valid=10
+novel/tug-of-war/explain-away-11 attempt 5: ok logZ=-10.19
+implicit/biathlon/explain-away-11b attempt 3: ok logZ=-3.03
+implicit/tug-of-war/explain-away-11 attempt 6: ok logZ=-2.96
+explicit/tug-of-war/explain-away-11 attempt 10: ok logZ=-2.80
+explicit/biathlon/explain-away-11b attempt 3: ok logZ=-3.82
+novel/biathlon/explain-away-11b attempt 1: ok logZ=-9.28
+novel/canoe/explain-away-11 attempt 10: ok logZ=-10.44
+implicit/biathlon/explain-away-11b attempt 4: ok logZ=-3.13
+explicit/canoe/explain-away-11b attempt 0: ok logZ=-3.07
+novel/tug-of-war/explain-away-11 attempt 6: ok logZ=-8.72
+implicit/tug-of-war/explain-away-11 attempt 7: ok logZ=-3.50
+explicit/tug-of-war/explain-away-11 attempt 11: ok logZ=-2.92
+explicit/biathlon/explain-away-11b attempt 4: ok logZ=-3.52
+novel/biathlon/explain-away-11b attempt 2: ok logZ=-9.11
+novel/canoe/explain-away-11 attempt 11: ok logZ=-8.52
+implicit/biathlon/explain-away-11b attempt 5: ok logZ=-3.07
+novel/tug-of-war/explain-away-11 attempt 7: ok logZ=-7.82
+implicit/tug-of-war/explain-away-11 attempt 8: ok logZ=-3.09
+explicit/tug-of-war/explain-away-11 attempt 12: ok logZ=-2.99
+DONE explicit/tug-of-war_effort_team-explain-away-11-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/canoe/explain-away-11b attempt 1: ok logZ=-3.43
+explicit/biathlon/explain-away-11b attempt 5: INVALID [1mReferenceError: replicate is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmp1oz473lz.wppl:91
+
+[2m9
+novel/biathlon/explain-away-11b attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/tug-of-war/explain-away-11 attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/biathlon/explain-away-11b attempt 6: ok logZ=-2.99
+novel/canoe/explain-away-11 attempt 12: ok logZ=-9.88
+DONE novel/canoe-race_effort_team-explain-away-11-dec_win_how_much_novel_continuous_variable valid=10
+explicit/canoe/explain-away-11b attempt 2: ok logZ=-3.17
+implicit/tug-of-war/explain-away-11 attempt 9: ok logZ=-3.24
+DONE implicit/tug-of-war_effort_team-explain-away-11-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/biathlon/explain-away-11b attempt 6: ok logZ=-3.77
+implicit/biathlon/explain-away-11b attempt 7: ok logZ=-3.07
+implicit/canoe/explain-away-11b attempt 0: ok logZ=-3.19
+explicit/canoe/explain-away-11b attempt 3: ok logZ=-3.04
+novel/biathlon/explain-away-11b attempt 4: ok logZ=-10.09
+novel/tug-of-war/explain-away-11 attempt 9: ok logZ=-8.95
+novel/canoe/explain-away-11b attempt 0: ok logZ=-9.96
+implicit/biathlon/explain-away-11b attempt 8: ok logZ=-2.94
+explicit/biathlon/explain-away-11b attempt 7: ok logZ=-3.97
+implicit/canoe/explain-away-11b attempt 1: ok logZ=-3.19
+explicit/canoe/explain-away-11b attempt 4: ok logZ=-3.00
+explicit/tug-of-war/explain-away-11b attempt 0: ok logZ=-3.15
+novel/tug-of-war/explain-away-11 attempt 10: ok logZ=-9.54
+novel/biathlon/explain-away-11b attempt 5: ok logZ=-9.28
+novel/canoe/explain-away-11b attempt 1: ok logZ=-7.36
+explicit/biathlon/explain-away-11b attempt 8: ok logZ=-3.52
+implicit/canoe/explain-away-11b attempt 2: ok logZ=-3.19
+implicit/biathlon/explain-away-11b attempt 9: ok logZ=-3.19
+DONE implicit/biathalon_shooting-accuracy_team-explain-away-11b-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/canoe/explain-away-11b attempt 5: ok logZ=-2.97
+novel/tug-of-war/explain-away-11 attempt 11: ok logZ=-8.46
+explicit/tug-of-war/explain-away-11b attempt 1: ok logZ=-2.90
+explicit/biathlon/explain-away-11b attempt 9: ok logZ=-3.52
+novel/biathlon/explain-away-11b attempt 6: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/canoe/explain-away-11b attempt 3: ok logZ=-3.19
+novel/canoe/explain-away-11b attempt 2: ok logZ=-10.12
+explicit/canoe/explain-away-11b attempt 6: ok logZ=-3.19
+novel/tug-of-war/explain-away-11 attempt 12: ok logZ=-7.90
+DONE novel/tug-of-war_effort_team-explain-away-11-dec_win_how_much_novel_continuous_variable valid=10
+explicit/tug-of-war/explain-away-11b attempt 2: ok logZ=-2.86
+implicit/tug-of-war/explain-away-11b attempt 0: ok logZ=-3.25
+novel/biathlon/explain-away-11b attempt 7: ok logZ=-9.44
+explicit/biathlon/explain-away-11b attempt 10: ok logZ=-3.87
+DONE explicit/biathalon_shooting-accuracy_team-explain-away-11b-dec_win_how_much_explicit_continuous_variable valid=10
+novel/canoe/explain-away-11b attempt 3: ok logZ=-8.31
+implicit/canoe/explain-away-11b attempt 4: ok logZ=-3.19
+explicit/canoe/explain-away-11b attempt 7: ok logZ=-2.94
+explicit/tug-of-war/explain-away-11b attempt 3: ok logZ=-2.96
+novel/tug-of-war/explain-away-11b attempt 0: ok logZ=-8.59
+novel/biathlon/explain-away-11b attempt 8: ok logZ=-10.09
+implicit/tug-of-war/explain-away-11b attempt 1: ok logZ=-3.11
+implicit/canoe/explain-away-11b attempt 5: ok logZ=-3.19
+explicit/canoe/explain-away-11b attempt 8: ok logZ=-2.94
+explicit/biathlon/explain-away-confounded-opponent-partner attempt 0: ok logZ=-3.74
+novel/canoe/explain-away-11b attempt 4: ok logZ=-10.20
+explicit/tug-of-war/explain-away-11b attempt 4: ok logZ=-2.97
+novel/tug-of-war/explain-away-11b attempt 1: ok logZ=-8.69
+implicit/canoe/explain-away-11b attempt 6: ok logZ=-3.19
+implicit/tug-of-war/explain-away-11b attempt 2: ok logZ=-3.19
+novel/biathlon/explain-away-11b attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/explain-away-11b attempt 9: ok logZ=-2.94
+DONE explicit/canoe-race_effort_team-explain-away-11b-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/biathlon/explain-away-confounded-opponent-partner attempt 1: ok logZ=-3.65
+explicit/tug-of-war/explain-away-11b attempt 5: ok logZ=-3.05
+novel/canoe/explain-away-11b attempt 5: ok logZ=-8.65
+implicit/tug-of-war/explain-away-11b attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/canoe/explain-away-11b attempt 7: INVALID [1mReferenceError: END_WEBPPL_MODEL is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmpmz_vk3y8.wppl:11
+novel/tug-of-war/explain-away-11b attempt 2: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/explain-away-confounded-opponent-partner attempt 2: ok logZ=-3.98
+explicit/tug-of-war/explain-away-11b attempt 6: INVALID [1mReferenceError: range is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmphn7_0rzv.wppl:95
+
+[2m94| 
+implicit/tug-of-war/explain-away-11b attempt 4: ok logZ=-3.43
+novel/canoe/explain-away-11b attempt 6: ok logZ=-8.81
+implicit/canoe/explain-away-11b attempt 8: ok logZ=-3.19
+novel/biathlon/explain-away-11b attempt 10: ok logZ=-9.27
+implicit/biathlon/explain-away-confounded-opponent-partner attempt 0: ok logZ=-3.52
+novel/tug-of-war/explain-away-11b attempt 3: ok logZ=-8.86
+explicit/tug-of-war/explain-away-11b attempt 7: ok logZ=-2.93
+explicit/biathlon/explain-away-confounded-opponent-partner attempt 3: ok logZ=-4.20
+implicit/tug-of-war/explain-away-11b attempt 5: ok logZ=-3.43
+implicit/canoe/explain-away-11b attempt 9: ok logZ=-3.43
+novel/biathlon/explain-away-11b attempt 11: ok logZ=-9.95
+implicit/biathlon/explain-away-confounded-opponent-partner attempt 1: ok logZ=-3.31
+explicit/biathlon/explain-away-confounded-opponent-partner attempt 4: ok logZ=-4.20
+novel/canoe/explain-away-11b attempt 7: ok logZ=-9.61
+implicit/canoe/explain-away-11b attempt 10: ok logZ=-3.43
+DONE implicit/canoe-race_effort_team-explain-away-11b-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/tug-of-war/explain-away-11b attempt 6: ok logZ=-3.43
+novel/tug-of-war/explain-away-11b attempt 4: ok logZ=-10.31
+explicit/tug-of-war/explain-away-11b attempt 8: ok logZ=-3.04
+novel/biathlon/explain-away-11b attempt 12: ok logZ=-9.85
+DONE novel/biathalon_shooting-accuracy_team-explain-away-11b-dec_win_how_much_novel_continuous_variable valid=10
+explicit/biathlon/explain-away-confounded-opponent-partner attempt 5: ok logZ=-3.98
+implicit/biathlon/explain-away-confounded-opponent-partner attempt 2: ok logZ=-3.50
+novel/canoe/explain-away-11b attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/tug-of-war/explain-away-11b attempt 5: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/tug-of-war/explain-away-11b attempt 7: ok logZ=-3.19
+explicit/tug-of-war/explain-away-11b attempt 9: ok logZ=-2.83
+novel/biathlon/explain-away-confounded-opponent-partner attempt 0: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/biathlon/explain-away-confounded-opponent-partner attempt 6: ok logZ=-3.65
+implicit/biathlon/explain-away-confounded-opponent-partner attempt 3: ok logZ=-3.49
+novel/canoe/explain-away-11b attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/explain-away-confounded-opponent-partner attempt 0: ok logZ=-3.46
+novel/tug-of-war/explain-away-11b attempt 6: ok logZ=-8.66
+explicit/tug-of-war/explain-away-11b attempt 10: ok logZ=-2.96
+DONE explicit/tug-of-war_effort_team-explain-away-11b-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/tug-of-war/explain-away-11b attempt 8: ok logZ=-3.30
+novel/biathlon/explain-away-confounded-opponent-partner attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/explain-away-confounded-opponent-partner attempt 7: ok logZ=-3.98
+implicit/biathlon/explain-away-confounded-opponent-partner attempt 4: ok logZ=-3.72
+novel/canoe/explain-away-11b attempt 10: ok logZ=-10.01
+explicit/canoe/explain-away-confounded-opponent-partner attempt 1: ok logZ=-3.36
+implicit/tug-of-war/explain-away-11b attempt 9: ok logZ=-3.19
+novel/tug-of-war/explain-away-11b attempt 7: ok logZ=-8.85
+explicit/biathlon/explain-away-confounded-opponent-partner attempt 8: ok logZ=-3.48
+implicit/biathlon/explain-away-confounded-opponent-partner attempt 5: ok logZ=-3.52
+novel/canoe/explain-away-11b attempt 11: ok logZ=-8.72
+DONE novel/canoe-race_effort_team-explain-away-11b-dec_win_how_much_novel_continuous_variable valid=10
+implicit/canoe/explain-away-confounded-opponent-partner attempt 0: ok logZ=-3.52
+novel/biathlon/explain-away-confounded-opponent-partner attempt 2: ok logZ=-10.20
+implicit/tug-of-war/explain-away-11b attempt 10: ok logZ=-3.19
+DONE implicit/tug-of-war_effort_team-explain-away-11b-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/canoe/explain-away-confounded-opponent-partner attempt 2: ok logZ=-3.36
+novel/tug-of-war/explain-away-11b attempt 8: ok logZ=-8.75
+implicit/biathlon/explain-away-confounded-opponent-partner attempt 6: ok logZ=-3.65
+explicit/biathlon/explain-away-confounded-opponent-partner attempt 9: ok logZ=-3.98
+DONE explicit/biathalon_shooting-accuracy_team-explain-away-confounded-opponent-partner-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/canoe/explain-away-confounded-opponent-partner attempt 1: ok logZ=-3.52
+novel/biathlon/explain-away-confounded-opponent-partner attempt 3: ok logZ=-9.71
+novel/canoe/explain-away-confounded-opponent-partner attempt 0: ok logZ=-9.98
+explicit/canoe/explain-away-confounded-opponent-partner attempt 3: ok logZ=-3.30
+implicit/biathlon/explain-away-confounded-opponent-partner attempt 7: ok logZ=-3.50
+novel/tug-of-war/explain-away-11b attempt 9: ok logZ=-9.08
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 0: ok logZ=-3.60
+implicit/canoe/explain-away-confounded-opponent-partner attempt 2: ok logZ=-3.52
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 0: ok logZ=-3.52
+novel/canoe/explain-away-confounded-opponent-partner attempt 1: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/canoe/explain-away-confounded-opponent-partner attempt 4: ok logZ=-3.22
+novel/biathlon/explain-away-confounded-opponent-partner attempt 4: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/biathlon/explain-away-confounded-opponent-partner attempt 8: ok logZ=-3.59
+novel/tug-of-war/explain-away-11b attempt 10: ok logZ=-10.24
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 1: ok logZ=-3.54
+implicit/canoe/explain-away-confounded-opponent-partner attempt 3: ok logZ=-3.52
+explicit/canoe/explain-away-confounded-opponent-partner attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/canoe/explain-away-confounded-opponent-partner attempt 2: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/biathlon/explain-away-confounded-opponent-partner attempt 9: ok logZ=-3.52
+DONE implicit/biathalon_shooting-accuracy_team-explain-away-confounded-opponent-partner-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 1: ok logZ=-3.51
+novel/biathlon/explain-away-confounded-opponent-partner attempt 5: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/tug-of-war/explain-away-11b attempt 11: ok logZ=-7.94
+DONE novel/tug-of-war_effort_team-explain-away-11b-dec_win_how_much_novel_continuous_variable valid=10
+implicit/canoe/explain-away-confounded-opponent-partner attempt 4: ok logZ=-3.52
+explicit/canoe/explain-away-confounded-opponent-partner attempt 6: ok logZ=-3.22
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 2: ok logZ=-3.45
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 2: ok logZ=-3.52
+implicit/canoe/explain-away-confounded-opponent-partner attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/canoe/explain-away-confounded-opponent-partner attempt 3: ok logZ=-11.12
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 0: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/canoe/explain-away-confounded-opponent-partner attempt 7: ok logZ=-3.38
+novel/biathlon/explain-away-confounded-opponent-partner attempt 6: ok logZ=-8.80
+explicit/biathlon/explain-away-diverse-confounded-partner attempt 0: ok logZ=-3.71
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 3: ok logZ=-3.52
+implicit/canoe/explain-away-confounded-opponent-partner attempt 6: ok logZ=-3.57
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 4: ok logZ=-3.41
+novel/biathlon/explain-away-confounded-opponent-partner attempt 7: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/canoe/explain-away-confounded-opponent-partner attempt 8: ok logZ=-3.36
+novel/canoe/explain-away-confounded-opponent-partner attempt 4: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 1: ok logZ=-9.44
+explicit/biathlon/explain-away-diverse-confounded-partner attempt 1: ok logZ=-3.51
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/canoe/explain-away-confounded-opponent-partner attempt 7: ok logZ=-3.52
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 5: ok logZ=-3.30
+novel/canoe/explain-away-confounded-opponent-partner attempt 5: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/canoe/explain-away-confounded-opponent-partner attempt 9: INVALID [1mReferenceError: range is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmpc1qrfpgd.wppl:96
+
+[2m95| 
+novel/biathlon/explain-away-confounded-opponent-partner attempt 8: ok logZ=-9.71
+explicit/biathlon/explain-away-diverse-confounded-partner attempt 2: ok logZ=-3.71
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 2: ok logZ=-9.05
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/canoe/explain-away-confounded-opponent-partner attempt 8: ok logZ=-3.44
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/canoe/explain-away-confounded-opponent-partner attempt 6: ok logZ=-9.14
+explicit/canoe/explain-away-confounded-opponent-partner attempt 10: ok logZ=-3.36
+novel/biathlon/explain-away-confounded-opponent-partner attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:552
+	        throw this.unexpectedTokenError(token
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 6: ok logZ=-3.52
+explicit/biathlon/explain-away-diverse-confounded-partner attempt 3: ok logZ=-3.71
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 3: ok logZ=-10.96
+implicit/canoe/explain-away-confounded-opponent-partner attempt 9: ok logZ=-3.52
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 7: ok logZ=-3.46
+novel/canoe/explain-away-confounded-opponent-partner attempt 7: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/canoe/explain-away-confounded-opponent-partner attempt 11: ok logZ=-3.69
+DONE explicit/canoe-race_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 7: ok logZ=-3.57
+explicit/biathlon/explain-away-diverse-confounded-partner attempt 4: ok logZ=-3.61
+novel/biathlon/explain-away-confounded-opponent-partner attempt 10: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/canoe/explain-away-confounded-opponent-partner attempt 10: ok logZ=-3.52
+DONE implicit/canoe-race_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_implicit_continuous_variable valid=10
+novel/canoe/explain-away-confounded-opponent-partner attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 8: ok logZ=-3.25
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 4: ok logZ=-10.96
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 8: ok logZ=-3.52
+explicit/biathlon/explain-away-diverse-confounded-partner attempt 5: ok logZ=-3.71
+novel/biathlon/explain-away-confounded-opponent-partner attempt 11: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/biathlon/explain-away-diverse-confounded-partner attempt 0: ok logZ=-3.40
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 9: ok logZ=-3.45
+novel/canoe/explain-away-confounded-opponent-partner attempt 9: ok logZ=-11.26
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 9: ok logZ=-3.48
+implicit/biathlon/explain-away-diverse-confounded-partner attempt 1: ok logZ=-3.65
+novel/biathlon/explain-away-diverse-confounded-partner attempt 0: ok logZ=-11.45
+explicit/biathlon/explain-away-diverse-confounded-partner attempt 6: ok logZ=-3.71
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 5: ok logZ=-10.36
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 10: ok logZ=-3.54
+novel/biathlon/explain-away-confounded-opponent-partner attempt 12: ok logZ=-11.23
+novel/canoe/explain-away-confounded-opponent-partner attempt 10: ok logZ=-9.73
+implicit/biathlon/explain-away-diverse-confounded-partner attempt 2: ok logZ=-3.39
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 10: ok logZ=-3.60
+explicit/biathlon/explain-away-diverse-confounded-partner attempt 7: ok logZ=-3.71
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 6: ok logZ=-8.86
+novel/biathlon/explain-away-diverse-confounded-partner attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/explain-away-confounded-opponent-partner attempt 11: ok logZ=-3.51
+DONE explicit/tug-of-war_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_explicit_continuous_variable valid=10
+novel/canoe/explain-away-confounded-opponent-partner attempt 11: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/biathlon/explain-away-confounded-opponent-partner attempt 13: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/biathlon/explain-away-diverse-confounded-partner attempt 3: ok logZ=-3.51
+implicit/tug-of-war/explain-away-confounded-opponent-partner attempt 11: ok logZ=-3.57
+DONE implicit/tug-of-war_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_implicit_continuous_variable valid=10
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 7: ok logZ=-9.93
+explicit/biathlon/explain-away-diverse-confounded-partner attempt 8: ok logZ=-3.71
+novel/biathlon/explain-away-diverse-confounded-partner attempt 2: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/canoe/explain-away-diverse-confounded-partner attempt 0: ok logZ=-3.34
+implicit/biathlon/explain-away-diverse-confounded-partner attempt 4: ok logZ=-3.69
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/explain-away-confounded-opponent-partner attempt 12: ok logZ=-8.99
+novel/biathlon/explain-away-diverse-confounded-partner attempt 3: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/explain-away-confounded-opponent-partner attempt 14: ok logZ=-9.81
+explicit/canoe/explain-away-diverse-confounded-partner attempt 1: ok logZ=-3.40
+explicit/biathlon/explain-away-diverse-confounded-partner attempt 9: ok logZ=-3.71
+DONE explicit/biathalon_shooting-accuracy_team-explain-away-diverse-confounded-partner-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/canoe/explain-away-diverse-confounded-partner attempt 0: ok logZ=-3.52
+implicit/biathlon/explain-away-diverse-confounded-partner attempt 5: ok logZ=-3.49
+novel/canoe/explain-away-confounded-opponent-partner attempt 13: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/canoe/explain-away-diverse-confounded-partner attempt 1: ok logZ=-3.52
+explicit/canoe/explain-away-diverse-confounded-partner attempt 2: ok logZ=-3.37
+novel/biathlon/explain-away-diverse-confounded-partner attempt 4: ok logZ=-12.09
+novel/biathlon/explain-away-confounded-opponent-partner attempt 15: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 9: ok logZ=-12.26
+implicit/biathlon/explain-away-diverse-confounded-partner attempt 6: ok logZ=-3.65
+novel/canoe/explain-away-diverse-confounded-partner attempt 0: ok logZ=-12.10
+novel/canoe/explain-away-confounded-opponent-partner attempt 14: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/explain-away-diverse-confounded-partner attempt 3: ok logZ=-3.29
+novel/biathlon/explain-away-confounded-opponent-partner attempt 16: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/canoe/explain-away-diverse-confounded-partner attempt 2: ok logZ=-3.52
+novel/biathlon/explain-away-diverse-confounded-partner attempt 5: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 10: ok logZ=-9.33
+implicit/biathlon/explain-away-diverse-confounded-partner attempt 7: ok logZ=-3.65
+explicit/canoe/explain-away-diverse-confounded-partner attempt 4: ok logZ=-3.52
+novel/canoe/explain-away-confounded-opponent-partner attempt 15: ok logZ=-9.34
+novel/biathlon/explain-away-confounded-opponent-partner attempt 17: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/explain-away-diverse-confounded-partner attempt 1: ok logZ=-10.83
+implicit/canoe/explain-away-diverse-confounded-partner attempt 3: ok logZ=-3.52
+novel/biathlon/explain-away-diverse-confounded-partner attempt 6: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/biathlon/explain-away-diverse-confounded-partner attempt 8: ok logZ=-3.69
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 11: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/explain-away-diverse-confounded-partner attempt 5: ok logZ=-3.52
+novel/canoe/explain-away-diverse-confounded-partner attempt 2: ok logZ=-9.88
+implicit/canoe/explain-away-diverse-confounded-partner attempt 4: ok logZ=-3.48
+novel/canoe/explain-away-confounded-opponent-partner attempt 16: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/biathlon/explain-away-confounded-opponent-partner attempt 18: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/biathlon/explain-away-diverse-confounded-partner attempt 9: ok logZ=-3.62
+DONE implicit/biathalon_shooting-accuracy_team-explain-away-diverse-confounded-partner-dec_win_how_much_implicit_continuous_variable valid=10
+novel/biathlon/explain-away-diverse-confounded-partner attempt 7: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/canoe/explain-away-diverse-confounded-partner attempt 6: ok logZ=-3.29
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 12: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/explain-away-confounded-opponent-partner attempt 17: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/canoe/explain-away-diverse-confounded-partner attempt 5: ok logZ=-3.68
+novel/biathlon/explain-away-confounded-opponent-partner attempt 19: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+DONE novel/biathalon_shooting-accuracy_team-explain-away-confounded-opponent-partner-dec_win_how_much_novel_continuous_variable valid=6
+novel/canoe/explain-away-diverse-confounded-partner attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/explain-away-diverse-confounded-partner attempt 7: ok logZ=-3.63
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 0: ok logZ=-3.37
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 13: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/biathlon/explain-away-diverse-confounded-partner attempt 8: ok logZ=-11.42
+novel/canoe/explain-away-confounded-opponent-partner attempt 18: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/explain-away-diverse-confounded-partner attempt 4: ok logZ=-9.36
+explicit/canoe/explain-away-diverse-confounded-partner attempt 8: ok logZ=-3.31
+implicit/canoe/explain-away-diverse-confounded-partner attempt 6: ok logZ=-3.57
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/explain-away-diverse-confounded-partner attempt 0: ok logZ=-3.51
+explicit/canoe/explain-away-diverse-confounded-partner attempt 9: ok logZ=-3.34
+DONE explicit/canoe-race_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_explicit_continuous_variable valid=10
+novel/biathlon/explain-away-diverse-confounded-partner attempt 9: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/explain-away-confounded-opponent-partner attempt 19: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+DONE novel/canoe-race_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_novel_continuous_variable valid=7
+implicit/canoe/explain-away-diverse-confounded-partner attempt 7: ok logZ=-3.64
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 14: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/explain-away-diverse-confounded-partner attempt 5: ok logZ=-11.95
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 2: ok logZ=-3.52
+implicit/tug-of-war/explain-away-diverse-confounded-partner attempt 1: ok logZ=-3.68
+novel/biathlon/explain-away-diverse-confounded-partner attempt 10: ok logZ=-9.44
+implicit/canoe/explain-away-diverse-confounded-partner attempt 8: ok logZ=-3.49
+explicit/biathlon/round-robin-19 attempt 0: ok logZ=-1.98
+novel/tug-of-war/explain-away-confounded-opponent-partner attempt 15: ok logZ=-11.38
+DONE novel/tug-of-war_effort_team-explain-away-confounded-opponent-partner-dec_win_how_much_novel_continuous_variable valid=10
+novel/canoe/explain-away-diverse-confounded-partner attempt 6: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 0: ok logZ=-10.03
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 3: ok logZ=-3.35
+implicit/tug-of-war/explain-away-diverse-confounded-partner attempt 2: ok logZ=-3.52
+explicit/biathlon/round-robin-19 attempt 1: ok logZ=-1.98
+implicit/canoe/explain-away-diverse-confounded-partner attempt 9: ok logZ=-3.52
+DONE implicit/canoe-race_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_implicit_continuous_variable valid=10
+novel/canoe/explain-away-diverse-confounded-partner attempt 7: ok logZ=-9.39
+novel/biathlon/explain-away-diverse-confounded-partner attempt 11: ok logZ=-10.77
+implicit/tug-of-war/explain-away-diverse-confounded-partner attempt 3: ok logZ=-3.77
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 4: ok logZ=-3.58
+explicit/biathlon/round-robin-19 attempt 2: ok logZ=-1.98
+novel/canoe/explain-away-diverse-confounded-partner attempt 8: ok logZ=-9.80
+implicit/biathlon/round-robin-19 attempt 0: ok logZ=-2.03
+novel/biathlon/explain-away-diverse-confounded-partner attempt 12: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/round-robin-19 attempt 0: ok logZ=-8.19
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/explain-away-diverse-confounded-partner attempt 4: ok logZ=-3.68
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 2: ok logZ=-10.86
+implicit/biathlon/round-robin-19 attempt 1: ok logZ=-1.98
+explicit/biathlon/round-robin-19 attempt 3: ok logZ=-2.07
+novel/biathlon/explain-away-diverse-confounded-partner attempt 13: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 6: ok logZ=-3.46
+novel/canoe/explain-away-diverse-confounded-partner attempt 9: ok logZ=-9.65
+implicit/tug-of-war/explain-away-diverse-confounded-partner attempt 5: ok logZ=-3.52
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 3: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/biathlon/round-robin-19 attempt 2: ok logZ=-1.98
+explicit/biathlon/round-robin-19 attempt 4: ok logZ=-1.98
+novel/biathlon/round-robin-19 attempt 1: ok logZ=-8.84
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 7: ok logZ=-3.41
+novel/biathlon/explain-away-diverse-confounded-partner attempt 14: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/tug-of-war/explain-away-diverse-confounded-partner attempt 6: ok logZ=-3.68
+implicit/biathlon/round-robin-19 attempt 3: ok logZ=-2.02
+explicit/biathlon/round-robin-19 attempt 5: ok logZ=-1.98
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/explain-away-diverse-confounded-partner attempt 10: ok logZ=-11.44
+novel/biathlon/round-robin-19 attempt 2: ok logZ=-8.44
+implicit/tug-of-war/explain-away-diverse-confounded-partner attempt 7: ok logZ=-3.49
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/biathlon/explain-away-diverse-confounded-partner attempt 15: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/biathlon/round-robin-19 attempt 6: ok logZ=-2.08
+implicit/biathlon/round-robin-19 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/biathlon/round-robin-19 attempt 3: ok logZ=-8.30
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 9: INVALID [1mReferenceError: replicate is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmp_g6ho_tf.wppl:98
+
+[2m9
+novel/canoe/explain-away-diverse-confounded-partner attempt 11: ok logZ=-9.84
+DONE novel/canoe-race_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_novel_continuous_variable valid=10
+implicit/tug-of-war/explain-away-diverse-confounded-partner attempt 8: ok logZ=-3.51
+explicit/biathlon/round-robin-19 attempt 7: ok logZ=-1.98
+implicit/biathlon/round-robin-19 attempt 5: ok logZ=-1.98
+novel/biathlon/explain-away-diverse-confounded-partner attempt 16: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 6: ok logZ=-8.97
+novel/biathlon/round-robin-19 attempt 4: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/explain-away-diverse-confounded-partner attempt 9: ok logZ=-3.52
+DONE implicit/tug-of-war_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/biathlon/round-robin-19 attempt 6: ok logZ=-1.98
+explicit/canoe/round-robin-19 attempt 0: ok logZ=-1.99
+novel/biathlon/explain-away-diverse-confounded-partner attempt 17: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/biathlon/round-robin-19 attempt 8: ok logZ=-1.98
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 11: ok logZ=-3.54
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 7: ok logZ=-10.23
+implicit/biathlon/round-robin-19 attempt 7: ok logZ=-1.98
+explicit/canoe/round-robin-19 attempt 1: ok logZ=-2.05
+implicit/canoe/round-robin-19 attempt 0: ok logZ=-1.99
+novel/biathlon/round-robin-19 attempt 5: ok logZ=-9.93
+novel/biathlon/explain-away-diverse-confounded-partner attempt 18: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/biathlon/round-robin-19 attempt 9: ok logZ=-1.98
+DONE explicit/biathalon_shooting-accuracy_team-round-robin-19-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/biathlon/round-robin-19 attempt 8: ok logZ=-2.03
+explicit/canoe/round-robin-19 attempt 2: ok logZ=-2.14
+implicit/canoe/round-robin-19 attempt 1: ok logZ=-2.05
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 12: ok logZ=-3.45
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 8: ok logZ=-11.04
+novel/biathlon/round-robin-19 attempt 6: ok logZ=-9.00
+explicit/canoe/round-robin-19 attempt 3: INVALID [1mReferenceError: replicate is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmp6zlqxny_.wppl:94
+
+[2m9
+novel/biathlon/explain-away-diverse-confounded-partner attempt 19: ok logZ=-12.14
+DONE novel/biathalon_shooting-accuracy_team-explain-away-diverse-confounded-partner-dec_win_how_much_novel_continuous_variable valid=6
+implicit/biathlon/round-robin-19 attempt 9: ok logZ=-1.98
+implicit/canoe/round-robin-19 attempt 2: ok logZ=-2.05
+novel/canoe/round-robin-19 attempt 0: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 13: ok logZ=-3.32
+explicit/canoe/round-robin-19 attempt 4: ok logZ=-2.06
+explicit/tug-of-war/round-robin-19 attempt 0: ok logZ=-2.04
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 9: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/canoe/round-robin-19 attempt 1: ok logZ=-7.34
+implicit/biathlon/round-robin-19 attempt 10: ok logZ=-2.02
+DONE implicit/biathalon_shooting-accuracy_team-round-robin-19-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/tug-of-war/explain-away-diverse-confounded-partner attempt 14: ok logZ=-3.32
+DONE explicit/tug-of-war_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_explicit_continuous_variable valid=10
+novel/biathlon/round-robin-19 attempt 7: ok logZ=-8.52
+explicit/canoe/round-robin-19 attempt 5: ok logZ=-2.03
+implicit/canoe/round-robin-19 attempt 3: ok logZ=-1.96
+explicit/tug-of-war/round-robin-19 attempt 1: ok logZ=-2.07
+novel/canoe/round-robin-19 attempt 2: ok logZ=-7.34
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/round-robin-19 attempt 0: ok logZ=-2.00
+explicit/canoe/round-robin-19 attempt 6: ok logZ=-2.04
+novel/tug-of-war/round-robin-19 attempt 0: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/canoe/round-robin-19 attempt 4: ok logZ=-2.05
+novel/biathlon/round-robin-19 attempt 8: ok logZ=-9.22
+novel/canoe/round-robin-19 attempt 3: ok logZ=-7.36
+explicit/tug-of-war/round-robin-19 attempt 2: ok logZ=-2.04
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 11: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/canoe/round-robin-19 attempt 7: ok logZ=-2.04
+novel/tug-of-war/round-robin-19 attempt 1: ok logZ=-7.62
+implicit/canoe/round-robin-19 attempt 5: ok logZ=-2.00
+implicit/tug-of-war/round-robin-19 attempt 1: ok logZ=-2.05
+novel/biathlon/round-robin-19 attempt 9: ok logZ=-8.19
+explicit/tug-of-war/round-robin-19 attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 12: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/round-robin-19 attempt 8: ok logZ=-2.08
+novel/canoe/round-robin-19 attempt 4: ok logZ=-7.70
+implicit/canoe/round-robin-19 attempt 6: ok logZ=-2.05
+implicit/tug-of-war/round-robin-19 attempt 2: ok logZ=-1.96
+novel/tug-of-war/round-robin-19 attempt 2: ok logZ=-9.44
+novel/biathlon/round-robin-19 attempt 10: ok logZ=-9.01
+DONE novel/biathalon_shooting-accuracy_team-round-robin-19-dec_win_how_much_novel_continuous_variable valid=10
+explicit/tug-of-war/round-robin-19 attempt 4: ok logZ=-2.12
+novel/canoe/round-robin-19 attempt 5: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/canoe/round-robin-19 attempt 7: ok logZ=-2.05
+explicit/canoe/round-robin-19 attempt 9: ok logZ=-2.05
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 13: ok logZ=-10.68
+novel/tug-of-war/round-robin-19 attempt 3: ok logZ=-7.75
+implicit/tug-of-war/round-robin-19 attempt 3: ok logZ=-1.96
+explicit/tug-of-war/round-robin-19 attempt 5: ok logZ=-2.02
+novel/canoe/round-robin-19 attempt 6: ok logZ=-8.87
+implicit/canoe/round-robin-19 attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/round-robin-20 attempt 0: ok logZ=-2.25
+explicit/canoe/round-robin-19 attempt 10: ok logZ=-2.00
+DONE explicit/canoe-race_effort_team-round-robin-19-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/tug-of-war/round-robin-19 attempt 6: ok logZ=-1.97
+implicit/tug-of-war/round-robin-19 attempt 4: ok logZ=-2.05
+novel/tug-of-war/round-robin-19 attempt 4: ok logZ=-7.89
+implicit/canoe/round-robin-19 attempt 9: ok logZ=-1.99
+novel/canoe/round-robin-19 attempt 7: ok logZ=-7.63
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 14: ok logZ=-11.11
+explicit/biathlon/round-robin-20 attempt 1: ok logZ=-2.25
+implicit/biathlon/round-robin-20 attempt 0: ok logZ=-2.16
+explicit/tug-of-war/round-robin-19 attempt 7: ok logZ=-2.13
+novel/tug-of-war/round-robin-19 attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/round-robin-19 attempt 5: ok logZ=-2.05
+novel/canoe/round-robin-19 attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/canoe/round-robin-19 attempt 10: ok logZ=-2.05
+DONE implicit/canoe-race_effort_team-round-robin-19-dec_win_how_much_implicit_continuous_variable valid=10
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 15: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/biathlon/round-robin-20 attempt 1: ok logZ=-2.02
+explicit/tug-of-war/round-robin-19 attempt 8: ok logZ=-2.10
+explicit/biathlon/round-robin-20 attempt 2: ok logZ=-2.09
+novel/canoe/round-robin-19 attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 16: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/round-robin-19 attempt 6: ok logZ=-1.96
+novel/tug-of-war/round-robin-19 attempt 6: ok logZ=-8.62
+implicit/biathlon/round-robin-20 attempt 2: ok logZ=-2.02
+novel/biathlon/round-robin-20 attempt 0: ok logZ=-7.83
+explicit/biathlon/round-robin-20 attempt 3: ok logZ=-2.25
+explicit/tug-of-war/round-robin-19 attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/canoe/round-robin-19 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 17: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/round-robin-19 attempt 7: ok logZ=-1.96
+novel/tug-of-war/round-robin-19 attempt 7: ok logZ=-8.83
+explicit/tug-of-war/round-robin-19 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/round-robin-20 attempt 4: ok logZ=-2.25
+novel/canoe/round-robin-19 attempt 11: ok logZ=-6.74
+implicit/biathlon/round-robin-20 attempt 3: ok logZ=-2.19
+implicit/tug-of-war/round-robin-19 attempt 8: ok logZ=-2.05
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 18: ok logZ=-10.36
+novel/biathlon/round-robin-20 attempt 1: ok logZ=-9.03
+explicit/biathlon/round-robin-20 attempt 5: ok logZ=-2.25
+explicit/tug-of-war/round-robin-19 attempt 11: ok logZ=-2.02
+novel/tug-of-war/explain-away-diverse-confounded-partner attempt 19: ok logZ=-9.80
+DONE novel/tug-of-war_effort_team-explain-away-diverse-confounded-partner-dec_win_how_much_novel_continuous_variable valid=9
+implicit/tug-of-war/round-robin-19 attempt 9: ok logZ=-2.02
+DONE implicit/tug-of-war_effort_team-round-robin-19-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/biathlon/round-robin-20 attempt 4: ok logZ=-2.02
+novel/tug-of-war/round-robin-19 attempt 8: ok logZ=-8.98
+novel/canoe/round-robin-19 attempt 12: ok logZ=-8.60
+novel/biathlon/round-robin-20 attempt 2: ok logZ=-8.13
+explicit/biathlon/round-robin-20 attempt 6: ok logZ=-2.25
+explicit/tug-of-war/round-robin-19 attempt 12: ok logZ=-2.14
+DONE explicit/tug-of-war_effort_team-round-robin-19-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/canoe/round-robin-20 attempt 0: ok logZ=-2.23
+implicit/biathlon/round-robin-20 attempt 5: ok logZ=-2.02
+novel/tug-of-war/round-robin-19 attempt 9: ok logZ=-8.96
+novel/canoe/round-robin-19 attempt 13: ok logZ=-9.17
+explicit/biathlon/round-robin-20 attempt 7: ok logZ=-2.25
+implicit/canoe/round-robin-20 attempt 0: ok logZ=-2.17
+novel/biathlon/round-robin-20 attempt 3: ok logZ=-9.22
+explicit/canoe/round-robin-20 attempt 1: ok logZ=-2.23
+novel/canoe/round-robin-20 attempt 0: ok logZ=-8.47
+implicit/biathlon/round-robin-20 attempt 6: ok logZ=-2.09
+explicit/biathlon/round-robin-20 attempt 8: ok logZ=-1.98
+novel/tug-of-war/round-robin-19 attempt 10: ok logZ=-8.13
+novel/canoe/round-robin-20 attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/biathlon/round-robin-20 attempt 7: ok logZ=-2.01
+novel/canoe/round-robin-19 attempt 14: ok logZ=-8.39
+DONE novel/canoe-race_effort_team-round-robin-19-dec_win_how_much_novel_continuous_variable valid=10
+explicit/canoe/round-robin-20 attempt 2: ok logZ=-2.09
+novel/biathlon/round-robin-20 attempt 4: ok logZ=-7.19
+implicit/canoe/round-robin-20 attempt 1: ok logZ=-2.17
+explicit/biathlon/round-robin-20 attempt 9: ok logZ=-2.25
+DONE explicit/biathalon_shooting-accuracy_team-round-robin-20-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/biathlon/round-robin-20 attempt 8: ok logZ=-2.09
+novel/tug-of-war/round-robin-19 attempt 11: ok logZ=-8.35
+DONE novel/tug-of-war_effort_team-round-robin-19-dec_win_how_much_novel_continuous_variable valid=10
+implicit/canoe/round-robin-20 attempt 2: ok logZ=-2.17
+explicit/canoe/round-robin-20 attempt 3: ok logZ=-2.17
+novel/biathlon/round-robin-20 attempt 5: ok logZ=-7.34
+explicit/tug-of-war/round-robin-20 attempt 0: ok logZ=-2.22
+novel/canoe/round-robin-20 attempt 2: ok logZ=-7.40
+implicit/biathlon/round-robin-20 attempt 9: ok logZ=-2.09
+DONE implicit/biathalon_shooting-accuracy_team-round-robin-20-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/tug-of-war/round-robin-20 attempt 0: ok logZ=-2.17
+novel/canoe/round-robin-20 attempt 3: ok logZ=-7.57
+novel/biathlon/round-robin-20 attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/round-robin-20 attempt 1: ok logZ=-2.19
+novel/tug-of-war/round-robin-20 attempt 0: ok logZ=-7.17
+implicit/canoe/round-robin-20 attempt 3: ok logZ=-2.17
+explicit/canoe/round-robin-20 attempt 4: ok logZ=-2.14
+implicit/tug-of-war/round-robin-20 attempt 1: ok logZ=-2.17
+explicit/tug-of-war/round-robin-20 attempt 2: ok logZ=-2.14
+novel/canoe/round-robin-20 attempt 4: ok logZ=-6.36
+novel/biathlon/round-robin-20 attempt 7: ok logZ=-8.35
+explicit/canoe/round-robin-20 attempt 5: ok logZ=-2.14
+novel/tug-of-war/round-robin-20 attempt 1: ok logZ=-8.49
+implicit/canoe/round-robin-20 attempt 4: ok logZ=-2.17
+explicit/biathlon/strong-indirect-13 attempt 0: ok logZ=-2.77
+implicit/tug-of-war/round-robin-20 attempt 2: ok logZ=-2.17
+novel/canoe/round-robin-20 attempt 5: ok logZ=-7.10
+explicit/canoe/round-robin-20 attempt 6: ok logZ=-2.15
+explicit/tug-of-war/round-robin-20 attempt 3: ok logZ=-2.05
+implicit/canoe/round-robin-20 attempt 5: ok logZ=-2.17
+novel/biathlon/round-robin-20 attempt 8: ok logZ=-9.26
+implicit/tug-of-war/round-robin-20 attempt 3: ok logZ=-2.17
+explicit/biathlon/strong-indirect-13 attempt 1: ok logZ=-2.73
+novel/tug-of-war/round-robin-20 attempt 2: ok logZ=-8.94
+novel/canoe/round-robin-20 attempt 6: ok logZ=-6.97
+implicit/canoe/round-robin-20 attempt 6: ok logZ=-2.17
+explicit/canoe/round-robin-20 attempt 7: ok logZ=-2.20
+explicit/biathlon/strong-indirect-13 attempt 2: ok logZ=-2.73
+explicit/tug-of-war/round-robin-20 attempt 4: ok logZ=-2.16
+novel/biathlon/round-robin-20 attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/round-robin-20 attempt 4: ok logZ=-2.24
+novel/tug-of-war/round-robin-20 attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/canoe/round-robin-20 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/round-robin-20 attempt 5: ok logZ=-2.17
+explicit/biathlon/strong-indirect-13 attempt 3: ok logZ=-2.73
+explicit/canoe/round-robin-20 attempt 8: ok logZ=-2.14
+implicit/canoe/round-robin-20 attempt 7: ok logZ=-2.17
+novel/tug-of-war/round-robin-20 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/round-robin-20 attempt 5: ok logZ=-2.05
+novel/canoe/round-robin-20 attempt 8: ok logZ=-7.70
+novel/biathlon/round-robin-20 attempt 10: ok logZ=-9.50
+explicit/canoe/round-robin-20 attempt 9: ok logZ=-2.14
+DONE explicit/canoe-race_effort_team-round-robin-20-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/canoe/round-robin-20 attempt 8: ok logZ=-2.17
+novel/tug-of-war/round-robin-20 attempt 5: ok logZ=-8.28
+implicit/tug-of-war/round-robin-20 attempt 6: ok logZ=-2.24
+novel/canoe/round-robin-20 attempt 9: ok logZ=-8.89
+explicit/tug-of-war/round-robin-20 attempt 6: ok logZ=-2.01
+explicit/biathlon/strong-indirect-13 attempt 4: ok logZ=-2.73
+implicit/biathlon/strong-indirect-13 attempt 0: ok logZ=-2.44
+novel/biathlon/round-robin-20 attempt 11: ok logZ=-9.88
+DONE novel/biathalon_shooting-accuracy_team-round-robin-20-dec_win_how_much_novel_continuous_variable valid=10
+implicit/canoe/round-robin-20 attempt 9: ok logZ=-2.17
+DONE implicit/canoe-race_effort_team-round-robin-20-dec_win_how_much_implicit_continuous_variable valid=10
+novel/tug-of-war/round-robin-20 attempt 6: ok logZ=-8.19
+implicit/tug-of-war/round-robin-20 attempt 7: ok logZ=-2.17
+explicit/tug-of-war/round-robin-20 attempt 7: ok logZ=-2.01
+explicit/biathlon/strong-indirect-13 attempt 5: ok logZ=-2.73
+novel/canoe/round-robin-20 attempt 10: ok logZ=-8.13
+implicit/biathlon/strong-indirect-13 attempt 1: ok logZ=-2.44
+novel/tug-of-war/round-robin-20 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/round-robin-20 attempt 11: ok logZ=-7.83
+DONE novel/canoe-race_effort_team-round-robin-20-dec_win_how_much_novel_continuous_variable valid=10
+explicit/tug-of-war/round-robin-20 attempt 8: ok logZ=-2.15
+implicit/tug-of-war/round-robin-20 attempt 8: ok logZ=-2.17
+explicit/biathlon/strong-indirect-13 attempt 6: ok logZ=-2.67
+explicit/canoe/strong-indirect-13 attempt 0: ok logZ=-2.50
+novel/biathlon/strong-indirect-13 attempt 0: ok logZ=-8.88
+implicit/biathlon/strong-indirect-13 attempt 2: ok logZ=-2.15
+novel/tug-of-war/round-robin-20 attempt 8: ok logZ=-6.89
+explicit/biathlon/strong-indirect-13 attempt 7: ok logZ=-2.73
+implicit/canoe/strong-indirect-13 attempt 0: ok logZ=-2.50
+explicit/tug-of-war/round-robin-20 attempt 9: ok logZ=-2.14
+DONE explicit/tug-of-war_effort_team-round-robin-20-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/tug-of-war/round-robin-20 attempt 9: ok logZ=-2.17
+DONE implicit/tug-of-war_effort_team-round-robin-20-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/canoe/strong-indirect-13 attempt 1: ok logZ=-2.46
+implicit/biathlon/strong-indirect-13 attempt 3: ok logZ=-2.15
+novel/biathlon/strong-indirect-13 attempt 1: ok logZ=-8.09
+novel/tug-of-war/round-robin-20 attempt 9: ok logZ=-7.58
+implicit/canoe/strong-indirect-13 attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/strong-indirect-13 attempt 8: ok logZ=-2.73
+explicit/canoe/strong-indirect-13 attempt 2: ok logZ=-2.31
+implicit/biathlon/strong-indirect-13 attempt 4: ok logZ=-2.43
+explicit/tug-of-war/strong-indirect-13 attempt 0: ok logZ=-2.16
+novel/tug-of-war/round-robin-20 attempt 10: INVALID <--- Last few GCs --->
+
+[18217:0xbea400000]    27835 ms: Scavenge (interleaved) 4040.7 (4118.9) -> 4039.5 (4139.4) MB, p
+novel/canoe/strong-indirect-13 attempt 0: ok logZ=-8.86
+implicit/canoe/strong-indirect-13 attempt 2: ok logZ=-2.37
+explicit/canoe/strong-indirect-13 attempt 3: ok logZ=-2.27
+novel/biathlon/strong-indirect-13 attempt 2: ok logZ=-9.41
+implicit/biathlon/strong-indirect-13 attempt 5: ok logZ=-2.44
+explicit/biathlon/strong-indirect-13 attempt 9: ok logZ=-2.77
+DONE explicit/biathalon_shooting-accuracy_team-strong-indirect-13-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/tug-of-war/strong-indirect-13 attempt 1: ok logZ=-2.29
+novel/tug-of-war/round-robin-20 attempt 11: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/canoe/strong-indirect-13 attempt 3: ok logZ=-2.37
+novel/canoe/strong-indirect-13 attempt 1: ok logZ=-8.09
+explicit/canoe/strong-indirect-13 attempt 4: ok logZ=-2.50
+implicit/biathlon/strong-indirect-13 attempt 6: ok logZ=-2.34
+novel/biathlon/strong-indirect-13 attempt 3: ok logZ=-7.60
+explicit/tug-of-war/strong-indirect-13 attempt 2: ok logZ=-2.32
+implicit/tug-of-war/strong-indirect-13 attempt 0: ok logZ=-2.37
+implicit/canoe/strong-indirect-13 attempt 4: ok logZ=-2.37
+explicit/canoe/strong-indirect-13 attempt 5: ok logZ=-2.31
+novel/tug-of-war/round-robin-20 attempt 12: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/biathlon/strong-indirect-13 attempt 7: ok logZ=-2.44
+novel/canoe/strong-indirect-13 attempt 2: ok logZ=-7.11
+novel/biathlon/strong-indirect-13 attempt 4: ok logZ=-8.65
+explicit/canoe/strong-indirect-13 attempt 6: ok logZ=-2.27
+implicit/tug-of-war/strong-indirect-13 attempt 1: ok logZ=-2.50
+implicit/canoe/strong-indirect-13 attempt 5: ok logZ=-2.37
+explicit/tug-of-war/strong-indirect-13 attempt 3: ok logZ=-2.43
+implicit/biathlon/strong-indirect-13 attempt 8: ok logZ=-2.45
+novel/canoe/strong-indirect-13 attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/tug-of-war/round-robin-20 attempt 13: ok logZ=-7.83
+implicit/tug-of-war/strong-indirect-13 attempt 2: ok logZ=-2.37
+novel/biathlon/strong-indirect-13 attempt 5: ok logZ=-8.22
+explicit/canoe/strong-indirect-13 attempt 7: ok logZ=-2.37
+explicit/tug-of-war/strong-indirect-13 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/canoe/strong-indirect-13 attempt 6: ok logZ=-2.50
+implicit/biathlon/strong-indirect-13 attempt 9: ok logZ=-2.44
+DONE implicit/biathalon_shooting-accuracy_team-strong-indirect-13-dec_win_how_much_implicit_continuous_variable valid=10
+novel/canoe/strong-indirect-13 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/biathlon/strong-indirect-13 attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/strong-indirect-13 attempt 3: ok logZ=-2.37
+explicit/canoe/strong-indirect-13 attempt 8: ok logZ=-2.23
+novel/tug-of-war/round-robin-20 attempt 14: ok logZ=-7.18
+explicit/tug-of-war/strong-indirect-13 attempt 5: ok logZ=-2.30
+implicit/canoe/strong-indirect-13 attempt 7: ok logZ=-2.37
+novel/tug-of-war/strong-indirect-13 attempt 0: ok logZ=-9.14
+explicit/canoe/strong-indirect-13 attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/strong-indirect-13 attempt 4: ok logZ=-2.37
+novel/tug-of-war/round-robin-20 attempt 15: ok logZ=-7.10
+DONE novel/tug-of-war_effort_team-round-robin-20-dec_win_how_much_novel_continuous_variable valid=10
+novel/canoe/strong-indirect-13 attempt 5: ok logZ=-7.92
+explicit/tug-of-war/strong-indirect-13 attempt 6: ok logZ=-2.36
+novel/tug-of-war/strong-indirect-13 attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/strong-indirect-13 attempt 10: ok logZ=-2.27
+DONE explicit/canoe-race_effort_team-strong-indirect-13-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/canoe/strong-indirect-13 attempt 8: ok logZ=-2.37
+novel/biathlon/strong-indirect-13 attempt 7: ok logZ=-9.85
+implicit/tug-of-war/strong-indirect-13 attempt 5: ok logZ=-2.37
+novel/canoe/strong-indirect-13 attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/strong-indirect-13 attempt 7: ok logZ=-2.26
+novel/tug-of-war/strong-indirect-13 attempt 2: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/canoe/strong-indirect-13 attempt 9: ok logZ=-2.37
+implicit/biathlon/strong-indirect-14 attempt 0: ok logZ=-2.58
+explicit/biathlon/strong-indirect-14 attempt 0: ok logZ=-2.71
+implicit/tug-of-war/strong-indirect-13 attempt 6: ok logZ=-2.37
+novel/biathlon/strong-indirect-13 attempt 8: ok logZ=-10.32
+novel/canoe/strong-indirect-13 attempt 7: ok logZ=-9.38
+implicit/canoe/strong-indirect-13 attempt 10: ok logZ=-2.37
+DONE implicit/canoe-race_effort_team-strong-indirect-13-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/tug-of-war/strong-indirect-13 attempt 8: ok logZ=-2.35
+novel/tug-of-war/strong-indirect-13 attempt 3: ok logZ=-7.59
+implicit/biathlon/strong-indirect-14 attempt 1: ok logZ=-2.30
+explicit/biathlon/strong-indirect-14 attempt 1: ok logZ=-2.80
+novel/canoe/strong-indirect-13 attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/strong-indirect-13 attempt 7: ok logZ=-2.37
+implicit/biathlon/strong-indirect-14 attempt 2: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/tug-of-war/strong-indirect-13 attempt 9: ok logZ=-2.19
+novel/biathlon/strong-indirect-13 attempt 9: ok logZ=-9.22
+novel/biathlon/strong-indirect-14 attempt 0: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/biathlon/strong-indirect-14 attempt 2: ok logZ=-2.65
+implicit/biathlon/strong-indirect-14 attempt 3: ok logZ=-2.44
+novel/tug-of-war/strong-indirect-13 attempt 4: ok logZ=-10.93
+implicit/tug-of-war/strong-indirect-13 attempt 8: ok logZ=-2.48
+novel/canoe/strong-indirect-13 attempt 9: ok logZ=-8.48
+explicit/tug-of-war/strong-indirect-13 attempt 10: ok logZ=-2.35
+DONE explicit/tug-of-war_effort_team-strong-indirect-13-dec_win_how_much_explicit_continuous_variable valid=10
+novel/biathlon/strong-indirect-13 attempt 10: ok logZ=-7.89
+DONE novel/biathalon_shooting-accuracy_team-strong-indirect-13-dec_win_how_much_novel_continuous_variable valid=10
+explicit/biathlon/strong-indirect-14 attempt 3: ok logZ=-2.65
+novel/biathlon/strong-indirect-14 attempt 1: ok logZ=-8.32
+novel/tug-of-war/strong-indirect-13 attempt 5: ok logZ=-8.44
+implicit/biathlon/strong-indirect-14 attempt 4: ok logZ=-2.44
+implicit/tug-of-war/strong-indirect-13 attempt 9: ok logZ=-2.37
+DONE implicit/tug-of-war_effort_team-strong-indirect-13-dec_win_how_much_implicit_continuous_variable valid=10
+novel/canoe/strong-indirect-13 attempt 10: ok logZ=-9.31
+explicit/biathlon/strong-indirect-14 attempt 4: ok logZ=-2.66
+explicit/canoe/strong-indirect-14 attempt 0: ok logZ=-2.45
+implicit/biathlon/strong-indirect-14 attempt 5: ok logZ=-2.30
+novel/biathlon/strong-indirect-14 attempt 2: ok logZ=-8.62
+novel/tug-of-war/strong-indirect-13 attempt 6: ok logZ=-8.63
+implicit/canoe/strong-indirect-14 attempt 0: ok logZ=-2.55
+novel/canoe/strong-indirect-13 attempt 11: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/biathlon/strong-indirect-14 attempt 5: ok logZ=-2.65
+explicit/canoe/strong-indirect-14 attempt 1: ok logZ=-2.37
+novel/canoe/strong-indirect-14 attempt 0: ok logZ=-8.29
+implicit/biathlon/strong-indirect-14 attempt 6: ok logZ=-2.41
+implicit/canoe/strong-indirect-14 attempt 1: INVALID [1mReferenceError: range is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmp0t_eub0w.wppl:91
+
+[2m90| 
+novel/tug-of-war/strong-indirect-13 attempt 7: ok logZ=-7.73
+novel/canoe/strong-indirect-13 attempt 12: ok logZ=-9.08
+implicit/biathlon/strong-indirect-14 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/biathlon/strong-indirect-14 attempt 3: ok logZ=-8.99
+explicit/canoe/strong-indirect-14 attempt 2: ok logZ=-2.46
+explicit/biathlon/strong-indirect-14 attempt 6: ok logZ=-2.65
+implicit/canoe/strong-indirect-14 attempt 2: ok logZ=-2.55
+novel/canoe/strong-indirect-14 attempt 1: ok logZ=-9.97
+novel/tug-of-war/strong-indirect-13 attempt 8: ok logZ=-8.14
+implicit/biathlon/strong-indirect-14 attempt 8: ok logZ=-2.36
+explicit/biathlon/strong-indirect-14 attempt 7: ok logZ=-2.65
+explicit/canoe/strong-indirect-14 attempt 3: ok logZ=-2.55
+novel/biathlon/strong-indirect-14 attempt 4: ok logZ=-9.58
+novel/canoe/strong-indirect-13 attempt 13: ok logZ=-7.78
+implicit/canoe/strong-indirect-14 attempt 3: ok logZ=-2.55
+novel/tug-of-war/strong-indirect-13 attempt 9: ok logZ=-9.38
+novel/canoe/strong-indirect-14 attempt 2: ok logZ=-8.37
+explicit/biathlon/strong-indirect-14 attempt 8: ok logZ=-2.66
+implicit/biathlon/strong-indirect-14 attempt 9: ok logZ=-2.44
+explicit/canoe/strong-indirect-14 attempt 4: ok logZ=-2.37
+implicit/canoe/strong-indirect-14 attempt 4: ok logZ=-2.55
+novel/biathlon/strong-indirect-14 attempt 5: ok logZ=-9.44
+novel/tug-of-war/strong-indirect-13 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/strong-indirect-13 attempt 14: ok logZ=-8.16
+DONE novel/canoe-race_effort_team-strong-indirect-13-dec_win_how_much_novel_continuous_variable valid=10
+implicit/biathlon/strong-indirect-14 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/strong-indirect-14 attempt 9: ok logZ=-2.65
+DONE explicit/biathalon_shooting-accuracy_team-strong-indirect-14-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/canoe/strong-indirect-14 attempt 5: ok logZ=-2.36
+novel/canoe/strong-indirect-14 attempt 3: ok logZ=-9.24
+implicit/biathlon/strong-indirect-14 attempt 11: ok logZ=-2.33
+novel/biathlon/strong-indirect-14 attempt 6: ok logZ=-9.32
+novel/tug-of-war/strong-indirect-13 attempt 11: ok logZ=-7.83
+implicit/canoe/strong-indirect-14 attempt 5: ok logZ=-2.55
+explicit/tug-of-war/strong-indirect-14 attempt 0: ok logZ=-2.29
+novel/canoe/strong-indirect-14 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/strong-indirect-14 attempt 6: ok logZ=-2.45
+implicit/tug-of-war/strong-indirect-14 attempt 0: ok logZ=-2.55
+novel/biathlon/strong-indirect-14 attempt 7: ok logZ=-8.74
+implicit/biathlon/strong-indirect-14 attempt 12: ok logZ=-2.44
+DONE implicit/biathalon_shooting-accuracy_team-strong-indirect-14-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/canoe/strong-indirect-14 attempt 6: ok logZ=-2.55
+novel/tug-of-war/strong-indirect-13 attempt 12: ok logZ=-9.08
+DONE novel/tug-of-war_effort_team-strong-indirect-13-dec_win_how_much_novel_continuous_variable valid=10
+explicit/tug-of-war/strong-indirect-14 attempt 1: ok logZ=-2.35
+novel/canoe/strong-indirect-14 attempt 5: ok logZ=-8.04
+explicit/canoe/strong-indirect-14 attempt 7: ok logZ=-2.37
+implicit/tug-of-war/strong-indirect-14 attempt 1: ok logZ=-2.60
+implicit/canoe/strong-indirect-14 attempt 7: ok logZ=-2.55
+explicit/tug-of-war/strong-indirect-14 attempt 2: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/biathlon/strong-indirect-14 attempt 8: ok logZ=-10.25
+novel/tug-of-war/strong-indirect-14 attempt 0: ok logZ=-8.24
+explicit/biathlon/weak-indirect-15 attempt 0: ok logZ=-1.11
+explicit/canoe/strong-indirect-14 attempt 8: ok logZ=-2.37
+novel/canoe/strong-indirect-14 attempt 6: ok logZ=-9.44
+implicit/canoe/strong-indirect-14 attempt 8: ok logZ=-2.55
+novel/biathlon/strong-indirect-14 attempt 9: ok logZ=-8.68
+explicit/tug-of-war/strong-indirect-14 attempt 3: ok logZ=-2.50
+implicit/tug-of-war/strong-indirect-14 attempt 2: ok logZ=-2.55
+explicit/biathlon/weak-indirect-15 attempt 1: ok logZ=-1.11
+explicit/canoe/strong-indirect-14 attempt 9: ok logZ=-2.37
+DONE explicit/canoe-race_effort_team-strong-indirect-14-dec_win_how_much_explicit_continuous_variable valid=10
+novel/tug-of-war/strong-indirect-14 attempt 1: ok logZ=-9.13
+novel/canoe/strong-indirect-14 attempt 7: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/strong-indirect-14 attempt 3: ok logZ=-2.55
+implicit/canoe/strong-indirect-14 attempt 9: ok logZ=-2.80
+explicit/tug-of-war/strong-indirect-14 attempt 4: ok logZ=-2.37
+parse retry implicit/biathalon_shooting-accuracy_team-weak-indirect-15-dec_win_how_much_implicit_continuous_variable query 1 missing
+novel/biathlon/strong-indirect-14 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/biathlon/weak-indirect-15 attempt 2: ok logZ=-1.11
+novel/tug-of-war/strong-indirect-14 attempt 2: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/strong-indirect-14 attempt 8: ok logZ=-8.88
+implicit/tug-of-war/strong-indirect-14 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/tug-of-war/strong-indirect-14 attempt 5: ok logZ=-2.31
+implicit/canoe/strong-indirect-14 attempt 10: ok logZ=-2.55
+DONE implicit/canoe-race_effort_team-strong-indirect-14-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/biathlon/weak-indirect-15 attempt 0: ok logZ=-1.44
+explicit/biathlon/weak-indirect-15 attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/biathlon/strong-indirect-14 attempt 11: ok logZ=-8.88
+DONE novel/biathalon_shooting-accuracy_team-strong-indirect-14-dec_win_how_much_novel_continuous_variable valid=10
+novel/tug-of-war/strong-indirect-14 attempt 3: ok logZ=-7.91
+explicit/tug-of-war/strong-indirect-14 attempt 6: INVALID [1mReferenceError: replicate is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmptpfnzfos.wppl:100
+
+[2m
+implicit/tug-of-war/strong-indirect-14 attempt 5: ok logZ=-2.58
+novel/canoe/strong-indirect-14 attempt 9: ok logZ=-9.22
+parse retry explicit/canoe-race_effort_team-weak-indirect-15-dec_win_how_much_explicit_continuous_variable query 1 missing
+implicit/biathlon/weak-indirect-15 attempt 1: ok logZ=-1.64
+explicit/biathlon/weak-indirect-15 attempt 4: ok logZ=-1.52
+novel/tug-of-war/strong-indirect-14 attempt 4: ok logZ=-6.81
+novel/biathlon/weak-indirect-15 attempt 0: ok logZ=-8.28
+explicit/tug-of-war/strong-indirect-14 attempt 7: ok logZ=-2.34
+implicit/biathlon/weak-indirect-15 attempt 2: ok logZ=-1.44
+implicit/tug-of-war/strong-indirect-14 attempt 6: ok logZ=-2.55
+novel/canoe/strong-indirect-14 attempt 10: ok logZ=-9.13
+explicit/canoe/weak-indirect-15 attempt 0: ok logZ=-1.66
+explicit/biathlon/weak-indirect-15 attempt 5: ok logZ=-1.20
+novel/biathlon/weak-indirect-15 attempt 1: ok logZ=-7.59
+novel/tug-of-war/strong-indirect-14 attempt 5: ok logZ=-9.13
+explicit/canoe/weak-indirect-15 attempt 1: ok logZ=-1.67
+novel/canoe/strong-indirect-14 attempt 11: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/strong-indirect-14 attempt 8: ok logZ=-2.50
+implicit/biathlon/weak-indirect-15 attempt 3: ok logZ=-1.44
+implicit/tug-of-war/strong-indirect-14 attempt 7: ok logZ=-2.58
+explicit/biathlon/weak-indirect-15 attempt 6: ok logZ=-1.11
+novel/tug-of-war/strong-indirect-14 attempt 6: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+novel/biathlon/weak-indirect-15 attempt 2: ok logZ=-8.35
+novel/canoe/strong-indirect-14 attempt 12: ok logZ=-7.67
+DONE novel/canoe-race_effort_team-strong-indirect-14-dec_win_how_much_novel_continuous_variable valid=10
+explicit/canoe/weak-indirect-15 attempt 2: ok logZ=-1.69
+explicit/biathlon/weak-indirect-15 attempt 7: ok logZ=-1.11
+explicit/tug-of-war/strong-indirect-14 attempt 9: ok logZ=-2.26
+implicit/biathlon/weak-indirect-15 attempt 4: ok logZ=-1.40
+implicit/tug-of-war/strong-indirect-14 attempt 8: ok logZ=-2.55
+novel/biathlon/weak-indirect-15 attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/weak-indirect-15 attempt 8: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/biathlon/weak-indirect-15 attempt 5: ok logZ=-1.44
+explicit/tug-of-war/strong-indirect-14 attempt 10: ok logZ=-2.38
+explicit/canoe/weak-indirect-15 attempt 3: ok logZ=-1.60
+implicit/tug-of-war/strong-indirect-14 attempt 9: ok logZ=-2.80
+novel/tug-of-war/strong-indirect-14 attempt 7: ok logZ=-8.55
+implicit/canoe/weak-indirect-15 attempt 0: ok logZ=-1.39
+novel/biathlon/weak-indirect-15 attempt 4: ok logZ=-8.41
+explicit/biathlon/weak-indirect-15 attempt 9: INVALID [1mReferenceError: END_WEBPPL_MODEL is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmpiho0e7g3.wppl:10
+explicit/tug-of-war/strong-indirect-14 attempt 11: ok logZ=-2.36
+DONE explicit/tug-of-war_effort_team-strong-indirect-14-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/canoe/weak-indirect-15 attempt 4: ok logZ=-1.61
+implicit/tug-of-war/strong-indirect-14 attempt 10: ok logZ=-2.55
+DONE implicit/tug-of-war_effort_team-strong-indirect-14-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/biathlon/weak-indirect-15 attempt 6: ok logZ=-1.44
+novel/tug-of-war/strong-indirect-14 attempt 8: ok logZ=-8.11
+implicit/canoe/weak-indirect-15 attempt 1: ok logZ=-1.33
+explicit/biathlon/weak-indirect-15 attempt 10: ok logZ=-1.11
+explicit/canoe/weak-indirect-15 attempt 5: ok logZ=-1.59
+novel/biathlon/weak-indirect-15 attempt 5: ok logZ=-8.36
+implicit/biathlon/weak-indirect-15 attempt 7: ok logZ=-1.44
+novel/tug-of-war/strong-indirect-14 attempt 9: ok logZ=-9.24
+novel/canoe/weak-indirect-15 attempt 0: ok logZ=-8.35
+explicit/tug-of-war/weak-indirect-15 attempt 0: ok logZ=-1.60
+explicit/canoe/weak-indirect-15 attempt 6: INVALID [1mReferenceError: range is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmpzwxr6c3v.wppl:86
+
+[2m85| 
+explicit/biathlon/weak-indirect-15 attempt 11: ok logZ=-1.25
+implicit/canoe/weak-indirect-15 attempt 2: ok logZ=-1.39
+implicit/biathlon/weak-indirect-15 attempt 8: ok logZ=-1.44
+novel/biathlon/weak-indirect-15 attempt 6: ok logZ=-7.71
+explicit/tug-of-war/weak-indirect-15 attempt 1: ok logZ=-1.70
+novel/canoe/weak-indirect-15 attempt 1: ok logZ=-8.63
+novel/tug-of-war/strong-indirect-14 attempt 10: ok logZ=-8.95
+explicit/canoe/weak-indirect-15 attempt 7: ok logZ=-1.59
+explicit/biathlon/weak-indirect-15 attempt 12: ok logZ=-1.11
+DONE explicit/biathalon_shooting-accuracy_team-weak-indirect-15-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/biathlon/weak-indirect-15 attempt 9: ok logZ=-1.39
+DONE implicit/biathalon_shooting-accuracy_team-weak-indirect-15-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/canoe/weak-indirect-15 attempt 3: ok logZ=-1.39
+novel/biathlon/weak-indirect-15 attempt 7: ok logZ=-8.35
+explicit/tug-of-war/weak-indirect-15 attempt 2: ok logZ=-1.61
+explicit/canoe/weak-indirect-15 attempt 8: ok logZ=-1.70
+novel/canoe/weak-indirect-15 attempt 2: ok logZ=-7.67
+novel/tug-of-war/strong-indirect-14 attempt 11: ok logZ=-7.84
+DONE novel/tug-of-war_effort_team-strong-indirect-14-dec_win_how_much_novel_continuous_variable valid=10
+implicit/canoe/weak-indirect-15 attempt 4: ok logZ=-1.51
+explicit/canoe/weak-indirect-15 attempt 9: ok logZ=-1.61
+explicit/tug-of-war/weak-indirect-15 attempt 3: ok logZ=-1.61
+implicit/tug-of-war/weak-indirect-15 attempt 0: ok logZ=-1.35
+novel/canoe/weak-indirect-15 attempt 3: ok logZ=-7.56
+novel/tug-of-war/weak-indirect-15 attempt 0: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/canoe/weak-indirect-15 attempt 5: ok logZ=-1.39
+novel/biathlon/weak-indirect-15 attempt 8: ok logZ=-9.26
+explicit/canoe/weak-indirect-15 attempt 10: ok logZ=-1.58
+DONE explicit/canoe-race_effort_team-weak-indirect-15-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/biathlon/weak-indirect-16 attempt 0: ok logZ=-1.35
+implicit/tug-of-war/weak-indirect-15 attempt 1: ok logZ=-1.36
+explicit/tug-of-war/weak-indirect-15 attempt 4: ok logZ=-1.61
+implicit/canoe/weak-indirect-15 attempt 6: ok logZ=-1.39
+novel/canoe/weak-indirect-15 attempt 4: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/tug-of-war/weak-indirect-15 attempt 1: ok logZ=-7.59
+novel/biathlon/weak-indirect-15 attempt 9: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+implicit/tug-of-war/weak-indirect-15 attempt 2: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/biathlon/weak-indirect-16 attempt 1: ok logZ=-1.35
+implicit/biathlon/weak-indirect-16 attempt 0: ok logZ=-1.47
+implicit/canoe/weak-indirect-15 attempt 7: ok logZ=-1.39
+implicit/tug-of-war/weak-indirect-15 attempt 3: ok logZ=-1.39
+novel/canoe/weak-indirect-15 attempt 5: ok logZ=-7.78
+explicit/tug-of-war/weak-indirect-15 attempt 5: ok logZ=-1.58
+implicit/biathlon/weak-indirect-16 attempt 1: ok logZ=-1.42
+novel/biathlon/weak-indirect-15 attempt 10: ok logZ=-7.00
+novel/tug-of-war/weak-indirect-15 attempt 2: ok logZ=-7.94
+explicit/biathlon/weak-indirect-16 attempt 2: ok logZ=-1.35
+implicit/tug-of-war/weak-indirect-15 attempt 4: ok logZ=-1.39
+explicit/tug-of-war/weak-indirect-15 attempt 6: ok logZ=-1.66
+implicit/canoe/weak-indirect-15 attempt 8: ok logZ=-1.39
+novel/canoe/weak-indirect-15 attempt 6: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/biathlon/weak-indirect-16 attempt 2: ok logZ=-1.56
+novel/biathlon/weak-indirect-15 attempt 11: ok logZ=-7.72
+DONE novel/biathalon_shooting-accuracy_team-weak-indirect-15-dec_win_how_much_novel_continuous_variable valid=10
+novel/tug-of-war/weak-indirect-15 attempt 3: INVALID [1mTypeError: t is not a function[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/util.js:44
+
+[2m
+explicit/biathlon/weak-indirect-16 attempt 3: ok logZ=-1.35
+implicit/tug-of-war/weak-indirect-15 attempt 5: ok logZ=-1.39
+explicit/tug-of-war/weak-indirect-15 attempt 7: ok logZ=-1.64
+implicit/canoe/weak-indirect-15 attempt 9: ok logZ=-1.39
+DONE implicit/canoe-race_effort_team-weak-indirect-15-dec_win_how_much_implicit_continuous_variable valid=10
+implicit/biathlon/weak-indirect-16 attempt 3: ok logZ=-1.42
+novel/canoe/weak-indirect-15 attempt 7: ok logZ=-7.01
+implicit/tug-of-war/weak-indirect-15 attempt 6: ok logZ=-1.39
+novel/tug-of-war/weak-indirect-15 attempt 4: ok logZ=-7.80
+explicit/biathlon/weak-indirect-16 attempt 4: ok logZ=-1.35
+novel/biathlon/weak-indirect-16 attempt 0: ok logZ=-8.27
+explicit/tug-of-war/weak-indirect-15 attempt 8: INVALID [1mReferenceError: replicate is not defined[22m
+    at /Users/naung/86Fall/9.66/msa_bma/tmp/tmpp7jwvj_0.wppl:95
+
+[2m9
+implicit/biathlon/weak-indirect-16 attempt 4: ok logZ=-1.42
+explicit/canoe/weak-indirect-16 attempt 0: ok logZ=-1.67
+implicit/tug-of-war/weak-indirect-15 attempt 7: ok logZ=-1.39
+novel/tug-of-war/weak-indirect-15 attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/weak-indirect-15 attempt 8: ok logZ=-8.98
+explicit/biathlon/weak-indirect-16 attempt 5: ok logZ=-1.35
+novel/biathlon/weak-indirect-16 attempt 1: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/canoe/weak-indirect-16 attempt 1: ok logZ=-1.73
+implicit/biathlon/weak-indirect-16 attempt 5: ok logZ=-1.42
+explicit/tug-of-war/weak-indirect-15 attempt 9: ok logZ=-1.69
+explicit/biathlon/weak-indirect-16 attempt 6: ok logZ=-1.35
+implicit/tug-of-war/weak-indirect-15 attempt 8: ok logZ=-1.39
+novel/canoe/weak-indirect-15 attempt 9: ok logZ=-6.46
+novel/tug-of-war/weak-indirect-15 attempt 6: ok logZ=-7.41
+explicit/canoe/weak-indirect-16 attempt 2: ok logZ=-1.61
+novel/biathlon/weak-indirect-16 attempt 2: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+implicit/biathlon/weak-indirect-16 attempt 6: ok logZ=-1.42
+explicit/tug-of-war/weak-indirect-15 attempt 10: ok logZ=-1.61
+DONE explicit/tug-of-war_effort_team-weak-indirect-15-dec_win_how_much_explicit_continuous_variable valid=10
+explicit/biathlon/weak-indirect-16 attempt 7: ok logZ=-1.35
+implicit/tug-of-war/weak-indirect-15 attempt 9: ok logZ=-1.39
+explicit/canoe/weak-indirect-16 attempt 3: ok logZ=-1.52
+novel/tug-of-war/weak-indirect-15 attempt 7: ok logZ=-7.12
+novel/canoe/weak-indirect-15 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/biathlon/weak-indirect-16 attempt 7: ok logZ=-1.35
+novel/biathlon/weak-indirect-16 attempt 3: ok logZ=-9.22
+implicit/canoe/weak-indirect-16 attempt 0: ok logZ=-1.39
+explicit/canoe/weak-indirect-16 attempt 4: ok logZ=-1.66
+implicit/tug-of-war/weak-indirect-15 attempt 10: ok logZ=-1.35
+DONE implicit/tug-of-war_effort_team-weak-indirect-15-dec_win_how_much_implicit_continuous_variable valid=10
+explicit/biathlon/weak-indirect-16 attempt 8: ok logZ=-1.35
+novel/canoe/weak-indirect-15 attempt 11: ok logZ=-7.75
+novel/tug-of-war/weak-indirect-15 attempt 8: ok logZ=-7.89
+implicit/biathlon/weak-indirect-16 attempt 8: ok logZ=-1.42
+implicit/canoe/weak-indirect-16 attempt 1: ok logZ=-1.52
+explicit/canoe/weak-indirect-16 attempt 5: ok logZ=-1.70
+novel/biathlon/weak-indirect-16 attempt 4: INVALID [1mError: All particles have zero weight.[22m
+    at /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/inferenc
+explicit/biathlon/weak-indirect-16 attempt 9: ok logZ=-1.32
+DONE explicit/biathalon_shooting-accuracy_team-weak-indirect-16-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/biathlon/weak-indirect-16 attempt 9: ok logZ=-1.35
+DONE implicit/biathalon_shooting-accuracy_team-weak-indirect-16-dec_win_how_much_implicit_continuous_variable valid=10
+novel/canoe/weak-indirect-15 attempt 12: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/canoe/weak-indirect-16 attempt 0: ok logZ=-8.53
+implicit/canoe/weak-indirect-16 attempt 2: ok logZ=-1.31
+novel/tug-of-war/weak-indirect-15 attempt 9: ok logZ=-6.99
+explicit/canoe/weak-indirect-16 attempt 6: ok logZ=-1.72
+novel/biathlon/weak-indirect-16 attempt 5: ok logZ=-8.40
+explicit/tug-of-war/weak-indirect-16 attempt 0: ok logZ=-1.71
+novel/canoe/weak-indirect-15 attempt 13: ok logZ=-7.16
+DONE novel/canoe-race_effort_team-weak-indirect-15-dec_win_how_much_novel_continuous_variable valid=10
+implicit/tug-of-war/weak-indirect-16 attempt 0: ok logZ=-1.52
+novel/tug-of-war/weak-indirect-15 attempt 10: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/canoe/weak-indirect-16 attempt 3: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+explicit/canoe/weak-indirect-16 attempt 7: ok logZ=-1.67
+novel/canoe/weak-indirect-16 attempt 1: ok logZ=-8.39
+novel/biathlon/weak-indirect-16 attempt 6: ok logZ=-8.30
+implicit/tug-of-war/weak-indirect-16 attempt 1: ok logZ=-1.49
+explicit/canoe/weak-indirect-16 attempt 8: ok logZ=-1.67
+explicit/tug-of-war/weak-indirect-16 attempt 1: ok logZ=-1.48
+implicit/canoe/weak-indirect-16 attempt 4: ok logZ=-1.52
+novel/tug-of-war/weak-indirect-15 attempt 11: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+novel/tug-of-war/weak-indirect-16 attempt 0: ok logZ=-8.07
+novel/biathlon/weak-indirect-16 attempt 7: ok logZ=-8.29
+implicit/tug-of-war/weak-indirect-16 attempt 2: ok logZ=-1.39
+novel/canoe/weak-indirect-16 attempt 2: ok logZ=-7.78
+implicit/canoe/weak-indirect-16 attempt 5: ok logZ=-1.31
+explicit/tug-of-war/weak-indirect-16 attempt 2: ok logZ=-1.45
+novel/tug-of-war/weak-indirect-15 attempt 12: ok logZ=-6.85
+explicit/canoe/weak-indirect-16 attempt 9: ok logZ=-1.72
+DONE explicit/canoe-race_effort_team-weak-indirect-16-dec_win_how_much_explicit_continuous_variable valid=10
+novel/biathlon/weak-indirect-16 attempt 8: ok logZ=-8.30
+novel/tug-of-war/weak-indirect-16 attempt 1: ok logZ=-7.04
+implicit/tug-of-war/weak-indirect-16 attempt 3: ok logZ=-1.52
+novel/canoe/weak-indirect-16 attempt 3: ok logZ=-8.97
+implicit/canoe/weak-indirect-16 attempt 6: ok logZ=-1.52
+explicit/tug-of-war/weak-indirect-16 attempt 3: ok logZ=-1.64
+novel/tug-of-war/weak-indirect-15 attempt 13: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/weak-indirect-16 attempt 4: ok logZ=-1.31
+novel/biathlon/weak-indirect-16 attempt 9: ok logZ=-8.30
+implicit/canoe/weak-indirect-16 attempt 7: ok logZ=-1.52
+explicit/tug-of-war/weak-indirect-16 attempt 4: ok logZ=-1.64
+novel/tug-of-war/weak-indirect-16 attempt 2: ok logZ=-8.93
+novel/canoe/weak-indirect-16 attempt 4: ok logZ=-6.88
+novel/tug-of-war/weak-indirect-15 attempt 14: ok logZ=-8.53
+implicit/tug-of-war/weak-indirect-16 attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/esprima/dist/esprima.js:3422
+	        throw this.createError(index, line, 
+novel/biathlon/weak-indirect-16 attempt 10: ok logZ=-8.31
+implicit/canoe/weak-indirect-16 attempt 8: ok logZ=-1.31
+novel/tug-of-war/weak-indirect-16 attempt 3: ok logZ=-8.62
+novel/canoe/weak-indirect-16 attempt 5: ok logZ=-8.34
+explicit/tug-of-war/weak-indirect-16 attempt 5: ok logZ=-1.56
+novel/tug-of-war/weak-indirect-15 attempt 15: INVALID <--- Last few GCs --->
+
+[24130:0x960800000]    20870 ms: Scavenge (interleaved) 4048.4 (4126.7) -> 4046.2 (4127.9) MB, p
+implicit/tug-of-war/weak-indirect-16 attempt 6: ok logZ=-1.31
+novel/biathlon/weak-indirect-16 attempt 11: ok logZ=-7.93
+implicit/canoe/weak-indirect-16 attempt 9: ok logZ=-1.52
+novel/canoe/weak-indirect-16 attempt 6: ok logZ=-7.76
+explicit/tug-of-war/weak-indirect-16 attempt 6: ok logZ=-1.64
+novel/tug-of-war/weak-indirect-16 attempt 4: ok logZ=-9.21
+novel/tug-of-war/weak-indirect-15 attempt 16: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+implicit/tug-of-war/weak-indirect-16 attempt 7: ok logZ=-1.52
+implicit/canoe/weak-indirect-16 attempt 10: ok logZ=-1.52
+DONE implicit/canoe-race_effort_team-weak-indirect-16-dec_win_how_much_implicit_continuous_variable valid=10
+novel/canoe/weak-indirect-16 attempt 7: ok logZ=-8.32
+novel/biathlon/weak-indirect-16 attempt 12: ok logZ=-8.07
+DONE novel/biathalon_shooting-accuracy_team-weak-indirect-16-dec_win_how_much_novel_continuous_variable valid=10
+novel/tug-of-war/weak-indirect-16 attempt 5: INVALID /Users/naung/86Fall/9.66/msa_bma/node_modules/webppl/src/transforms/cps.js:74
+        throw new Error('Line ' + line + '
+explicit/tug-of-war/weak-indirect-16 attempt 7: ok logZ=-1.48
+implicit/tug-of-war/weak-indirect-16 attempt 8: ok logZ=-1.55
+novel/tug-of-war/weak-indirect-15 attempt 17: ok logZ=-7.08
+DONE novel/tug-of-war_effort_team-weak-indirect-15-dec_win_how_much_novel_continuous_variable valid=10
+novel/canoe/weak-indirect-16 attempt 8: ok logZ=-8.50
+novel/tug-of-war/weak-indirect-16 attempt 6: ok logZ=-7.32
+explicit/tug-of-war/weak-indirect-16 attempt 8: ok logZ=-1.64
+implicit/tug-of-war/weak-indirect-16 attempt 9: ok logZ=-1.31
+novel/canoe/weak-indirect-16 attempt 9: ok logZ=-7.81
+DONE novel/canoe-race_effort_team-weak-indirect-16-dec_win_how_much_novel_continuous_variable valid=10
+explicit/tug-of-war/weak-indirect-16 attempt 9: ok logZ=-1.77
+DONE explicit/tug-of-war_effort_team-weak-indirect-16-dec_win_how_much_explicit_continuous_variable valid=10
+implicit/tug-of-war/weak-indirect-16 attempt 10: ok logZ=-1.39
+DONE implicit/tug-of-war_effort_team-weak-indirect-16-dec_win_how_much_implicit_continuous_variable valid=10
+novel/tug-of-war/weak-indirect-16 attempt 7: ok logZ=-7.08
+novel/tug-of-war/weak-indirect-16 attempt 8: ok logZ=-7.20
+novel/tug-of-war/weak-indirect-16 attempt 9: ok logZ=-8.22
+novel/tug-of-war/weak-indirect-16 attempt 10: ok logZ=-8.71
+DONE novel/tug-of-war_effort_team-weak-indirect-16-dec_win_how_much_novel_continuous_variable valid=10
+ALL DONE

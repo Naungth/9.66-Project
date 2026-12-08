@@ -1,0 +1,23 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\nIn the first race, Fey and Val beat Indiana and Kay.\n  condition(beat({team1: ['fey', 'val'], team2: ['indiana', 'kay'], race: 1}))\nIn the second race, Fey and Casey beat Drew and Taylor.\n  condition(beat({team1: ['fey', 'casey'], team2: ['drew', 'taylor'], race: 2}))\nIn the third race, Fey and Robin beat Peyton and Max.\n  condition(beat({team1: ['fey', 'robin'], team2: ['peyton', 'max'], race: 3}))\n\n// QUERIES\nQuery 1: Out of 100 random athletes, where do you think Fey ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'fey', out_of_n_athletes: 100})\nQuery 2: Out of 100 random athletes, where do you think Val ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'val', out_of_n_athletes: 100})\nQuery 3: Out of 100 random athletes, where do you think Indiana ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'indiana', out_of_n_athletes: 100})\nQuery 4: On a percentage scale from 0 to 100%, how much effort do you think Fey put into the second race?\n  effort_level_in_race({athlete: 'fey', race: 2})\nQuery 5: On a percentage scale from 0 to 100%, how much effort do you think Val put into the first race?\n  effort_level_in_race({athlete: 'val', race: 1})\nQuery 6: On a percentage scale from 0 to 100%, how much effort do you think Indiana put into the first race?\n  effort_level_in_race({athlete: 'indiana', race: 1})\nQuery 7: In a new race later this same day between Fey and Val (Team 1) and Indiana and Taylor (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1: ['fey', 'val'], team2: ['indiana', 'taylor'], race: 4})\nQuery 8: In a new race later this same day between Fey and Indiana (Team 1) and Val and Kay (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1: ['fey', 'indiana'], team2: ['val', 'kay'], race: 5})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(beat({team1: ['fey', 'val'], team2: ['indiana', 'kay'], race: 1}))",
+  "condition(beat({team1: ['fey', 'casey'], team2: ['drew', 'taylor'], race: 2}))",
+  "condition(beat({team1: ['fey', 'robin'], team2: ['peyton', 'max'], race: 3}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete: 'fey', out_of_n_athletes: 100})",
+  "intrinsic_strength_rank({athlete: 'val', out_of_n_athletes: 100})",
+  "intrinsic_strength_rank({athlete: 'indiana', out_of_n_athletes: 100})",
+  "effort_level_in_race({athlete: 'fey', race: 2})",
+  "effort_level_in_race({athlete: 'val', race: 1})",
+  "effort_level_in_race({athlete: 'indiana', race: 1})",
+  "who_would_win_by_how_much({team1: ['fey', 'val'], team2: ['indiana', 'taylor'], race: 4})",
+  "who_would_win_by_how_much({team1: ['fey', 'indiana'], team2: ['val', 'kay'], race: 5})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome"
+ ]
+}

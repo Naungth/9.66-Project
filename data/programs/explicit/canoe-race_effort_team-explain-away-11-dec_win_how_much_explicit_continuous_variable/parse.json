@@ -1,0 +1,25 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\nIn the first race, Avery and Peyton beat Val and Casey.\n  condition(beat({team1:['avery','peyton'], team2:['val','casey'], race:1}))\nIn the second race, Avery and Jamie beat Val and Harper.\n  condition(beat({team1:['avery','jamie'], team2:['val','harper'], race:2}))\nIn the third race, Avery and Kay beat Val and Taylor.\n  condition(beat({team1:['avery','kay'], team2:['val','taylor'], race:3}))\nIn the fourth race, Avery and Peyton lost to Val and Casey.\n  condition(lost({team1:['avery','peyton'], team2:['val','casey'], race:4}))\n\n// QUERIES\nQuery 1: Out of 100 random athletes, where do you think Avery ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete:'avery', out_of_n_athletes:100})\nQuery 2: Out of 100 random athletes, where do you think Peyton ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete:'peyton', out_of_n_athletes:100})\nQuery 3: Out of 100 random athletes, where do you think Val ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete:'val', out_of_n_athletes:100})\nQuery 4: On a percentage scale from 0 to 100%, how much effort do you think Avery put into the fourth race?\n  effort_level_in_race({athlete:'avery', race:4})\nQuery 5: On a percentage scale from 0 to 100%, how much effort do you think Peyton put into the fourth race?\n  effort_level_in_race({athlete:'peyton', race:4})\nQuery 6: On a percentage scale from 0 to 100%, how much effort do you think Val put into the fourth race?\n  effort_level_in_race({athlete:'val', race:4})\nQuery 7: In a new race later this same day between Avery and Peyton (Team 1) and Jamie and Taylor (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1:['avery','peyton'], team2:['jamie','taylor'], race:5})\nQuery 8: In a new race later this same day between Avery and Val (Team 1) and Peyton and Casey (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1:['avery','val'], team2:['peyton','casey'], race:6})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(beat({team1:['avery','peyton'], team2:['val','casey'], race:1}))",
+  "condition(beat({team1:['avery','jamie'], team2:['val','harper'], race:2}))",
+  "condition(beat({team1:['avery','kay'], team2:['val','taylor'], race:3}))",
+  "condition(lost({team1:['avery','peyton'], team2:['val','casey'], race:4}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete:'avery', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'peyton', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'val', out_of_n_athletes:100})",
+  "effort_level_in_race({athlete:'avery', race:4})",
+  "effort_level_in_race({athlete:'peyton', race:4})",
+  "effort_level_in_race({athlete:'val', race:4})",
+  "who_would_win_by_how_much({team1:['avery','peyton'], team2:['jamie','taylor'], race:5})",
+  "who_would_win_by_how_much({team1:['avery','val'], team2:['peyton','casey'], race:6})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome",
+  "outcome"
+ ]
+}

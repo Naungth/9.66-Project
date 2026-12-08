@@ -1,0 +1,23 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\nIn the first match, Lane and Sam beat Max and Taylor.\n  condition(beat({team1: ['lane', 'sam'], team2: ['max', 'taylor'], match: 1}))\nIn the second match, Sam and Gale lost to Max and Taylor.\n  condition(lost({team1: ['sam', 'gale'], team2: ['max', 'taylor'], match: 2}))\nIn the third match, Sam and Jamie lost to Max and Taylor.\n  condition(lost({team1: ['sam', 'jamie'], team2: ['max', 'taylor'], match: 3}))\n\n// QUERIES\nQuery 1: Out of 100 random athletes, where do you think Lane ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'lane', out_of_n_athletes: 100})\nQuery 2: Out of 100 random athletes, where do you think Sam ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'sam', out_of_n_athletes: 100})\nQuery 3: Out of 100 random athletes, where do you think Max ranks in terms of intrinsic strength?\n  intrinsic_strength_rank({athlete: 'max', out_of_n_athletes: 100})\nQuery 4: On a percentage scale from 0 to 100%, how much effort do you think Lane put into the first match?\n  effort_level_in_match({athlete: 'lane', match: 1})\nQuery 5: On a percentage scale from 0 to 100%, how much effort do you think Sam put into the first match?\n  effort_level_in_match({athlete: 'sam', match: 1})\nQuery 6: On a percentage scale from 0 to 100%, how much effort do you think Max put into the first match?\n  effort_level_in_match({athlete: 'max', match: 1})\nQuery 7: In a new match later this same day between Lane and Sam (Team 1) and Gale and Max (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1: ['lane', 'sam'], team2: ['gale', 'max'], match: 4})\nQuery 8: In a new match later this same day between Lane and Max (Team 1) and Sam and Taylor (Team 2), who would win and by how much?\n  who_would_win_by_how_much({team1: ['lane', 'max'], team2: ['sam', 'taylor'], match: 5})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(beat({team1: ['lane', 'sam'], team2: ['max', 'taylor'], match: 1}))",
+  "condition(lost({team1: ['sam', 'gale'], team2: ['max', 'taylor'], match: 2}))",
+  "condition(lost({team1: ['sam', 'jamie'], team2: ['max', 'taylor'], match: 3}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete: 'lane', out_of_n_athletes: 100})",
+  "intrinsic_strength_rank({athlete: 'sam', out_of_n_athletes: 100})",
+  "intrinsic_strength_rank({athlete: 'max', out_of_n_athletes: 100})",
+  "effort_level_in_match({athlete: 'lane', match: 1})",
+  "effort_level_in_match({athlete: 'sam', match: 1})",
+  "effort_level_in_match({athlete: 'max', match: 1})",
+  "who_would_win_by_how_much({team1: ['lane', 'sam'], team2: ['gale', 'max'], match: 4})",
+  "who_would_win_by_how_much({team1: ['lane', 'max'], team2: ['sam', 'taylor'], match: 5})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\n// In the first match, Taylor and Indiana lost to Harper and Ollie.\ncondition(lost({team1:['taylor','indiana'], team2:['harper','ollie'], match:1}))\n// In the second match, Indiana and Casey beat Harper and Ollie.\ncondition(beat({team1:['indiana','casey'], team2:['harper','ollie'], match:2}))\n// In the third match, Indiana and Sam beat Harper and Ollie.\ncondition(beat({team1:['indiana','sam'], team2:['harper','ollie'], match:3}))\n// Taylor injured a shoulder right before the first match.\ncondition(injured_shoulder_before_match({athlete:'taylor', match:1}))\n// Harper was feeling very fatigued during the first match.\ncondition(feeling_very_fatigued_during_match({athlete:'harper', match:1}))\n\n// QUERIES\n// Query 1: Out of 100 random athletes, where do you think Taylor ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'taylor', out_of_n_athletes:100})\n// Query 2: Out of 100 random athletes, where do you think Indiana ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'indiana', out_of_n_athletes:100})\n// Query 3: Out of 100 random athletes, where do you think Harper ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'harper', out_of_n_athletes:100})\n// Query 4: On a percentage scale from 0 to 100%, how much effort do you think Taylor put into the first match?\neffort_level_in_match({athlete:'taylor', match:1})\n// Query 5: On a percentage scale from 0 to 100%, how much effort do you think Indiana put into the first match?\neffort_level_in_match({athlete:'indiana', match:1})\n// Query 6: On a percentage scale from 0 to 100%, how much effort do you think Harper put into the first match?\neffort_level_in_match({athlete:'harper', match:1})\n// Query 7: In a new match later this same day between Taylor and Indiana (Team 1) and Casey and Harper (Team 2), who would win and by how much?\nwho_would_win_by_how_much({team1:['taylor','indiana'], team2:['casey','harper'], match:4})\n// Query 8: In a new match later this same day between Taylor and Harper (Team 1) and Indiana and Ollie (Team 2), who would win and by how much?\nwho_would_win_by_how_much({team1:['taylor','harper'], team2:['indiana','ollie'], match:5})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(lost({team1:['taylor','indiana'], team2:['harper','ollie'], match:1}))",
+  "condition(beat({team1:['indiana','casey'], team2:['harper','ollie'], match:2}))",
+  "condition(beat({team1:['indiana','sam'], team2:['harper','ollie'], match:3}))",
+  "condition(injured_shoulder_before_match({athlete:'taylor', match:1}))",
+  "condition(feeling_very_fatigued_during_match({athlete:'harper', match:1}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete:'taylor', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'indiana', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'harper', out_of_n_athletes:100})",
+  "effort_level_in_match({athlete:'taylor', match:1})",
+  "effort_level_in_match({athlete:'indiana', match:1})",
+  "effort_level_in_match({athlete:'harper', match:1})",
+  "who_would_win_by_how_much({team1:['taylor','indiana'], team2:['casey','harper'], match:4})",
+  "who_would_win_by_how_much({team1:['taylor','harper'], team2:['indiana','ollie'], match:5})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome",
+  "consideration",
+  "consideration"
+ ]
+}

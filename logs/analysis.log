@@ -1,0 +1,113 @@
+vignettes with 10 valid programs: 135 / 135
+{
+ "explicit": {
+  "attempts": 491,
+  "valid": 450,
+  "validity_rate": 0.9164969450101833
+ },
+ "implicit": {
+  "attempts": 477,
+  "valid": 450,
+  "validity_rate": 0.9433962264150944
+ },
+ "novel": {
+  "attempts": 647,
+  "valid": 450,
+  "validity_rate": 0.6955177743431221
+ }
+}
+
+=== explicit (n=45) disagreementSD=2.38 ESS=9.93 maxw=0.11
+  Equal-weight K=10                MAE= 2.37 [2.07,2.69] r=0.973 WD=4.19 sign=0.996 cons=1.68
+  BMA K=10                         MAE= 2.38 [2.08,2.71] r=0.972 WD=4.17 sign=0.996 cons=1.67
+  BMA (outcome evidence) K=10      MAE= 2.38 [2.07,2.68] r=0.972 WD=4.26 sign=0.996 cons=1.67
+  Equal-weight K=5                 MAE= 2.47 [2.17,2.79] r=0.970 WD=4.33 sign=0.996 cons=1.81
+  BMA K=5                          MAE= 2.48 [2.17,2.78] r=0.969 WD=4.35 sign=0.996 cons=1.81
+  BMA (outcome evidence) K=5       MAE= 2.48 [2.19,2.81] r=0.969 WD=4.35 sign=0.996 cons=1.81
+  Equal-weight K=3                 MAE= 2.56 [2.27,2.86] r=0.967 WD=4.45 sign=0.995 cons=1.90
+  BMA K=3                          MAE= 2.56 [2.28,2.86] r=0.967 WD=4.47 sign=0.995 cons=1.90
+  BMA (outcome evidence) K=3       MAE= 2.56 [2.27,2.86] r=0.967 WD=4.46 sign=0.995 cons=1.90
+  MSA single (any draw)            MAE= 3.11 [2.86,3.39] r=0.951 WD=5.03 sign=0.995 cons=2.53
+  MSA single (first valid)         MAE= 3.12 [2.75,3.52] r=0.950 WD=4.93 sign=0.996 cons=2.68
+  LLM direct                       MAE= 5.89 [5.33,6.44] r=0.839 WD=12.19 sign=0.946 cons=1.31
+  LLM direct (Opus)                MAE= 6.28 [5.84,6.72] r=0.862 WD=14.18 sign=0.992 cons=0.35
+  LLM CoT                          MAE= 6.50 [5.96,7.07] r=0.824 WD=13.96 sign=0.895 cons=0.57
+  LLM CoT (Opus)                   MAE= 6.53 [5.97,7.06] r=0.867 WD=14.41 sign=0.992 cons=0.00
+
+=== implicit (n=45) disagreementSD=2.69 ESS=9.95 maxw=0.11
+  Equal-weight K=10                MAE= 5.01 [4.64,5.42] r=0.883 WD=7.02 sign=0.984 cons=1.91
+  BMA K=10                         MAE= 5.03 [4.65,5.47] r=0.883 WD=7.04 sign=0.984 cons=1.88
+  BMA (outcome evidence) K=10      MAE= 5.03 [4.65,5.47] r=0.883 WD=7.05 sign=0.984 cons=1.88
+  Equal-weight K=5                 MAE= 5.07 [4.67,5.47] r=0.879 WD=7.14 sign=0.985 cons=2.01
+  BMA K=5                          MAE= 5.08 [4.69,5.46] r=0.879 WD=7.15 sign=0.985 cons=1.98
+  BMA (outcome evidence) K=5       MAE= 5.08 [4.69,5.47] r=0.879 WD=7.14 sign=0.985 cons=1.98
+  Equal-weight K=3                 MAE= 5.18 [4.80,5.56] r=0.872 WD=7.27 sign=0.986 cons=2.10
+  BMA K=3                          MAE= 5.19 [4.83,5.55] r=0.872 WD=7.28 sign=0.986 cons=2.08
+  BMA (outcome evidence) K=3       MAE= 5.19 [4.81,5.54] r=0.872 WD=7.28 sign=0.986 cons=2.08
+  MSA single (first valid)         MAE= 5.49 [5.06,5.92] r=0.862 WD=7.58 sign=0.981 cons=2.54
+  MSA single (any draw)            MAE= 5.61 [5.32,5.93] r=0.848 WD=7.68 sign=0.979 cons=2.52
+  LLM direct (Opus)                MAE= 6.58 [6.12,7.10] r=0.883 WD=14.14 sign=0.992 cons=0.40
+  LLM CoT (Opus)                   MAE= 6.72 [6.17,7.33] r=0.883 WD=14.21 sign=0.992 cons=0.03
+  LLM direct                       MAE= 7.48 [6.94,8.04] r=0.726 WD=12.54 sign=0.922 cons=2.90
+  LLM CoT                          MAE= 8.65 [7.94,9.32] r=0.694 WD=14.51 sign=0.872 cons=1.71
+
+=== novel (n=45) disagreementSD=16.07 ESS=6.99 maxw=0.25
+  Equal-weight K=10                MAE=10.17 [9.35,11.00] r=0.583 WD=11.71 sign=0.785 cons=nan
+  BMA (outcome evidence) K=10      MAE=10.44 [9.49,11.43] r=0.580 WD=12.02 sign=0.801 cons=nan
+  BMA K=10                         MAE=10.46 [9.57,11.45] r=0.571 WD=11.95 sign=0.791 cons=nan
+  LLM CoT (Opus)                   MAE=10.78 [10.15,11.46] r=0.623 WD=16.85 sign=0.845 cons=nan
+  LLM direct (Opus)                MAE=11.08 [10.42,11.78] r=0.581 WD=16.73 sign=0.825 cons=nan
+  Equal-weight K=5                 MAE=11.09 [10.40,11.84] r=0.539 WD=12.97 sign=0.762 cons=nan
+  BMA K=5                          MAE=11.51 [10.66,12.39] r=0.520 WD=13.37 sign=0.763 cons=nan
+  BMA (outcome evidence) K=5       MAE=11.52 [10.65,12.42] r=0.527 WD=13.50 sign=0.768 cons=nan
+  Equal-weight K=3                 MAE=12.29 [11.60,13.02] r=0.494 WD=14.53 sign=0.743 cons=nan
+  BMA K=3                          MAE=12.68 [11.90,13.63] r=0.481 WD=14.93 sign=0.742 cons=nan
+  BMA (outcome evidence) K=3       MAE=12.68 [11.90,13.61] r=0.485 WD=15.02 sign=0.744 cons=nan
+  LLM direct                       MAE=14.91 [13.82,15.96] r=0.419 WD=19.46 sign=0.768 cons=nan
+  LLM CoT                          MAE=15.36 [13.87,16.77] r=0.418 WD=20.86 sign=0.758 cons=nan
+  MSA single (any draw)            MAE=16.96 [16.30,17.67] r=0.362 WD=20.23 sign=0.692 cons=nan
+  MSA single (first valid)         MAE=17.64 [16.23,19.17] r=0.298 WD=21.07 sign=0.657 cons=nan
+
+Signatures:
+  MSA single (first valid)         {'explicit': 0.947, 'implicit': 1.0, 'novel': 0.5}
+  MSA single (any draw)            {'explicit': 0.921, 'implicit': 0.989, 'novel': 0.496}
+  Equal-weight K=3                 {'explicit': 0.922, 'implicit': 1.0, 'novel': 0.501}
+  BMA K=3                          {'explicit': 0.925, 'implicit': 1.0, 'novel': 0.513}
+  BMA (outcome evidence) K=3       {'explicit': 0.925, 'implicit': 1.0, 'novel': 0.509}
+  Equal-weight K=5                 {'explicit': 0.933, 'implicit': 1.0, 'novel': 0.49}
+  BMA K=5                          {'explicit': 0.934, 'implicit': 1.0, 'novel': 0.501}
+  BMA (outcome evidence) K=5       {'explicit': 0.934, 'implicit': 1.0, 'novel': 0.5}
+  Equal-weight K=10                {'explicit': 0.947, 'implicit': 1.0, 'novel': 0.485}
+  BMA K=10                         {'explicit': 0.947, 'implicit': 1.0, 'novel': 0.485}
+  BMA (outcome evidence) K=10      {'explicit': 0.947, 'implicit': 1.0, 'novel': 0.529}
+  LLM direct                       {'explicit': 1.0, 'implicit': 1.0, 'novel': 0.794}
+  LLM CoT                          {'explicit': 1.0, 'implicit': 1.0, 'novel': 0.706}
+  LLM direct (Opus)                {'explicit': 1.0, 'implicit': 1.0, 'novel': 0.941}
+  LLM CoT (Opus)                   {'explicit': 1.0, 'implicit': 1.0, 'novel': 0.941}
+  Reference model                  {'explicit': 1.0, 'implicit': 1.0, 'novel': 1.0}
+
+ROC:
+  tau=10|explicit|sd_item                  AUC=0.710 [0.548,0.836] base=0.04 n=3600
+  tau=10|explicit|sd_vignette              AUC=0.520 [0.359,0.673] base=0.04 n=3600
+  tau=10|implicit|sd_item                  AUC=0.698 [0.653,0.747] base=0.20 n=3600
+  tau=10|implicit|sd_vignette              AUC=0.455 [0.415,0.502] base=0.20 n=3600
+  tau=10|novel|sd_item                     AUC=0.534 [0.505,0.563] base=0.63 n=3600
+  tau=10|novel|sd_vignette                 AUC=0.499 [0.470,0.525] base=0.63 n=3600
+  tau=10|all|sd_item                       AUC=0.823 [0.801,0.846] base=0.29 n=10800
+  tau=10|all|sd_vignette                   AUC=0.772 [0.736,0.800] base=0.29 n=10800
+  tau=15|explicit|sd_item                  AUC=0.651 [0.300,0.883] base=0.00 n=3600
+  tau=15|explicit|sd_vignette              AUC=0.686 [0.365,0.871] base=0.00 n=3600
+  tau=15|implicit|sd_item                  AUC=0.761 [0.683,0.824] base=0.04 n=3600
+  tau=15|implicit|sd_vignette              AUC=0.580 [0.503,0.666] base=0.04 n=3600
+  tau=15|novel|sd_item                     AUC=0.540 [0.512,0.567] base=0.48 n=3600
+  tau=15|novel|sd_vignette                 AUC=0.503 [0.467,0.533] base=0.48 n=3600
+  tau=15|all|sd_item                       AUC=0.876 [0.852,0.898] base=0.17 n=10800
+  tau=15|all|sd_vignette                   AUC=0.861 [0.834,0.884] base=0.17 n=10800
+  tau=20|explicit|sd_item                  AUC=0.641 [0.591,0.692] base=0.00 n=3600
+  tau=20|explicit|sd_vignette              AUC=0.632 [0.506,0.743] base=0.00 n=3600
+  tau=20|implicit|sd_item                  AUC=0.882 [0.816,0.929] base=0.01 n=3600
+  tau=20|implicit|sd_vignette              AUC=0.752 [0.585,0.859] base=0.01 n=3600
+  tau=20|novel|sd_item                     AUC=0.539 [0.509,0.563] base=0.35 n=3600
+  tau=20|novel|sd_vignette                 AUC=0.483 [0.442,0.513] base=0.35 n=3600
+  tau=20|all|sd_item                       AUC=0.880 [0.848,0.910] base=0.12 n=10800
+  tau=20|all|sd_vignette                   AUC=0.869 [0.830,0.898] base=0.12 n=10800

@@ -1,0 +1,27 @@
+{
+ "text": "<START_LANGUAGE_TO_WEBPPL_CODE>\n// CONDITIONS\n// In the first round, Peyton and Fey lost to Indiana and Max.\ncondition(lost({team1:['peyton','fey'], team2:['indiana','max'], round:1}))\n// In the second round, Fey and Casey beat Indiana and Max.\ncondition(beat({team1:['fey','casey'], team2:['indiana','max'], round:2}))\n// In the third round, Fey and Kay beat Indiana and Max.\ncondition(beat({team1:['fey','kay'], team2:['indiana','max'], round:3}))\n// Peyton injured a knee right before the first round.\ncondition(injured_knee_before_round({athlete:'peyton', round:1}))\n// Indiana's hands were numb from the cold during the first round.\ncondition(hands_numb_from_cold_during_round({athlete:'indiana', round:1}))\n\n// QUERIES\n// Query 1: Out of 100 random athletes, where do you think Peyton ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'peyton', out_of_n_athletes:100})\n// Query 2: Out of 100 random athletes, where do you think Fey ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'fey', out_of_n_athletes:100})\n// Query 3: Out of 100 random athletes, where do you think Indiana ranks in terms of intrinsic strength?\nintrinsic_strength_rank({athlete:'indiana', out_of_n_athletes:100})\n// Query 4: On a percentage scale from 0 to 100%, how accurate do you think Peyton was at shooting in the first round?\nshooting_accuracy_in_round({athlete:'peyton', round:1})\n// Query 5: On a percentage scale from 0 to 100%, how accurate do you think Fey was at shooting in the first round?\nshooting_accuracy_in_round({athlete:'fey', round:1})\n// Query 6: On a percentage scale from 0 to 100%, how accurate do you think Indiana was at shooting in the first round?\nshooting_accuracy_in_round({athlete:'indiana', round:1})\n// Query 7: In a new round later this same day between Peyton and Fey (Team 1) and Casey and Indiana (Team 2), who would win and by how much?\nwho_would_win_by_how_much({team1:['peyton','fey'], team2:['casey','indiana'], round:4})\n// Query 8: In a new round later this same day between Peyton and Indiana (Team 1) and Fey and Max (Team 2), who would win and by how much?\nwho_would_win_by_how_much({team1:['peyton','indiana'], team2:['fey','max'], round:5})\n<END_LANGUAGE_TO_WEBPPL_CODE>",
+ "conditions": [
+  "condition(lost({team1:['peyton','fey'], team2:['indiana','max'], round:1}))",
+  "condition(beat({team1:['fey','casey'], team2:['indiana','max'], round:2}))",
+  "condition(beat({team1:['fey','kay'], team2:['indiana','max'], round:3}))",
+  "condition(injured_knee_before_round({athlete:'peyton', round:1}))",
+  "condition(hands_numb_from_cold_during_round({athlete:'indiana', round:1}))"
+ ],
+ "queries": [
+  "intrinsic_strength_rank({athlete:'peyton', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'fey', out_of_n_athletes:100})",
+  "intrinsic_strength_rank({athlete:'indiana', out_of_n_athletes:100})",
+  "shooting_accuracy_in_round({athlete:'peyton', round:1})",
+  "shooting_accuracy_in_round({athlete:'fey', round:1})",
+  "shooting_accuracy_in_round({athlete:'indiana', round:1})",
+  "who_would_win_by_how_much({team1:['peyton','fey'], team2:['casey','indiana'], round:4})",
+  "who_would_win_by_how_much({team1:['peyton','indiana'], team2:['fey','max'], round:5})"
+ ],
+ "kinds": [
+  "outcome",
+  "outcome",
+  "outcome",
+  "consideration",
+  "consideration"
+ ]
+}

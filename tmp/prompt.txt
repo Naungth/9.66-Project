@@ -1,0 +1,959 @@
+You will be asked to write code to model and answer different questions, using WebPPL.
+Below are some examples of models for other scenarios in WebPPL. Notice how the models are formatted.
+<START_SCENARIO>
+BACKGROUND
+In this model, students are being evaluated for their science class, which has a two part exam that combines their performance on a written exam and a laboratory portion. These exams are completed in pairs, so sets of students collectively take evaluations.
+
+On each evaluation, the students will first take a written exam, which tests their intrinsic memorization abilities, and then are evaluated on a live laboratory portion. The live laboratory portion is notoriously finicky and performance is somewhat up to chance. 
+
+Their scores are based on the percentage of written exam questions they get correctly and how well they do on any given lab. Note that their intrinsic memorization abilities remain constant throughout all of their exams -- they neither get better nor worse at memorization across rounds.
+
+Any pair of student's overall performance on any given evaluation is determined by the combined scores for each student on both the written and laboratory portion. The written and lab portions are weighted equally. 
+
+CONDITIONS
+In the first evaluation, Barbara and Ajax passed.
+In the second evaluation, Barbara and Lou failed.
+In the third evaluation, Barbara and Casey passed.
+In the fourth evaluation, Lou and Casey passed.
+
+QUERIES
+Query 1: Out of 100 random students, where do you think Barbara ranks in terms of intrinsic memorization ability? 
+Query 2: Out of 100 random students, where do you think Lou ranks in terms of intrinsic memorization ability?
+Query 3: Out of 100 random students, where do you think Casey ranks in terms of intrinsic memorization ability?
+Query 4: On a percentage scale from 0 to 100%, how well do you think Barbara performed on the laboratory portion in the second evaluation?
+Query 5: On a percentage scale from 0 to 100%, how well do you think Lou performed on the laboratory portion in the second evaluation?
+Query 6: On a percentage scale from 0 to 100%, how well do you think Casey performed on the laboratory portion in the fourth evaluation?
+Query 7: In a new evaluation later this same day, who do you think would do better, Barbara and Lou (Pair 1) or Casey and Ajax (Pair 2), and by how much?
+<END_SCENARIO>
+
+<START_LANGUAGE_TO_WEBPPL_CODE>
+// CONDITIONS
+In the first evaluation, Barbara and Ajax passed.
+  condition(passed({pair: ['barbara', 'ajax'], evaluation: 1}))
+In the second evaluation, Barbara and Lou failed.
+  condition(failed({pair: ['barbara', 'lou'], evaluation: 2}))
+In the third evaluation, Barbara and Casey passed.
+  condition(passed({pair: ['barbara', 'casey'], evaluation: 3}))
+In the fourth evaluation, Lou and Casey passed.
+ condition(passed({pair: ['lou', 'casey'], evaluation: 4}))
+
+// QUERIES
+Query 1: Out of 100 random students, where do you think Barbara ranks in terms of intrinsic memorization ability? 
+  intrinsic_memorization_rank({student: 'barbara', out_of_n_students: 100})
+Query 2: Out of 100 random students, where do you think Lou ranks in terms of intrinsic memorization ability?
+  intrinsic_memorization_rank({student: 'lou', out_of_n_students: 100})
+Query 3: Out of 100 random students, where do you think Casey ranks in terms of intrinsic memorization ability?
+  intrinsic_memorization_rank({student: 'casey', out_of_n_students: 100})
+Query 4: On a percentage scale from 0 to 100%, how well do you think Barbara performed on the laboratory portion in the second evaluation?
+   laboratory_portion_performance_in_evaluation({student: 'barbara', evaluation: 2}) 
+Query 5: On a percentage scale from 0 to 100%, how well do you think Lou performed on the laboratory portion in the second evaluation?
+  laboratory_portion_performance_in_evaluation({student: 'lou', evaluation: 2}) 
+Query 6: On a percentage scale from 0 to 100%, how well do you think Casey performed on the laboratory portion in the fourth evaluation?
+  laboratory_portion_performance_in_evaluation({student: 'casey', evaluation: 4}) 
+<END_LANGUAGE_TO_WEBPPL_CODE>
+
+<START_SCRATCHPAD>
+Intrinsic memorization ability is an underlying, constant factor about a given student, and this varies a lot between students -- in general, students can have poor, middling,  strong memorization abilities.
+
+A student's intrinsic memorization ranking out of n other students is the number of other students we might expect them to be stronger than out of N total random students.
+
+A student's laboratory performance varies from evaluation to evaluation. A student who is intrinsically good at memorization may have a very good live laboratory performance, very bad performance, or something in between. How they do is somewhat down to chance, and the description also says that performance is finicky. There's probably SOME relationship between memorization and live laboratory performance, because strong students are proabably more experienced in the class and weaker students probably will mess up on lots of given exams.
+
+How well someone does on the lab on average if they have low, moderate, or very good performance.
+
+An student's written exam performance in a given evaluation is some transformation on top of their  memorization ability.
+
+A student pair's overall score in an evaluation is the sum of their average performance on the written exam, plus their average performance on the live lab, in that particular evaluation.
+
+A student pair passes an evaluation if they get higher than a passing score in that evaluation.
+
+A student pair fails if they didn't pass the evaluation.
+
+<START_CONCEPT_TRACE>
+- intrinsic_memorization_ability
+- intrinsic_memorization_rank
+  - depends on: intrinsic_memorization_ability
+
+- laboratory_portion_performance_in_evaluation
+  - depends on: intrinsic_memorization_ability
+
+- student_written_exam_in_evaluation
+  - depends on: intrinsic_memorization_ability
+
+-  student_pair_overall_score_in_evaluation
+  - depends on: student_written_exam_in_evaluation, laboratory_portion_performance_in_evaluation
+- passed
+  - depends on: student_pair_overall_score_in_evaluation
+- failed
+  - depends on: passed
+<END_CONCEPT_TRACE>
+<END_SCRATCHPAD>
+
+<START_WEBPPL_MODEL>
+var model = function() {
+    // BACKGROUND KNOWLEDGE
+    // Intrinsic memorization
+     ability is an underlying, constant factor about a given student, and this varies a lot between students -- in general, students can have poor, middling,  strong memorization abilities.
+    var intrinsic_memorization_ability = mem(function ({student}) {
+      // It's probably reasonable to think that students are uniformly distributed around being poor, average, or strong at memorization.
+      var parameter_poor_memorization_prior = 0.33; // Prior that someone falls into this category.
+      var parameter_average_memorization_prior = 0.33;
+      var parameter_strong_memorization_prior = 0.34;
+
+      // On an arbitrary scale centered around 100.
+      var poor_mean = 80; 
+      var average_mean = 100;
+      var strong_mean = 140;
+      var parameter_intrinsic_memorization_variance = 10; // How much people vary in a given category of memorization ability.
+
+      // Draw the mean (for this category) for this particular student.
+      var parameter_intrinsic_memorization_average = categorical({ps: [parameter_poor_memorization_prior, parameter_average_memorization_prior, parameter_strong_memorization_prior], 
+      vs: [poor_mean, average_mean, strong_mean]});
+
+      // Draw the value noisly around the average for this student.
+      return Math.max(gaussian(parameter_intrinsic_memorization_average,  parameter_intrinsic_memorization_variance), 0);
+    })
+
+   // A student's intrinsic memorization ranking out of n other students is the number of other students we might expect them to be stronger than out of N total random students.
+    var intrinsic_memorization_rank = function({student, out_of_n_students}) {
+        // Generate out_of_n_students - 1 other random student IDs
+        var random_student_ids = mapN(function(x) {return uniform(0, 1000)}, out_of_n_students - 1)
+        
+        // Total number of random other students this student is better at memorization than.
+        return sum(map(
+            function(random_student_id) {
+              return intrinsic_memorization_ability({student: student}) > intrinsic_memorization_ability({student: random_student_id})}, random_student_ids))
+    }
+
+    // A student's laboratory performance varies from evaluation to evaluation. A student who is intrinsically good at memorization may have a very good live laboratory performance, very bad performance, or something in between. How they do is somewhat down to chance, and the description also says that performance is finicky. There's probably SOME relationship between memorization and live laboratory performance, because strong students are proabably more experienced in the class and weaker students probably will mess up on lots of given exams.
+    var laboratory_portion_performance_in_evaluation = mem(function({student, evaluation}) {
+      // Let's model laboratory performance as having some structure, rather than just modeling it as a simple Gaussian. We'll give a prior that a student does very poorly, moderately well, or very well on a given lab, and we'll parameterize this as a function of their intrinsic memorization ability to capture the dependency between good students and good lab performance in general.
+
+      // Prior probability that an student performs poorly, average, or well on a given lab.
+     var parameter_poor_lab_prior = 
+          intrinsic_memorization_ability(student) > 120 ? 0.15 : // Strong students are pretty unlikely to do very poorly, though it is finicky so there's a possibility.
+               intrinsic_memorization_ability(student) < 80 ?  0.8 : // Weak students often have very poor lab performance.
+                                                     0.3;  // Otherwise a moderate likelihood that they do badly.
+      var parameter_moderate_lab_prior = intrinsic_memorization_ability(student) > 120 ? 0.2 : // Strong students have some chance of doing moderately
+               intrinsic_memorization_ability(student) < 80 ?  0.15 : // Weak students are less likely to perform moderately.
+                                                        0.5; // Medium students often perform moderately
+      var parameter_very_good_lab_prior = intrinsic_memorization_ability(student) > 120 ? 0.65 :  // Strong students often perform very well.
+               intrinsic_memorization_ability(student) < 80 ?  0.05 : // Weak students hardly ever perform very well.
+                                                        0.2; // Otherwise generally rare to do very well for a mdoerate student.
+
+      // How well someone does on the lab on average if they have low, moderate, or very good performance.
+      var poor_lab_average = 30; 
+      var moderate_lab_average = 50; // They said its notoriously finicky so we'll say that they could get a 50%!
+      var very_good_lab_average = 85;  // Very good on a lab is 85% or above.
+      var lab_performance_variance = 10;
+      
+      // How accurate this particular athlete does on average, drawn from the categorical.
+      var this_student_lab_performance_average = categorical({ps: [parameter_poor_lab_prior, parameter_moderate_lab_prior, parameter_very_good_lab_prior], 
+      vs: [poor_lab_average, moderate_lab_average, very_good_lab_average]});
+
+      return Math.min(Math.max(gaussian(this_student_lab_performance_average, lab_performance_variance), 0), 100)
+    })
+
+    // An student's written exam performance in a given evaluation is some transformation on top of their  memorization ability.
+    var student_written_exam_in_evaluation = mem(function({student, evaluation}) {
+      // Assume their written exam score in a given round is some constant but noisy transformation of their underlying strength. We'll just say the constant is 1 for now.
+      return intrinsic_memorization_ability({student : student});
+    })
+
+    
+    // A student pair's overall score in an evaluation is the sum of their average performance on the written exam, plus their average performance on the live lab, in that partiuclar evaluation.
+    var student_pair_overall_score_in_evaluation = function({pair, evaluation}) {
+      var average_pair_written_exam_in_evaluation = mean(map(function(student) { return student_written_exam_in_evaluation({student: student, evaluation : evaluation}) }, pair));
+
+      var average_lab_performance_in_evaluation = mean(map(function(student) { return laboratory_portion_performance_in_evaluation({student: student, evaluation : evaluation}) }, pair));
+
+      return average_pair_written_exam_in_evaluation + average_lab_performance_in_evaluation;
+    }
+
+    // A student pair passes an evaluation if they get higher than a passing score in that evaluation.
+    var passed = function({pair, evaluation}){
+      var passing_score = 100 + 100; // Score for both portions.
+      return student_pair_overall_score_in_evaluation({pair : pair, evaluation : evaluation}) > passing_score;
+    }
+    
+    // A student pair fails if they didn't pass the evaluation.
+    var failed = function({pair, evaluation}){ 
+      return !passed({pair: pair, evaluation : evaluation})
+    }
+    
+    
+    // CONDITIONS
+    // In the first evaluation, Barbara and Ajax passed.
+    condition(passed({pair: ['barbara', 'ajax'], evaluation: 1}))
+    // In the second evaluation, Barbara and Lou failed.
+    condition(failed({pair: ['barbara', 'lou'], evaluation: 2}))
+    // In the third evaluation, Barbara and Casey passed.
+    condition(passed({pair: ['barbara', 'casey'], evaluation: 3}))
+    // In the fourth evaluation, Lou and Casey passed.
+    condition(passed({pair: ['lou', 'casey'], evaluation: 4}))
+    
+    // QUERIES
+    // Query 1: Out of 100 random students, where do you think Barbara ranks in terms of intrinsic memorization ability? 
+    // Query 2: Out of 100 random students, where do you think Lou ranks in terms of intrinsic memorization ability?
+    // Query 3: Out of 100 random students, where do you think Casey ranks in terms of intrinsic memorization ability?
+    // Query 4: On a percentage scale from 0 to 100%, how well do you think Barbara performed on the laboratory portion in the second evaluation?
+    // Query 5: On a percentage scale from 0 to 100%, how well do you think Lou performed on the laboratory portion in the second evaluation?
+    // Query 6: On a percentage scale from 0 to 100%, how well do you think Casey performed on the laboratory portion in the fourth evaluation?
+    return {
+        query1: intrinsic_memorization_rank({student: 'barbara', out_of_n_students: 100}),
+        query2: intrinsic_memorization_rank({student: 'lou', out_of_n_students: 100}), 
+        query3: intrinsic_memorization_rank({student: 'casey', out_of_n_students: 100}),
+        query4: laboratory_portion_performance_in_evaluation({student: 'barbara', evaluation: 2}), 
+        query5: laboratory_portion_performance_in_evaluation({student: 'lou', evaluation: 2}), 
+        query6: laboratory_portion_performance_in_evaluation({student: 'casey', evaluation: 4}) 
+
+    }
+
+}
+// Now we run the model and collect an estimate.
+<END_WEBPPL_MODEL>
+
+<START_SCENARIO>
+BACKGROUND
+In this event, teams of players are competing in rounds of a biathalon, a winter sport that combines cross-country skiing rounds and rifle shooting. In each round, the team that wins depends on the average speed with which the athletes are able to ski, based on their intrinsic strength, as well as each team member's shooting accuracy in that particular round.
+Athletes compete either individually or as a team.
+All matches take place on the same day.
+
+CONDITIONS
+In the first round, Billy and Emery beat Alice and Sam.
+In the second round, Billy and Drew beat Alice and Lou.
+In the third round, Billy and Ness beat Alice and Casey.
+In the fourth round, Billy and Emery lost to Alice and Sam.
+
+QUERIES
+Query 1: Out of 100 random athletes, where do you think Billy ranks in terms of intrinsic strength?
+Query 2: Out of 100 random athletes, where do you think Emery ranks in terms of intrinsic strength?
+Query 3: Out of 100 random athletes, where do you think Alice ranks in terms of intrinsic strength?
+Query 4: On a percentage scale from 0 to 100%, how accurate do you think Billy was at shooting in the fourth round?
+Query 5: On a percentage scale from 0 to 100%, how accurate do you think Emery was at shooting in the fourth round?
+Query 6: On a percentage scale from 0 to 100%, how accurate do you think Alice was at shooting in the fourth round?
+Query 7: In a new round later this same day between Billy and Emery (Team 1) and Drew and Casey (Team 2), who would win and by how much?
+Query 8: In a new round later this same day between Billy and Alice (Team 1) and Emery and Sam (Team 2), who would win and by how much?
+<END_SCENARIO>
+
+<START_LANGUAGE_TO_WEBPPL_CODE>
+// CONDITIONS
+In the first round, Billy and Emery beat Alice and Sam.
+  condition(beat({team1: ['billy', 'emery'], team2: ['alice', 'sam'], round: 1}))
+In the second round, Billy and Drew beat Alice and Lou.
+  condition(beat({team1: ['billy', 'drew'], team2: ['alice', 'lou'], round: 2}))
+In the third round, Billy and Ness beat Alice and Casey.
+  condition(beat({team1: ['billy', 'ness'], team2: ['alice', 'casey'], round: 3}))
+In the fourth round, Billy and Emery lost to Alice and Sam.
+  condition(lost({team1: ['billy', 'emery'], team2: ['alice', 'sam'], round: 4}))
+
+// QUERIES
+Query 1: Out of 100 random athletes, where do you think Billy ranks in terms of intrinsic strength?
+  intrinsic_strength_rank({athlete: 'billy', out_of_n_athletes: 100})
+Query 2: Out of 100 random athletes, where do you think Emery ranks in terms of intrinsic strength?
+  intrinsic_strength_rank({athlete: 'emery', out_of_n_athletes: 100})
+Query 3: Out of 100 random athletes, where do you think Alice ranks in terms of intrinsic strength?
+  intrinsic_strength_rank({athlete: 'alice', out_of_n_athletes: 100})
+Query 4: On a percentage scale from 0 to 100%, how accurate do you think Billy was at shooting in the fourth round?
+   accuracy_at_shooting_in_round({athlete: 'billy', round: 4}) 
+Query 5: On a percentage scale from 0 to 100%, how accurate do you think Emery was at shooting in the fourth round?
+  accuracy_at_shooting_in_round({athlete: 'emery', round: 4}) 
+Query 6: On a percentage scale from 0 to 100%, how accurate do you think Alice was at shooting in the fourth round?
+  accuracy_at_shooting_in_round({athlete: 'alice', round: 4}) 
+Query 7: In a new round later this same day between Billy and Emery (Team 1) and Drew and Casey (Team 2), who would win and by how much?
+  who_would_win_by_how_much({team1: ['billy', 'emery'], team2: ['drew', 'casey'], round: 5})
+Query 8: In a new round later this same day between Billy and Alice (Team 1) and Emery and Sam (Team 2), who would win and by how much?
+  who_would_win_by_how_much({team1: ['billy', 'alice'], team2: ['emery', 'sam'], round: 6})
+<END_LANGUAGE_TO_WEBPPL_CODE>
+
+<START_SCRATCHPAD>
+Intrinsic strength is an underlying attribute of a given athlete that varies somewhat widely from athlete to athlete.
+
+An athlete's intrinsic strength ranking out of n other athletes is the number of other athletes we might expect them to be stronger than out of N total random athletes.
+
+An athlete's shooting accuracy varies from round to round. An athlete who is intrinsically strong may be a very good shooter, a very bad shooter, or something in between. Athlete's shooting accuracy in any given round is also somewhat down to chance. Despite what the description says, intuitively, accuracy probably varies as a function of intrinsic strength, because strong athletes tend to be better shots and weaker athletes who are less experienced in biathalon tend to miss lots of the shots they take.
+
+Athletes are scored based on how fast they ski and how accurately they shoot. An athlete’s ability to ski is based on their intrinsic strength. Ski performance and shooting accuracy are weighted equally. Athletes receive more points for skiing faster and more points for achieving a high shooting accuracy.
+
+An athlete's speed in a given round is some noisy transformation on top of their strength.
+
+A team's biathalon score in a round is the average speed of all of its team members, plus the average shooting accuracy in that particular round.
+
+The amount that one team wins over another team is given by the difference in their biathalon speeds. 
+
+A biathalon team beats another if their team's score is higher in that round.
+
+A biathalon team loses to another team if they did not beat that team in a given round.
+
+<START_CONCEPT_TRACE>
+- intrinsic_strength
+- intrinsic_strength_rank
+  - depends on: intrinsic_strength
+
+- accuracy_at_shooting_in_round
+  - depends on: intrinsic_strength
+
+- athlete_speed_in_round
+  - depends on: intrinsic_strength
+
+- team_biathalon_score_in_round
+  - depends on: athlete_speed_in_round, accuracy_at_shooting_in_round
+- beat 
+  - depends on: team_biathalon_score_in_round
+- lost
+  - depends on: beat
+- who_would_win_by_how_much
+  - depends on: lost
+<END_CONCEPT_TRACE>
+<END_SCRATCHPAD>
+
+<START_WEBPPL_MODEL>
+var model = function() {
+    // BACKGROUND KNOWLEDGE
+    // Intrinsic strength is an underlying attribute of a given athlete that varies somewhat widely from athlete to athlete.
+    var intrinsic_strength = mem(function ({athlete}) {
+      // We'll imagine that players tend to be weak, average, or strong, and uniformly around that.
+      var parameter_weak_prior = 0.33;
+      var parameter_average_prior = 0.33;
+      var parameter_strong_prior = 0.34;
+
+      // On an arbitrary scale centered around 100.
+      var weak_mean = 80; 
+      var average_mean = 100;
+      var strong_mean = 140;
+      var parameter_intrinsic_strength_variance = 10;
+
+      var parameter_intrinsic_strength_average = categorical({ps: [parameter_weak_prior, parameter_average_prior, parameter_strong_prior], 
+      vs: [weak_mean, average_mean, strong_mean]});
+
+      return Math.max(gaussian(parameter_intrinsic_strength_average ,  parameter_intrinsic_strength_variance), 0);
+    })
+
+   // An athlete's intrinsic strength ranking out of n other athletes is the number of other athletes we might expect them to be stronger than out of N total random athletes.
+    var intrinsic_strength_rank = function({athlete, out_of_n_athletes}) {
+        // Generate out_of_n_athletes - 1 other random athlete IDs
+        var random_athlete_ids = mapN(function(x) {return uniform(0, 1000)}, out_of_n_athletes - 1)
+        
+        // Total number of random other athletes this athlete is stronger than.
+        return sum(map(
+            function(random_athlete_id) {
+              return intrinsic_strength({athlete: athlete}) > intrinsic_strength({athlete: random_athlete_id})}, random_athlete_ids))
+    }
+
+    // An athlete's shooting accuracy varies from round to round. An athlete who is intrinsically strong may be a very good shooter, a very bad shooter, or something in between. Athlete's shooting accuracy in any given round is also somewhat down to chance. Despite what the description says, intuitively, accuracy probably varies as a function of intrinsic strength, because strong athletes tend to be better shots and weaker athletes who are less experienced in biathalon tend to miss lots of the shots they take.
+    var accuracy_at_shooting_in_round = mem(function({athlete, round}) {
+      // Prior that an athlete shoots with poor, moderate, or high accuracy on a given round.
+     var parameter_low_accuracy_prior = 
+          intrinsic_strength(athlete) > 120 ? 0.05 : // Strong athletes rarely have very low accuracy.
+               intrinsic_strength(athlete) < 80 ?  0.8 : // Weak athletes often are very inaccurate
+                                                     0.2;  // Otherwise generally not extremely inaccurate
+      var parameter_moderate_accuracy_prior = intrinsic_strength(athlete) > 120 ? 0.15 : // Strong athletes also aren't moderately inaccruate
+               intrinsic_strength(athlete) < 80 ?  0.15 : // Weak athletes also aren't moderately inaccurate
+                                                        0.6; // Medium athletes are usually moderaltey accurate
+      var parameter_extra_high_accuracy_prior = intrinsic_strength(athlete) > 120 ? 0.8 :  // Strong athletes are often sharpshootesr
+               intrinsic_strength(athlete) < 80 ?  0.05 : // Weak athletes are hardly ever sharpshooters
+                                                        0.2; // Otherwise rarely are actually sharpshooters
+
+      // How accurate someone is on average if the are low, medium, or high accuracy.
+      var low_accuracy_average = 30; 
+      var moderate_accuracy_average = 60;
+      var extra_high_accuracy_average = 90;
+      var accuracy_variance = 10;
+      
+      // How accurate this player is on average, given their respective priors.
+      var this_player_accuracy_average = categorical({ps: [parameter_low_accuracy_prior, parameter_moderate_accuracy_prior, parameter_extra_high_accuracy_prior], 
+      vs: [low_accuracy_average, moderate_accuracy_average, extra_high_accuracy_average]});
+
+      return Math.min(Math.max(gaussian(this_player_accuracy_average, accuracy_variance), 0), 100)
+    })
+
+    // An athlete's speed in a given round is some transformation on top of their strength.
+    var athlete_speed_in_round = mem(function({athlete, round}) {
+      // Assume their speed in a given round is some constant but noisy transformation of their underlying strength. We don't know the distance of the course, so we won't include that as a constant.
+      return intrinsic_strength({athlete : athlete});
+    })
+
+    
+    // A team's biathalon score in a round is the average speed of all of its team members, plus the average shooting accuracy in that particular round.
+    var team_biathalon_score_in_round = function({team, round}) {
+      var average_team_speed = mean(map(function(athlete) { return athlete_speed_in_round({athlete: athlete, round: round}) }, team));
+
+      var average_shooting_accuracy = mean(map(function(athlete) { return accuracy_at_shooting_in_round({athlete: athlete, round: round}) }, team));
+
+      return average_team_speed + average_shooting_accuracy;
+    }
+
+    // A biathalon team beats another if their team's score is higher in that round.
+    var beat = function({team1, team2, round}){
+      // Assert that the appropriate team wins
+      // Return true if team1 won
+      return team_biathalon_score_in_round({team: team1, round: round}) > team_biathalon_score_in_round({team: team2, round: round})
+    }
+    
+    // A biathalon team loses to another team if they did not beat that team in a given round.
+    var lost = function({team1, team2, round}){ 
+      return !beat({team1: team1, team2: team2, round: round})
+    }
+
+    // To calculate who would win and by how much, we will calculate the likelihood that a team would win over another. 
+    var who_would_win_by_how_much = function({team1, team2, round}) {
+      // 0% is Team 1 would defintiely win, 100% is Team 2 would definitely win, so we will just calculate the likelihood that team 2 would win here.
+      // Simulate random possible future rounds based on random round IDs, starting with the ID of the current round to avoid any rounds we've seen so far. We'll simulate out of 100 random rounds.
+      var num_future_rounds_to_simulate = 100;
+      var random_future_round_ids = mapN(function(x) {return uniform(round+1, 1000)}, num_future_rounds_to_simulate);
+
+      // Calculate how many rounds that team 2 would have won, meaning that team 1 lost.
+      var simulated_rounds_won_by_team_2 = sum(map(
+            function(random_future_round_id) {
+              return lost({team1: team1, team2: team2, round: random_future_round_id})}, random_future_round_ids))
+
+      // Return the likelihood that team 2 won.
+      return simulated_rounds_won_by_team_2 / num_future_rounds_to_simulate;
+    }
+    
+    
+    // CONDITIONS
+    // In the first round, Billy and Emery beat Alice and Sam.
+    condition(beat({team1: ['billy', 'emery'], team2: ['alice', 'sam'], round: 1}))
+    // In the second round, Billy and Drew beat Alice and Lou.
+    condition(beat({team1: ['billy', 'drew'], team2: ['alice', 'lou'], round: 2}))
+    // In the third round, Billy and Ness beat Alice and Casey.
+    condition(beat({team1: ['billy', 'ness'], team2: ['alice', 'casey'], round: 3}))
+    // In the fourth round, Billy and Emery lost to Alice and Sam.
+    condition(lost({team1: ['billy', 'emery'], team2: ['alice', 'sam'], round: 4}))
+    
+    // QUERIES
+    // Query 1: Out of 100 random athletes, where do you think Billy ranks in terms of intrinsic strength?
+    // Query 2: Out of 100 random athletes, where do you think Emery ranks in terms of intrinsic strength?
+    // Query 3: Out of 100 random athletes, where do you think Alice ranks in terms of intrinsic strength?
+    // Query 4: On a percentage scale from 0 to 100%, how accurate do you think Billy was at shooting in the fourth round?
+    // Query 5: On a percentage scale from 0 to 100%, how accurate do you think Emery was at shooting in the fourth round?
+    // Query 6: On a percentage scale from 0 to 100%, how accurate do you think Alice was at shooting in the fourth round?
+    // Query 7: In a new round later this same day between Billy and Emery (Team 1) and Drew and Casey (Team 2), who would win and by how much?
+    // Query 8: In a new round later this same day between Billy and Alice (Team 1) and Emery and Sam (Team 2), who would win and by how much?
+    return {
+        query1: intrinsic_strength_rank({athlete: 'billy', out_of_n_athletes: 100}),
+        query2: intrinsic_strength_rank({athlete: 'emery', out_of_n_athletes: 100}),
+        query3: intrinsic_strength_rank({athlete: 'alice', out_of_n_athletes: 100}),
+        query4: accuracy_at_shooting_in_round({athlete: 'billy', round: 4}),
+        query5: accuracy_at_shooting_in_round({athlete: 'emery', round: 4}),
+        query6: accuracy_at_shooting_in_round({athlete: 'alice', round: 4}),
+        query7: who_would_win_by_how_much({team1: ['billy', 'emery'], team2: ['drew', 'casey'], round: 5}),
+        query8: who_would_win_by_how_much({team1: ['billy', 'alice'], team2: ['emery', 'sam'], round: 6})
+    }
+
+}
+// Now we run the model and collect an estimate.
+<END_WEBPPL_MODEL>
+
+<START_SCENARIO>
+BACKGROUND
+In this event, the athletes are competing in a series of synchronized diving tournaments. Each tournament consists of a series of rounds. In each match, athletes compete as part of a team. In a given round, each team receives a combined score based on the difficulty of the dive and the execution of the dive. Athletes compete either individually or as a team.
+All matches take place on the same day.
+
+CONDITIONS
+In the first round, Jamie and Gale beat Sam and Jordan.
+In the second round, Jamie and Gale beat Blake and Avery.
+In the third round, Jamie and Avery beat Blake and Sam.
+In the fourth round, Cameron and Gale beat Dakota and Joe.
+In the fifth round, Jamie and Cameron lost to Blake and Avery.
+
+QUERIES
+Query 1: Out of 100 random athletes, where do you think Jamie ranks in terms of intrinsic skill?
+Query 2:  On a percentage scale from 0 to 100%, how well synchronized do you think Jamie was with their teammate in the fifth round?
+Query 3: In a new round later this same day between Jamie and Gale (Team 1) and Sam and Alice (Team 2), who would win and by how much?
+Query 4: In a new round later this same day between Jamie and Cameron (Team 1) and Avery and Drew (Team 2), who would win and by how much?
+<END_SCENARIO>
+
+<START_LANGUAGE_TO_WEBPPL_CODE>
+// CONDITIONS
+In the first round, Jamie and Gale beat Sam and Jordan.
+    condition(beat({team1:['jamie', 'gale'], team2:['sam', 'jordan'], round: 1}))
+In the second round, Jamie and Gale beat Blake and Avery.
+    condition(beat({team1:['jamie', 'gale'], team2:['blake', 'avery'], round: 2}))
+In the third round, Jamie and Avery beat Blake and Sam.
+    condition(beat({team1:['jamie', 'avery'], team2:['blake', 'sam'], round: 3}))
+In the fourth round, Cameron and Gale beat Dakota and Joe.
+    condition(beat({team1:['cameron', 'gale'], team2:['dakota', 'joe'], round: 4}))
+In the fifth round, Jamie and Cameron lost to Blake and Avery.
+    condition(lost({team1:['jamie', 'cameron'], team2:['blake', 'avery'], round: 5}))
+
+// QUERIES
+Query 1: Out of 100 random athletes, where do you think Jamie ranks in terms of intrinsic skill?
+    intrinsic_skill_rank({athlete: 'jamie', out_of_n_athletes: 100})
+Query 2: On a percentage scale from 0 to 100%, how well synchronized do you think Jamie was with their teammate in the fifth round?
+    well_synchronized_with_teammate_percentage_in_round({athlete: 'jamie', teammate: 'cameron', round: 5})
+Query 3: In a new round later this same day between Jamie and Gale (Team 1) and Sam and Alice (Team 2), who would win and by how much?
+    who_would_win_by_how_much({team1:['jamie', 'gale'], team2:['sam', 'alice'], round: 6})
+Query 4:  In a new round later this same day between Jamie and Cameron (Team 1) and Avery and Drew (Team 2), who would win and by how much?
+    who_would_win_by_how_much({team1:['jamie', 'cameron'], team2:['avery', 'drew'], round: 7})
+<END_LANGUAGE_TO_WEBPPL_CODE>
+
+<START_SCRATCHPAD>
+In this event, the athletes are competing in a series of synchronized diving tournaments. Each tournament consists of a series of rounds. In each match, athletes compete as part of a team. 
+
+In a given round, each team receives a score based on the difficulty of the dive and the execution of the dive. 
+
+How difficult of a dive a team takes on varies in any given round. Teams can differ in the difficulty they attempt on any given round. The same team may try different levels of difficulty on different rounds. The dives each team takes in a given match are chosen before the tournament begins and are therefore independent of the outcome of the previous round.
+
+How a team’s execution score is calculated is not described here, but we can guess that it will causally depend on the average skill of the athletes on the team and how difficult the attempted dive was. If the athletes are highly skilled, but the dive is very difficult, they may not execute well. Conversely, if athletes are highly skilled but the dive is not very difficult, the team may get a high execution score.
+
+Note that an athlete’s intrinsic skill remains constant throughout a tournament. An athlete neither gets more nor less skilled between rounds. You can assume that all rounds take place on the same day.
+
+A team’s overall score is determined by the sum of the difficulty and execution scores. Difficulty and execution scores are weighted equally. 
+
+The team that gets the highest score in any given round wins.
+
+Athletes compete either individually or as a team.
+All matches take place on the same day.
+
+<START_CONCEPT_TRACE>
+- intrinsic_skill
+
+- intrinsic_skill_rank
+  - depends on: intrinsic_skill
+
+- team_dive_difficulty_in_round
+  - depends on: intrinsic_skill
+
+- team_execution_in_round
+  - depends on: intrinsic_skill, team_dive_difficulty_in_round
+
+- overall_team_score
+  - depends on: team_execution_in_round, team_dive_difficulty_in_round
+- beat 
+  - depends on: overall_team_score
+- lost
+  - depends on: beat 
+- who_would_win_by_how_much
+  - depends on: lost
+<END_CONCEPT_TRACE>
+<END_SCRATCHPAD>
+
+
+<START_WEBPPL_MODEL>
+var model = function() {
+    // BACKGROUND KNOWLEDGE
+    // Intrinsic skill is an attribute of a given athlete that varies widely from athlete to athlete. Let's imagine that players generally fall into unskilled, skilled, or particularly skilled buckets.
+    var intrinsic_skill = mem(function ({athlete}) {
+      var parameter_low_skill_prior = 0.33;
+      var parameter_average_prior = 0.33;
+      var parameter_high_skill_prior = 0.34;
+
+      // On an arbitrary scale centered around 100.
+      var low_skill_mean = 80; 
+      var average_skill_mean = 100;
+      var high_skill_mean = 140;
+      var parameter_intrinsic_skill_variance = 10;
+
+      var this_player_skill_average = categorical({ps: [parameter_low_skill_prior, parameter_average_prior, parameter_high_skill_prior], 
+      vs: [low_skill_mean, average_skill_mean, high_skill_mean]});
+
+      return Math.max(gaussian(this_player_skill_average ,  parameter_intrinsic_skill_variance), 0);
+    })
+
+    // An athlete's intrinsic skill ranking out of n other athletes is the number of other athletes we might expect them to be more skilled than out of N total random athletes.
+    var intrinsic_skill_rank = function({athlete, out_of_n_athletes}) {
+        // Generate out_of_n_athletes - 1 other random athlete IDs
+        var random_athlete_ids = mapN(function(x) {return uniform(0, 1000)}, out_of_n_athletes - 1)
+        
+        // Total number of random other athletes this athlete is more skilled than.
+        return sum(map(
+            function(random_athlete_id) {
+              return intrinsic_skill({athlete: athlete}) > intrinsic_skill({athlete: random_athlete_id})}, random_athlete_ids))
+    }
+    
+    // How difficult of a dive a team takes on varies in any given round. Teams can differ in the difficulty they attempt on any given round. The same team may try different levels of difficulty on different rounds. The dives each team takes in a given match are chosen before the tournament begins and are therefore independent of the outcome of the previous round. We'll assume that teams that are more skilled on average tend to pick harder dives and teams that are less skilled tend to pick easier dives.
+    var team_dive_difficulty_in_round = mem(function({team, round}) {
+      var average_team_skill_in_round = mean(map(function(athlete) { return intrinsic_skill({athlete: athlete}) }, team))
+
+      // Prior that a team picks an easy, medium, or difficult dive given their team's average skill.
+     var parameter_easy_dive_prior = 
+          average_team_skill_in_round > 120 ? 0.05 : // Good teams rarely pick very easy dives.
+               average_team_skill_in_round < 80 ?  0.8 : // Weak teams often  pick easy dives
+                                                     0.2;  // Otherwise generally avoid easiest dives.
+      var parameter_medium_dive_prior = average_team_skill_in_round > 120 ? 0.15 : // Good teams also rarely pick medium dives.
+               average_team_skill_in_round < 80 ?  0.15 : // Weak teams also don't pick medium dives.
+                                                        0.6; // Medium athletes usually pick medium dives.
+      var parameter_difficult_dive_prior = average_team_skill_in_round > 120 ? 0.8 :  //  Good teams often pick hard dives
+               average_team_skill_in_round < 80 ?  0.05 : // Weak teams rarely pick hard dives
+                                                        0.2; // Otherwise sometimes but somewhat rarely pick a hard dive
+
+      // How hard a dive is in general on a 0-100 scale.
+      var easy_dive_average = 30; 
+      var medium_dive_average = 60;
+      var difficult_dive_average = 90;
+      var difficulty_variance = 10;
+      
+      // How hard of a dive this team will pick on average, given their skill
+      var this_team_difficulty_average = categorical({ps: [parameter_easy_dive_prior, parameter_medium_dive_prior, parameter_difficult_dive_prior], 
+      vs: [easy_dive_average, medium_dive_average, difficult_dive_average]});
+
+      return Math.min(Math.max(gaussian(this_team_difficulty_average, difficulty_variance), 0), 100)
+    })
+
+    // A team’s execution score is based on the average skill of the athletes on the team and how difficult the attempted dive was. If the athletes are highly skilled, but the dive is very difficult, they may not execute well. Conversely, if athletes are highly skilled but the dive is not very difficult, the team may get a high execution score.
+    var team_execution_in_round = function({team, round}) {
+      var average_team_skill_in_round = mean(map(function(athlete) { return intrinsic_skill({athlete: athlete}) }, team))
+
+      // Now, we'll say that an execution score is the average team skill (the likelihood that they pull off a dive) * the base likelihood that anyone can pull off a dive, which we can think of as inversely related to its difficulty. 
+
+      return average_team_skill_in_round * (100 -  team_dive_difficulty_in_round({team, round}));
+    }
+    
+    // A team’s overall score is determined by the sum of the difficulty and execution scores. Difficulty and execution scores are weighted equally. 
+    var overall_team_score = function({team, round}) {
+      return team_execution_in_round({team: team, round: round}) + team_dive_difficulty_in_round({team: team, round: round})
+    }
+
+    // A team beats another team in a round if their overall team score is greater than the other team's overall team score in that round. 
+    var beat = function({team1, team2, round}){
+      // Assert that the appropriate team wins
+      // Return true if team1 won
+      return overall_team_score({team: team1, round: round} ) > overall_team_score({team: team2, round: round})
+    }
+    
+    // A team loses to another team in a given round if they did not beat the team in that round.
+    var lost = function({team1, team2, round}){ 
+      return !beat({team1: team1, team2: team2, round: round})
+    }
+
+    // To calculate who would win and by how much, we will calculate the likelihood that a team would win over another. 
+    var who_would_win_by_how_much = function({team1, team2, round}) {
+      // 0% is Team 1 would defintiely win, 100% is Team 2 would definitely win, so we will just calculate the likelihood that team 2 would win here.
+      // Simulate random possible future rounds based on random round IDs, starting with the ID of the current round to avoid any rounds we've seen so far. We'll simulate out of 100 random rounds.
+      var num_future_rounds_to_simulate = 100;
+      var random_future_round_ids = mapN(function(x) {return uniform(round+1, 1000)}, num_future_rounds_to_simulate);
+
+      // Calculate how many rounds that team 2 would have won, meaning that team 1 lost.
+      var simulated_rounds_won_by_team_2 = sum(map(
+            function(random_future_round_id) {
+              return lost({team1: team1, team2: team2, round: random_future_round_id})}, random_future_round_ids))
+
+      // Return the likelihood that team 2 won.
+      return simulated_rounds_won_by_team_2 / num_future_rounds_to_simulate;
+    }
+
+  // CONDITIONS
+  // In the first round, Jamie and Gale beat Sam and Jordan.
+  condition(beat({team1:['jamie', 'gale'], team2:['sam', 'jordan'], round: 1}))
+  // In the second round, Jamie and Gale beat Blake and Avery.
+  condition(beat({team1:['jamie', 'gale'], team2:['blake', 'avery'], round: 2}))
+  // In the third round, Jamie and Avery beat Blake and Sam.
+  condition(beat({team1:['jamie', 'avery'], team2:['blake', 'sam'], round: 3}))
+  // In the fourth round, Cameron and Gale beat Dakota and Joe.
+  condition(beat({team1:['cameron', 'gale'], team2:['dakota', 'joe'], round: 4}))
+  // In the fifth round, Jamie and Cameron lost to Blake and Avery.
+  condition(lost({team1:['jamie', 'cameron'], team2:['blake', 'avery'], round: 5}))
+
+  // QUERIES
+  // Query 1: Out of 100 random athletes, where do you think Jamie ranks in terms of intrinsic skill?
+  // Query 2: On a percentage scale from 0 to 100% (where 0=extremely easy, 100=as difficult as possible), how difficult of a dive do you think the team Jamie was on in the third round attempted?
+  // Query 3: In a new round later this same day between Jamie and Gale (Team 1) and Sam and Alice (Team 2), who would win and by how much?
+  // Query 4: In a new round later this same day between Jamie and Cameron (Team 1) and Avery and Drew (Team 2), who would win and by how much?
+  return {
+    query1: intrinsic_skill_rank({athlete: 'jamie', out_of_n_athletes: 100}),
+    query2: team_dive_difficulty_in_round({team: ['jamie', 'avery'], round: 3}),
+    query3: who_would_win_by_how_much({team1:['jamie', 'gale'], team2:['sam', 'alice'], round: 6}),
+    query4: who_would_win_by_how_much({team1:['jamie', 'cameron'], team2:['avery', 'drew'], round: 7})
+  }
+}
+// Now we run the model and collect an estimate.
+<END_WEBPPL_MODEL>
+
+<START_SCENARIO>
+BACKGROUND
+In this event, the athletes are competing in a series of canoe races. In each race, the team that wins depends on the average speed with which the athletes are able to row, based on their intrinsic strength modulated by other factors including how much effort they put in to that race.
+Athletes compete either individually or as a team.
+All races take place on the same day.
+
+CONDITIONS
+In the first race, Alice beat Casey.
+In the second race, Alice and Ness beat Casey and Max.
+In the third race, Max and Alice lost to Casey and Ness.
+
+QUERIES
+Query 1: Out of 100 random athletes, where do you think Alice ranks in terms of intrinsic strength?
+Query 2: On a percentage scale from 0 to 100%, how much effort do you think Max put into the third race?
+Query 3: In a new race later this same day between Alice and Ness (Team 1) and Max and Taylor (Team 2), who would win and by how much?
+Query 4: In a new race later this same day between Max and Casey (Team 1) and Ness and Willow (Team 2), who would win and by how much?
+<END_SCENARIO>
+
+<START_LANGUAGE_TO_WEBPPL_CODE>
+// CONDITIONS
+In the first race, Alice beat Casey.
+  condition(beat({team1: ['alice'], team2: ['casey'], race: 1}))
+In the second race, Alice and Ness beat Casey and Max.
+  condition(beat({team1: ['alice', 'ness'], team2: ['casey', 'max'], race: 2}))
+In the third race, Max and Alice lost to Casey and Ness.
+  condition(lost({team1: ['max', 'alice'], team2: ['casey', 'ness'], race: 3}))
+
+// QUERIES
+Query 1: Out of 100 random athletes, where do you think Alice ranks in terms of intrinsic strength?
+   intrinsic_strength_rank({athlete: 'alice', out_of_n_athletes: 100})
+Query 2: On a percentage scale from 0 to 100%, how much effort do you think Max put into the third race?
+   effort_level_in_race({athlete: 'max', race: 3})
+Query 3: In a new race later this same day between Alice and Ness (Team 1) and Max and Taylor (Team 2), who would win and by how much?
+   who_would_win_by_how_much({team1: ['alice', 'ness'], team2: ['max', 'taylor'], race: 4})
+Query 4: In a new race later this same day between Max and Casey (Team 1) and Ness and Willow (Team 2), who would win and by how much?
+  who_would_win_by_how_much({team1: ['max', 'casey'], team2: ['ness', 'willow'], race: 5})
+<END_LANGUAGE_TO_WEBPPL_CODE>
+
+<START_SCRATCHPAD>
+First, let's reason about the role of strength in this scenario.
+Intrinsic strength is an underlying attribute of a given athlete that varies somewhat widely from athlete to athlete.
+
+An athlete's intrinsic strength ranking out of n other athletes is the number of other athletes we might expect them to be stronger than out of N total random athletes.
+
+Athletes also vary in the effort that they put into any given race. Athletes can put in either moderate amount of effort, little effort, or extra high amounts of effort. Which of these they are more likely to do probably depends on their underlying strength, as stronger athletes are probably more likely to put in extra high effort, and weaker athletes probably tend to be more likely to put in lower amounts of effort.
+
+An athlete's effective rowing speed in a given race is determined at a base level by their intrinsic strength, since stronger athletes row faster. However, we need to carefully take into account all of the factors described. Their effective speed in a given race is affected by their effort level, which is effectively a percentage multiplier on their speed in this race. 
+
+A team's rowing speed in a race is described in the background as the AVERAGE effective speed with which the athletes are able to row on that team.
+
+The amount that one team wins over another team is given by the difference in their rowing speeds. 
+
+A canoe team beats another if their team's rowing speed is faster in that race, assuming a fixed race length.
+
+A canoe team loses to another team if they did not beat that team in a given race.
+
+
+<START_CONCEPT_TRACE>
+- intrinsic_strength
+- intrinsic_strength_rank
+  - depends on: intrinsic_strength
+
+- effort_level_in_race
+  - depends on: intrinsic_strength
+
+- effective_rowing_speed_in_race
+  - depends on: intrinsic_strength, effort_level_in_race
+
+- team_rowing_speed_in_race
+  - depends on: effective_rowing_speed_in_race
+
+- beat 
+  - depends on: team_rowing_speed_in_race
+- lost
+  - depends on: beat
+- who_would_win_by_how_much
+  - depends on: lost
+<END_CONCEPT_TRACE>
+<END_SCRATCHPAD>
+
+<START_WEBPPL_MODEL>
+var model = function() {
+    // BACKGROUND KNOWLEDGE
+    // Intrinsic strength is an underlying attribute of a given athlete that varies somewhat widely from athlete to athlete.
+    var intrinsic_strength = mem(function ({athlete}) {
+      // Arbitrary measure of strength, variance is somewhat wide.
+      var parameter_intrinsic_strength_average = 100;
+      var parameter_intrinsic_strength_variance = 20;
+      return Math.max(gaussian(parameter_intrinsic_strength_average, parameter_intrinsic_strength_variance), 0)
+    })
+
+    // An athlete's intrinsic strength ranking out of n other athletes is the number of other athletes we might expect them to be stronger than out of N total random athletes.
+    var intrinsic_strength_rank = function({athlete, out_of_n_athletes}) {
+        // Generate out_of_n_athletes - 1 other random athlete IDs
+        var random_athlete_ids = mapN(function(x) {return uniform(0, 1000)}, out_of_n_athletes - 1)
+        
+        // Total number of random other athletes this athlete is stronger than.
+        return sum(map(
+            function(random_athlete_id) {
+              return intrinsic_strength({athlete: athlete}) > intrinsic_strength({athlete: random_athlete_id})}, random_athlete_ids))
+    }
+
+    // Athletes also vary in the effort that they put into any given race. Athletes can put in either moderate amount of effort, little effort, or extra high amounts of effort. Which of these they are more likely to do probably depends on their underlying strength, as stronger athletes are probably more likely to put in extra high effort, and weaker athletes probably tend to be more likely to put in lower amounts of effort.
+    var effort_level_in_race = mem(function({athlete, race}) {
+      // Prior that an athlete is low, moderately high, or extra high effort on a given round.
+      var parameter_low_effort_prior = 
+          intrinsic_strength(athlete) > 140 ? 0.05 : // Strong athletes rarely put in little effort 
+               intrinsic_strength(athlete) < 90 ?  0.8 : // Weak athletes often put in little effort
+                                                     0.2;  // Otherwise generally don't put in little effort
+      var parameter_moderate_effort_prior = intrinsic_strength(athlete) > 140 ? 0.15 : // Strong athletes also don't generally put in moderate effort
+               intrinsic_strength(athlete) < 90 ?  0.15 : // Weak athletes also don't often put in moderate effort
+                                                        0.6; // Medium athletes often do put in moderate effort
+      var parameter_extra_high_effort_prior = intrinsic_strength(athlete) > 140 ? 0.8 :  // Strong athletes often put in a lot of effort
+               intrinsic_strength(athlete) < 90 ?  0.05 : // Weak athletes rarely put in extra high effort
+                                                        0.2; // Otherwise generally don't put in extra high effort
+
+      // How much someone pulls on average if they are pulling with low, moderately high, or extra high effort.
+      var low_effort_average = 40; 
+      var moderate_effort_average = 60;
+      var extra_high_effort_average = 80;
+      var effort_variance = 10;
+      
+     
+      var effort_average = categorical({ps: [parameter_low_effort_prior, parameter_moderate_effort_prior, parameter_extra_high_effort_prior], 
+      vs: [low_effort_average, moderate_effort_average, extra_high_effort_average]});
+
+      return Math.min(Math.max(gaussian(effort_average, effort_variance), 0), 100)
+    })
+
+    // An athlete's effective rowing speed in a given race is determined at a base level by their intrinsic strength, since stronger athletes row faster. However, we need to carefully take into account all of the factors described. Their effective speed in a given race is affected by their effort level, which is effectively a percentage multiplier on their speed in this race. 
+    var effective_rowing_speed_in_race = mem(function({athlete, race}) {
+      var base_rowing_speed_in_race = intrinsic_strength({athlete : athlete})
+
+      var average_effort = 50;
+
+      var rowing_speed_adjusted_for_effort_level_in_this_race = (effort_level_in_race({athlete: athlete, race: race}) / average_effort) * base_rowing_speed_in_race;
+
+      return rowing_speed_adjusted_for_effort_level_in_this_race;
+    })
+    
+    // A team's rowing speed in a race is described in the background as the AVERAGE effective speed with which the athletes are able to row on that team.
+    var team_rowing_speed_in_race = function({team, race}) {
+      return mean(map(function(athlete) { return effective_rowing_speed_in_race({athlete: athlete, race: race}) }, team))
+    }
+    
+    // A canoe team beats another if their team's rowing speed is faster in that race, assuming a fixed race length.
+    var beat = function({team1, team2, race}){
+      // Assert that the appropriate team wins
+      // Return true if team1 won
+      return team_rowing_speed_in_race({team: team1, race: race}) > team_rowing_speed_in_race ({team: team2, race: race})
+    }
+    
+    // A canoe team loses to another team if they did not beat that team in a given race.
+    var lost = function({team1, team2, race}){ 
+      return !beat({team1: team1, team2: team2, race: race})
+    }
+
+    // To calculate who would win and by how much, we will calculate the likelihood that a team would win over another. 
+    var who_would_win_by_how_much = function({team1, team2, race}) {
+      // 0% is Team 1 would defintiely win, 100% is Team 2 would definitely win, so we will just calculate the likelihood that team 2 would win here.
+      // Simulate random possible future races based on random race IDs, starting with the ID of the current race to avoid any races we've seen so far. We'll simulate out of 100 random races.
+      var num_future_races_to_simulate = 100;
+      var random_future_race_ids = mapN(function(x) {return uniform(race+1, 1000)}, num_future_races_to_simulate);
+
+      // Calculate how many races that team 2 would have won, meaning that team 1 lost.
+      var simulated_races_won_by_team_2 = sum(map(
+            function(random_future_race_id) {
+              return lost({team1: team1, team2: team2, race: random_future_race_id})}, random_future_race_ids))
+
+      // Return the likelihood that team 2 won.
+      return simulated_races_won_by_team_2 / num_future_races_to_simulate;
+    }
+    
+    // CONDITIONS
+    // In the first race, Alice beat Casey.
+    condition(beat({team1: ['alice'], team2: ['casey'], race: 1}))
+    // In the second race, Alice and Ness beat Casey and Max.
+    condition(beat({team1: ['alice', 'ness'], team2: ['casey', 'max'], race: 2}))
+    // In the third race, Max and Alice lost to Casey and Ness.
+    condition(lost({team1: ['max', 'alice'], team2: ['casey', 'ness'], race: 3}))
+    
+    // QUERIES
+    // Query 1: Out of 100 random athletes, where do you think Alice ranks in terms of intrinsic strength?
+    // Query 2: On a percentage scale from 0 to 100%, how much effort do you think Max put into the third race?
+    // Query 3: n a new race later this same day between Alice and Ness (Team 1) and Max and Taylor (Team 2), who would win and by how much?
+    // Query 4: In a new race later this same day between Max and Casey (Team 1) and Ness and Willow (Team 2), who would win and by how much?
+    return {
+        query1: intrinsic_strength_rank({athlete: 'alice', out_of_n_athletes: 100})
+        query2: effort_level_in_race({athlete: 'max', race: 3}),
+        query3: who_would_win_by_how_much({team1: ['alice', 'ness'], team2: ['max', 'taylor'], race: 4}),
+        query4: who_would_win_by_how_much({team1: ['max', 'casey'], team2: ['ness', 'willow'], race: 5})
+    }
+
+}
+// Now we run the model and collect an estimate.
+<END_WEBPPL_MODEL>
+
+Now, let's consider a new example.
+
+STEP 1. Write a natural language description of the causal structure of the underlying model. 
+
+Make sure to describe the structure of the world that would allow you to reason about the scenario provided. Make sure to RELATE ALL RELEVANT INFORMATION in the scenario in your description.
+
+The code will later, separately, be written - based on your natural language description. You can consider the translated sentences for what may be relevant to incorporate.
+
+The natural language should describe the general, causal model of the situation and what factors matter. Draw on your prior common sense knowledge about the world to write this description, and make sure to include any frequencies, probabilities, and units for causal factors you mention.
+
+After you write your natural language description, use the description and scenario to extract out a list of concepts that your description implies. Include any dependencies between the concepts, and make sure to sort the concepts so that named concepts appear before any that depend on them. This should be enclosed in <START_CONCEPT_TRACE> and <END_CONCEPT_TRACE>.
+
+Follow the prompts and start your response with <START_SCRATCHPAD> and end with <END_SCRATCHPAD>.
+
+STEP 2. After the scratchpad, Write code to model the following scenario.
+
+Write a world model in WebPPL that contains relevant background knowledge, can condition on the translated WebPPL expressions, and can return the translated WebPPL query to answer the question(s), following the examples provided. Be sure to account for the information provided, where appropriate, into your model.
+
+Include units where appropriate, and write these in the comments. Sometimes you may need to posit new latents to build into your model. 
+
+You should not write any new condition() statements. Only use those provided in the parse (which is included in the START and END LANGUAGE_TO_WEBPPL code tags). 
+
+If multiple queries are asked in the scenario, be sure to return answers to ALL the queries that are included in the parse, in the form {query1: ..., query2: ...,}. If only a single query is included, just return a dictionary with that one query: {query1: ...}. 
+
+Make sure that any function that is referenced is also defined.
+
+Functions should relate to each other -- think about the CAUSAL STRUCTURE of the scenario and make sure the code reflects the dependencies between variables appropriately. 
+Consider the concept trace provided when definining functions, and which functions should depend on other functions.
+
+Follow the format in the prompts.
+
+Be sure to copy each already translated condition and query into your model, with the original scenario text as a comment, like in the examples.
+The comments should have the exact text of each sentence, followed by a single condition.
+Your model should be enclosed in the brackets <START_WEBPPL_MODEL> and <END_WEBPPL_MODEL> like in the examples.
+
+Answer scales (these are the scales people answered on): intrinsic strength rank queries return a number from 0 to 100 (how many of 100 random athletes this athlete is stronger than); effort and shooting-accuracy queries return a percentage from 0 to 100; who_would_win_by_how_much returns a number from 0 to 100, where 0 means Team 1 would definitely win by a lot, 50 means an even match, and 100 means Team 2 would definitely win by a lot (e.g., 100 times the probability that Team 2 wins).
+
+Here is the scenario, as well as a parse of the scenario conditions and questions. Functions called in the parse MUST appear in the concept trace and be defined in the model!
+<START_SCENARIO>
+BACKGROUND
+In this event, the athletes are competing in tug-of-war tournaments. Each tournament consists of a series of matches. In each match, athletes compete as part of a team. 
+
+An athlete’s intrinsic strength remains constant throughout a tournament. An athlete neither gets stronger nor weaker between matches. You can assume that all matches take place on the same day.
+
+Athletes also vary in the effort that they put into any given match. Most of the time, people pull with a moderately high amount of effort. Sometimes, an athlete won’t put in much effort and will pull with only a fraction of their strength. Other times, they may put in a lot of effort and pull extra hard, beyond what their intrinsic strength would suggest.
+
+How hard a team pulls overall in any given match is determined by the total amount that all of the athletes on the team pull in that match. How hard each athlete pulls in a given match is determined by their intrinsic strength, modified by how much effort they put in (a lower fraction of their intrinsic strength if they don’t put in much effort, or even more than their strength if they put in more effort).
+
+The team that pulls the hardest in a given match wins.
+ 
+Athletes compete either individually or as a team.
+All matches take place on the same day.
+
+CONDITIONS
+In the first match, Max and Indiana beat Jamie and Emery.
+In the second match, Max and Quinn beat Jamie and Avery.
+In the third match, Max and Kay beat Jamie and Peyton.
+In the fourth match, Max and Indiana lost to Jamie and Emery.
+
+QUERIES
+Query 1: Out of 100 random athletes, where do you think Max ranks in terms of intrinsic strength?
+Query 2: Out of 100 random athletes, where do you think Indiana ranks in terms of intrinsic strength?
+Query 3: Out of 100 random athletes, where do you think Jamie ranks in terms of intrinsic strength?
+Query 4: On a percentage scale from 0 to 100%, how much effort do you think Max put into the fourth match?
+Query 5: On a percentage scale from 0 to 100%, how much effort do you think Indiana put into the fourth match?
+Query 6: On a percentage scale from 0 to 100%, how much effort do you think Jamie put into the fourth match?
+Query 7: In a new match later this same day between Max and Indiana (Team 1) and Quinn and Peyton (Team 2), who would win and by how much?
+Query 8: In a new match later this same day between Max and Jamie (Team 1) and Indiana and Emery (Team 2), who would win and by how much?
+<END_SCENARIO>
+
+<START_LANGUAGE_TO_WEBPPL_CODE>
+// CONDITIONS
+In the first match, Max and Indiana beat Jamie and Emery.
+  condition(beat({team1: ['max', 'indiana'], team2: ['jamie', 'emery'], match: 1}))
+In the second match, Max and Quinn beat Jamie and Avery.
+  condition(beat({team1: ['max', 'quinn'], team2: ['jamie', 'avery'], match: 2}))
+In the third match, Max and Kay beat Jamie and Peyton.
+  condition(beat({team1: ['max', 'kay'], team2: ['jamie', 'peyton'], match: 3}))
+In the fourth match, Max and Indiana lost to Jamie and Emery.
+  condition(lost({team1: ['max', 'indiana'], team2: ['jamie', 'emery'], match: 4}))
+
+// QUERIES
+Query 1: Out of 100 random athletes, where do you think Max ranks in terms of intrinsic strength?
+  intrinsic_strength_rank({athlete: 'max', out_of_n_athletes: 100})
+Query 2: Out of 100 random athletes, where do you think Indiana ranks in terms of intrinsic strength?
+  intrinsic_strength_rank({athlete: 'indiana', out_of_n_athletes: 100})
+Query 3: Out of 100 random athletes, where do you think Jamie ranks in terms of intrinsic strength?
+  intrinsic_strength_rank({athlete: 'jamie', out_of_n_athletes: 100})
+Query 4: On a percentage scale from 0 to 100%, how much effort do you think Max put into the fourth match?
+  effort_level_in_match({athlete: 'max', match: 4})
+Query 5: On a percentage scale from 0 to 100%, how much effort do you think Indiana put into the fourth match?
+  effort_level_in_match({athlete: 'indiana', match: 4})
+Query 6: On a percentage scale from 0 to 100%, how much effort do you think Jamie put into the fourth match?
+  effort_level_in_match({athlete: 'jamie', match: 4})
+Query 7: In a new match later this same day between Max and Indiana (Team 1) and Quinn and Peyton (Team 2), who would win and by how much?
+  who_would_win_by_how_much({team1: ['max', 'indiana'], team2: ['quinn', 'peyton'], match: 5})
+Query 8: In a new match later this same day between Max and Jamie (Team 1) and Indiana and Emery (Team 2), who would win and by how much?
+  who_would_win_by_how_much({team1: ['max', 'jamie'], team2: ['indiana', 'emery'], match: 6})
+<END_LANGUAGE_TO_WEBPPL_CODE>
